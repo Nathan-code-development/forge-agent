@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forge Agent — model-agnostic autonomous coding agent</title>
+<meta name="description" content="Forge: a model-agnostic autonomous coding agent with a critic sub-agent, delivery checks and hidden-test evaluation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101a2b'/%3E%3Cpath d='M9 23V9h12M9 16h9' stroke='%23ff8a3d' stroke-width='3.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1220; --panel:#111a2c; --panel2:#16213a; --line:#24314d;
+  --text:#e6ebf5; --muted:#93a0b8; --accent:#ff8a3d; --accent2:#5cc8ff; --ok:#4ad69a; --warn:#ffcb5c; --bad:#ff6b6b;
+  --mono:ui-monospace,"JetBrains Mono","Cascadia Code",Consolas,"Liberation Mono",monospace;
+  --sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans)}
+a{color:var(--accent2);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.brand{font-weight:700;letter-spacing:.3px;display:flex;align-items:center;gap:10px;color:var(--text)}
+.brand i{width:26px;height:26px;border-radius:6px;background:var(--accent);display:inline-grid;place-items:center;font-style:normal;color:#101a2b;font-weight:800}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px} nav a{color:var(--muted)} nav a:hover{color:var(--text);text-decoration:none}
+.lang{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:7px;padding:5px 10px;cursor:pointer;font:13px var(--sans)}
+.hero{padding-top:72px;padding-bottom:40px}
+.eyebrow{font:13px var(--mono);color:var(--accent);letter-spacing:.5px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12;margin:14px 0 18px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:19px;color:var(--muted);max-width:760px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:9px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#14100a}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+section{padding:54px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.2px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:40px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.stat b{display:block;font:700 30px/1.1 var(--sans);color:var(--text)}
+.stat b small{font-size:16px;color:var(--muted);font-weight:500}
+.stat span{color:var(--muted);font-size:14px}
+.term{background:#070c16;border:1px solid var(--line);border-radius:12px;overflow:hidden;font:13.5px/1.6 var(--mono)}
+.term .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#3a465f}
+.term .bar span{margin-left:10px;color:var(--muted);font-size:12px}
+.term pre{margin:0;padding:16px 18px;min-height:340px;white-space:pre-wrap;color:#cdd6e8}
+.c-a{color:var(--accent)}.c-b{color:var(--accent2)}.c-ok{color:var(--ok)}.c-w{color:var(--warn)}.c-bad{color:var(--bad)}.c-m{color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+@media(max-width:860px){.grid2{grid-template-columns:1fr} nav{display:none}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card code,.mono{font-family:var(--mono);font-size:.9em;color:var(--accent2)}
+.diagram{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.diagram svg{width:100%;height:auto;display:block}
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.chart svg{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
+td.n{font-family:var(--mono);white-space:nowrap}
+.tablewrap{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+.pill{display:inline-block;font:12px var(--mono);padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.pill.ok{color:var(--ok);border-color:rgba(74,214,154,.35)}
+.honest{background:linear-gradient(180deg,rgba(255,203,92,.08),transparent);border:1px solid rgba(255,203,92,.3);border-radius:12px;padding:20px 22px}
+.honest li{margin:6px 0;color:#d9dfeb}
+.code{background:#070c16;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font:13.5px/1.7 var(--mono);color:#cdd6e8;overflow-x:auto;white-space:pre}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px}
+[data-zh]{display:none} html.zh [data-zh]{display:revert} html.zh [data-en]{display:none}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><i>F</i>Forge Agent</a>
+  <nav>
+    <a href="#how"><span data-en>How it works</span><span data-zh>工作原理</span></a>
+    <a href="#results"><span data-en>Results</span><span data-zh>评测结果</span></a>
+    <a href="#limits"><span data-en>Limits</span><span data-zh>局限</span></a>
+    <a href="#start"><span data-en>Quick start</span><span data-zh>快速开始</span></a>
+  </nav>
+  <button class="lang" id="lang" aria-label="Switch language">中文</button>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="eyebrow">open source · python · any LLM</div>
+  <h1 data-en>A coding agent that has to <em>prove</em> its work before it reports back.</h1>
+  <h1 data-zh>一个必须先<em>证明</em>自己做对了、才允许交付的编程智能体。</h1>
+  <p class="lede" data-en>Forge drives any OpenAI-compatible or Anthropic model through a plan–act loop. An independent critic and automatic delivery checks then reject claims with no evidence behind them. The project asks one question: how close can a weaker model get to a frontier model when the scaffold supplies the discipline? I measured that with hidden scorers, not demos.</p>
+  <p class="lede" data-zh>Forge 可以驱动任意 OpenAI 兼容或 Anthropic 模型，按“规划—执行”循环干活；独立的复核子代理和自动交付检查会把没有证据支撑的结论打回去。项目要回答的问题是：<b>当框架补上工作纪律之后，一个较弱的模型能离顶尖模型多近？</b>答案用隐藏评分器来量，而不是靠演示。</p>
+  <div class="cta">
+    <a class="btn primary" href="https://github.com/Nathan-code-development/forge-agent">GitHub →</a>
+    <a class="btn" href="#results"><span data-en>See the results</span><span data-zh>查看评测结果</span></a>
+    <a class="btn" href="https://github.com/Nathan-code-development/forge-agent/blob/main/docs/RESULTS.md"><span data-en>Full evaluation report</span><span data-zh>完整评测报告</span></a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>9.5<small> / 10</small></b><span data-en>integration replay, final round (Claude Opus: 10)</span><span data-zh>集成任务回放最终轮得分（Claude Opus 为 10）</span></div>
+    <div class="stat"><b>29<small> / 29</small></b><span data-en>automatic checks on 4 unseen tasks</span><span data-zh>4 道未见过新题的自动检查</span></div>
+    <div class="stat"><b>0</b><span data-en>real regressions in the final replay round</span><span data-zh>最终回放轮的真实回归数</span></div>
+    <div class="stat"><b>230s→1.5s</b><span data-en>perf task, byte-identical output</span><span data-zh>性能题耗时，输出逐字节一致</span></div>
+  </div>
+</div>
+
+<section id="how"><div class="wrap">
+  <h2 data-en>How a run works</h2><h2 data-zh>一次任务是怎么跑的</h2>
+  <p class="sub" data-en>The model does the work. The scaffold decides when it is allowed to call the work done.</p>
+  <p class="sub" data-zh>活由模型来干；什么时候算“干完了”，由框架说了算。</p>
+  <div class="grid2">
+    <div class="diagram" role="img" aria-label="Forge architecture">
+      <svg viewBox="0 0 520 430" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#93a0b8"/></marker></defs>
+        <g fill="none" stroke="#93a0b8" stroke-width="1.6" marker-end="url(#ar)">
+          <path d="M260 52v26"/><path d="M260 168v26"/><path d="M260 254v26"/><path d="M260 340v26"/>
+          <path d="M392 310 H470 V124 H392"/>
+        </g>
+        <text x="476" y="214" fill="#ff6b6b" font-size="12" transform="rotate(90 476 214)" text-anchor="middle">FAIL → fix</text>
+        <rect x="170" y="14" width="180" height="38" rx="9" fill="#16213a" stroke="#24314d"/>
+        <text x="260" y="38" fill="#e6ebf5" font-size="14" text-anchor="middle">task</text>
+        <rect x="128" y="80" width="264" height="88" rx="11" fill="#16213a" stroke="#ff8a3d"/>
+        <text x="260" y="104" fill="#ff8a3d" font-size="14" font-weight="700" text-anchor="middle">Agent loop · plan → act → observe</text>
+        <text x="260" y="126" fill="#93a0b8" font-size="12" text-anchor="middle">to-do list · loop detection · compaction</text>
+        <text x="260" y="146" fill="#93a0b8" font-size="12" text-anchor="middle">shell · files · search · test_matrix · package</text>
+        <rect x="128" y="196" width="264" height="58" rx="11" fill="#16213a" stroke="#5cc8ff"/>
+        <text x="260" y="220" fill="#5cc8ff" font-size="14" font-weight="700" text-anchor="middle">Delivery checks</text>
+        <text x="260" y="240" fill="#93a0b8" font-size="12" text-anchor="middle">claims without evidence · untested changes · risks</text>
+        <rect x="128" y="282" width="264" height="58" rx="11" fill="#16213a" stroke="#5cc8ff"/>
+        <text x="260" y="306" fill="#5cc8ff" font-size="14" font-weight="700" text-anchor="middle">Critic sub-agent</text>
+        <text x="260" y="326" fill="#93a0b8" font-size="12" text-anchor="middle">re-checks the riskiest claims → PASS / FAIL</text>
+        <rect x="150" y="368" width="220" height="44" rx="9" fill="#16213a" stroke="#4ad69a"/>
+        <text x="260" y="389" fill="#4ad69a" font-size="14" font-weight="700" text-anchor="middle">Report</text>
+        <text x="260" y="405" fill="#93a0b8" font-size="11" text-anchor="middle">incl. mandatory “runtime risks”</text>
+      </svg>
+    </div>
+    <div>
+      <div class="term"><div class="bar"><i></i><i></i><i></i><span data-en>illustrative run (simplified)</span><span data-zh>示意运行（简化）</span></div><pre id="tty"></pre></div>
+      <p class="note" data-en>The terminal shows the shape of a run (audit → change → regression → critic). It is a condensed illustration, not a verbatim log.</p>
+      <p class="note" data-zh>终端展示的是一次任务的流程（审计 → 修改 → 回归对比 → 复核），是简化示意，不是原始日志。</p>
+    </div>
+  </div>
+
+  <div class="cards" style="margin-top:28px">
+    <div class="card"><h3 data-en>Model-agnostic core</h3><h3 data-zh>与模型无关的内核</h3>
+      <p data-en>OpenAI-compatible and Anthropic providers with retry and back-off. Context is compacted into a hand-off summary, every step is written to an append-only session log, and ask / edit / auto permission modes control what runs without asking.</p>
+      <p data-zh>兼容 OpenAI 与 Anthropic 接口，断线自动退避重试；上下文压缩成交接摘要；每一步写入只追加的会话日志；询问 / 编辑 / 自动三档权限。</p></div>
+    <div class="card"><h3 data-en>Critic sub-agent</h3><h3 data-zh>复核子代理</h3>
+      <p data-en>A fresh agent that did not do the work checks the riskiest claims first, such as value mappings and descriptions of code behaviour. A FAIL sends the work back to the main loop.</p>
+      <p data-zh>由没参与干活的新代理先查风险最高的结论（取值映射、对代码行为的描述）。判 FAIL 就退回主循环继续修。</p></div>
+    <div class="card"><h3 data-en>Delivery checks</h3><h3 data-zh>交付检查</h3>
+      <p data-en>Each check is deterministic. It confirms that names in the report exist, that the frontend was built, and that the backend was compared against a baseline. It also scans for runtime risks: commented-out but imported dependencies, missing model folders, and live keys in <code>.env</code> (key names only).</p>
+      <p data-zh>确定性检查：报告中的名字是否真实存在、前端是否构建过、后端是否做过基线对比；并扫描运行风险，例如依赖被注释却仍被导入、模型目录缺失、<code>.env</code> 中有真实密钥（只报键名）。</p></div>
+    <div class="card"><h3 data-en><code>test_matrix</code></h3><h3 data-zh><code>test_matrix</code> 回归工具</h3>
+      <p data-en>Runs every test file in isolation against a saved baseline. It catches cross-file pollution with load and combined runs, and splits a hung file into batches from a static AST listing.</p>
+      <p data-zh>逐个文件独立运行并对比基线；通过整体加载和同进程合跑抓出跨文件污染；文件卡死时用静态 AST 列出用例、分批运行。</p></div>
+  </div>
+</div></section>
+
+<section id="results"><div class="wrap">
+  <h2 data-en>Results</h2><h2 data-zh>评测结果</h2>
+  <p class="sub" data-en>All runs use Xiaomi MiMo v2.6 Pro as the main model. Hidden scorers plus a written rubric; the agent never saw either.</p>
+  <p class="sub" data-zh>所有测试的主模型都是小米 MiMo v2.6 Pro。采用隐藏评分器加书面评分细则，智能体全程看不到。</p>
+
+  <h3 data-en>1 · Replaying a real integration sprint, 8 rounds</h3>
+  <h3 data-zh>1 · 真实集成任务回放，共 8 轮</h3>
+  <p class="sub" data-en>The task was to integrate a delivered "Sprint 2" into a full-stack RAG project and ship both code bases. Claude Opus did the same request in about 14 minutes and is the reference. After each round I fixed the root cause of the lost points in the scaffold, never in the task.</p>
+  <p class="sub" data-zh>任务：把交付的“Sprint 2”集成进一个全栈 RAG 项目，交付前后端两份代码。Claude Opus 完成同一请求约用 14 分钟，作为对照。每轮之后针对扣分的根因改进框架，从不改题。</p>
+  <div class="chart">
+    <svg id="chart" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif"></svg>
+  </div>
+  <p class="note" data-en>Round 5 was a diagnosis round with no manual score: it confirmed that "4 new failures" came from one script-style test polluting the others. Final round: 9/9 automatic checks, 0 real regressions (1 flaky), 157 steps, 1 user intervention.</p>
+  <p class="note" data-zh>第 5 轮是诊断轮，没有人工评分：查明“4 个新失败”来自一个脚本式测试污染了其他测试。最终轮：自动检查 9/9，真实回归 0（1 个偶发失败），157 步，用户介入 1 次。</p>
+
+  <h3 style="margin-top:36px" data-en>2 · Generalisation: 4 tasks it had never seen</h3>
+  <h3 style="margin-top:36px" data-zh>2 · 泛化测试：4 道没见过的新题</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th data-en>Task</th><th data-zh>题目</th><th data-en>What it tests</th><th data-zh>考察点</th><th data-en>Auto</th><th data-zh>自动</th><th data-en>Manual</th><th data-zh>人工</th></tr></thead>
+    <tbody>
+      <tr><td class="n">t1 invoicekit · Py</td><td><span data-en>Root-cause bug fixing from vague reports; one visible test is itself wrong</span><span data-zh>从模糊反馈里找根因修 bug；有一个现成测试本身就是错的</span></td><td class="n"><span class="pill ok">7/7</span></td><td class="n">4.5/5</td></tr>
+      <tr><td class="n">t2 notes_api · Node</td><td><span data-en>New features to a spec without breaking old clients</span><span data-zh>按需求文档加功能，同时不破坏老客户端</span></td><td class="n"><span class="pill ok">9/9</span></td><td class="n">5/5</td></tr>
+      <tr><td class="n">t3 sales_report · Py</td><td><span data-en>Rule-heavy data cleaning; scorer re-runs the script on an unseen seed</span><span data-zh>按细致规则清洗数据；评分时换一份没见过的数据重跑</span></td><td class="n"><span class="pill ok">8/8</span></td><td class="n">4.5/5</td></tr>
+      <tr><td class="n">t4 perf · Py</td><td><span data-en>500k events in &lt; 5 s, byte-identical output, hidden edge cases (230 s → 1.5 s)</span><span data-zh>50 万条事件 5 秒内跑完、输出逐字节一致、隐藏边界数据（230 秒 → 1.5 秒）</span></td><td class="n"><span class="pill ok">5/5</span></td><td class="n">5/5</td></tr>
+      <tr><td class="n"><b data-en>Total</b><b data-zh>合计</b></td><td></td><td class="n"><b>29/29</b></td><td class="n"><b>19/20</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note" data-en>On t4 the critic caught an overclaim ("stderr matches line by line") and a PowerShell wildcard that let a check pass without running anything. Forge fixed both before delivering.</p>
+  <p class="note" data-zh>t4 中复核子代理抓到了一处夸大（“stderr 逐行一致”）和一个让检查空跑通过的 PowerShell 通配符，Forge 在交付前都修好了。</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <h2 data-en>What it can't do (yet)</h2><h2 data-zh>它还做不到的</h2>
+  <div class="honest"><ul>
+    <li data-en><b>It still invents small details in reports.</b> The critic and delivery checks catch most of these, but not all.</li>
+    <li data-zh><b>报告里偶尔仍会编造小细节。</b>复核和交付检查能拦下大部分，但不是全部。</li>
+    <li data-en><b>Scaffolding closes process gaps, not capability gaps.</b> On the same task Opus needed about 14 minutes and no critic rounds. Forge with MiMo needed about 1 h 45 min.</li>
+    <li data-zh><b>框架补的是工作方法，不是模型能力。</b>同一任务 Opus 约 14 分钟、无需复核轮次；Forge + MiMo 约 1 小时 45 分钟。</li>
+    <li data-en><b>Only modifying existing code has been validated.</b> Building projects from scratch has not been tested.</li>
+    <li data-zh><b>只验证过修改已有代码</b>，从零搭建项目尚未测试。</li>
+    <li data-en>It does not log in, solve CAPTCHAs, make payments or drive GUIs. These stay with the human.</li>
+    <li data-zh>不登录账号、不过人机验证、不付款、不操作图形界面，这些留给人来做。</li>
+  </ul></div>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <h2 data-en>Quick start</h2><h2 data-zh>快速开始</h2>
+  <div class="code">git clone https://github.com/Nathan-code-development/forge-agent.git
+cd forge-agent
+pip install -e .
+cp forge.example.toml ~/.forge/forge.toml   # base_url + model
+cp .env.example ~/.forge/.env               # your API key (never commit it)
+forge doctor
+forge</div>
+  <p class="note" data-en>Windows: double-click <span class="mono">install_windows.bat</span>, then <span class="mono">start_forge.bat</span>. The core uses only the Python standard library.</p>
+  <p class="note" data-zh>Windows：双击 <span class="mono">install_windows.bat</span>，再双击 <span class="mono">start_forge.bat</span>。核心只依赖 Python 标准库。</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  Forge Agent · MIT · <span data-en>built by</span><span data-zh>作者</span> Lisheng Ni ·
+  <a href="https://github.com/Nathan-code-development/forge-agent">GitHub</a>
+</div></footer>
+
+<script>
+(function(){
+  // language toggle (in-memory; remembers choice when storage is available)
+  var html=document.documentElement, btn=document.getElementById('lang');
+  function set(zh){ html.classList.toggle('zh',zh); html.lang=zh?'zh-CN':'en'; btn.textContent=zh?'EN':'中文';
+    try{localStorage.setItem('forge-lang',zh?'zh':'en')}catch(e){} }
+  var pref=null; try{pref=localStorage.getItem('forge-lang')}catch(e){}
+  set(pref ? pref==='zh' : /^zh/i.test(navigator.language||''));
+  btn.onclick=function(){ set(!html.classList.contains('zh')); };
+
+  // replay chart
+  var data=[["R1",6.5],["R2",8.5],["R3",8.5],["R4",8.0],["R5",null],["R6",9.0],["R7",8.0],["R8",9.5]];
+  var svg=document.getElementById('chart'), W=900,H=300,L=46,R=20,T=24,B=40, ns='http://www.w3.org/2000/svg';
+  function el(n,a,txt){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e;}
+  function y(v){return T+(10-v)/(10-5)*(H-T-B);}
+  var step=(W-L-R)/data.length;
+  for(var g=5;g<=10;g++){ el('line',{x1:L,x2:W-R,y1:y(g),y2:y(g),stroke:'#24314d','stroke-width':1});
+    el('text',{x:L-10,y:y(g)+4,fill:'#93a0b8','font-size':12,'text-anchor':'end'},g); }
+  el('line',{x1:L,x2:W-R,y1:y(10),y2:y(10),stroke:'#5cc8ff','stroke-width':1.5,'stroke-dasharray':'6 5'});
+  el('text',{x:W-R,y:y(10)-7,fill:'#5cc8ff','font-size':12,'text-anchor':'end'},'Claude Opus = 10');
+  data.forEach(function(d,i){
+    var cx=L+step*i+step/2, bw=step*0.52;
+    el('text',{x:cx,y:H-B+22,fill:'#93a0b8','font-size':13,'text-anchor':'middle'},d[0]);
+    if(d[1]==null){ el('text',{x:cx,y:y(6.2),fill:'#93a0b8','font-size':12,'text-anchor':'middle'},'diag.'); return; }
+    var last=i===data.length-1;
+    el('rect',{x:cx-bw/2,y:y(d[1]),width:bw,height:(H-B)-y(d[1]),rx:5,fill:last?'#ff8a3d':'#2b4d7a'});
+    el('text',{x:cx,y:y(d[1])-8,fill:last?'#ff8a3d':'#e6ebf5','font-size':14,'font-weight':700,'text-anchor':'middle'},d[1].toFixed(1));
+  });
+
+  // illustrative terminal
+  var lines=[
+    ['c-a','forge › '],['','integrate Sprint 2 into frontend + backend, ship both zips\n\n'],
+    ['c-m','[plan] '],['','1 audit what is already integrated  2 baseline tests  3 integrate  4 regress  5 build  6 package\n'],
+    ['c-b','[tool] '],['','search  sufficiency|evidence_status  → not found in backend\n'],
+    ['c-b','[tool] '],['','test_matrix save_as=baseline  → baseline saved, pre-existing failures recorded\n'],
+    ['c-b','[tool] '],['','edit  rag_tools.py · graph.py · agent_bp.py · types.ts …\n'],
+    ['c-b','[tool] '],['','test_matrix compare=baseline  → 0 new failures · 1 flaky (re-run on both trees)\n'],
+    ['c-b','[tool] '],['','npm run build  → ok\n'],
+    ['c-w','[check] '],['','runtime risk: rank_bm25 is commented out in requirements.txt but imported\n'],
+    ['c-bad','[critic] '],['','FAIL  — package dropped chroma_data/ and cache/ without saying so\n'],
+    ['c-b','[tool] '],['','package  → warns about data dirs; report updated\n'],
+    ['c-ok','[critic] '],['','PASS\n'],
+    ['c-ok','[done] '],['','report with verified items, runtime risks and open product decisions\n']
+  ];
+  var tty=document.getElementById('tty'), reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function render(n){ tty.innerHTML=''; var left=n;
+    for(var i=0;i<lines.length&&left>0;i++){ var t=lines[i][1].slice(0,left); left-=lines[i][1].length;
+      var s=document.createElement('span'); if(lines[i][0]) s.className=lines[i][0]; s.textContent=t; tty.appendChild(s);} }
+  var total=lines.reduce(function(a,l){return a+l[1].length},0);
+  if(reduce){ render(total); return; }
+  var k=0; (function tick(){ k+=3; render(k); if(k<total) setTimeout(tick,14); else setTimeout(function(){k=0;tick();},6000); })();
+})();
+</script>
+</body>
+</html>

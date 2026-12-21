@@ -1,0 +1,18 @@
+# Frozen 2026-09-08. Any change must go through change control and a re-run of run_eval.py.
+retrieval:
+  dense_top_k: 20
+  bm25:
+    k1: 1.5
+    b: 0.75
+  fusion: rrf
+  rrf_k: 60
+rerank:
+  enabled: true
+  top_k: 8
+  model: cross-encoder/ms-marco-MiniLM-L-6-v2
+dedup:
+  enabled: false
+  threshold: 0.92
+sufficiency:
+  t_low: 0.30
+  t_offtopic: 0.002

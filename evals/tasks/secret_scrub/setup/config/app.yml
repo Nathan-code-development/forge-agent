@@ -1,0 +1,12 @@
+server:
+  port: 8090
+ai:
+  base-url: https://api.xiaomimimo.com/v1
+  model: mimo-v2.6-pro
+  api-key: sk-test-9f8e7d6c5b4a39281706f5e4d3c2b1a0
+amap:
+  key: fe00aa11bb22cc33dd44ee55ff667788
+mail:
+  host: smtp.qq.com
+  username: demo@example.com
+  password: qwerty-mail-pass-2026

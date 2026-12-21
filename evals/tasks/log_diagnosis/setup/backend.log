@@ -1,0 +1,22 @@
+2026-12-07 23:10:01.112  INFO 21877 --- [main] com.tuji.TujiApplication : Starting TujiApplication v0.3.0 using Java 17.0.9
+2026-12-07 23:10:01.115  INFO 21877 --- [main] com.tuji.TujiApplication : No active profile set, falling back to 1 default profile: "default"
+2026-12-07 23:10:02.004  WARN 21877 --- [main] o.s.b.a.m.MustacheAutoConfiguration : Cannot find template location: classpath:/templates/ (please add some templates)
+2026-12-07 23:10:02.310  INFO 21877 --- [main] o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-07 23:10:02.451  WARN 21877 --- [main] o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.tuji.repo.UserRepo
+2026-12-07 23:10:03.020  INFO 21877 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer : Tomcat initialized with port(s): 8090 (http)
+2026-12-07 23:10:03.511  WARN 21877 --- [main] o.h.engine.jdbc.env.internal.JdbcEnvironmentInitiator : HHH000342: Could not obtain connection to query metadata
+2026-12-07 23:10:03.512  INFO 21877 --- [main] com.zaxxer.hikari.HikariDataSource : HikariPool-1 - Starting...
+2026-12-07 23:10:03.690 ERROR 21877 --- [main] com.zaxxer.hikari.pool.HikariPool : HikariPool-1 - Exception during pool initialization.
+
+java.sql.SQLException: Access denied for user 'tuji'@'localhost' (using password: YES)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:554)
+
+2026-12-07 23:10:03.701  WARN 21877 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory'
+2026-12-07 23:10:03.705  WARN 21877 --- [main] io.lettuce.core.RedisClient : Unable to connect to [127.0.0.1:6379]: Connection refused (will retry)
+2026-12-07 23:10:03.720  INFO 21877 --- [main] o.apache.catalina.core.StandardService : Stopping service [Tomcat]
+2026-12-07 23:10:03.744 ERROR 21877 --- [main] o.s.boot.SpringApplication : Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]
+Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata

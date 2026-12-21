@@ -1,0 +1,2888 @@
+order_id,order_date,customer,region,amount,status
+SO-100436,2026-07-02,user041@example.com,South,748.41,PAID
+SO-101225,21/10/2026,user045@example.com,North,$907.20,paid
+SO-102018,2026-06-25,user038@example.com,East,"$2,221.09",paid
+SO-100469,18/10/2026,User046@example.com ,west,1138.02,PAID
+SO-102512,2026-10-25,user001@example.com,East,USD 2235.35,paid
+SO-100851,May 15 2026,user002@example.com,  NORTH ,"$2,128.62",refunded
+SO-101723,Mar 3 2026,User021@example.com ,South,USD 1158.13,paid
+SO-101037,2026-08-17,user024@example.com,  SOUTH ,"$2,348.55", Paid 
+SO-101882,2026-09-10,user005@example.com,East,$466.27,paid
+SO-101485,19/11/2026,User055@example.com ,South,"$1,208.60",paid
+SO-100023,27/06/2026,user015@example.com, West,USD 1415.92, Refunded 
+SO-102168,17/12/2026,  USER006@EXAMPLE.COM,  NORTH ,1217.62,paid
+SO-100597,2025-12-01,user010@example.com,west,278.8,CANCELLED
+SO-100777,21/04/2026,user019@example.com,North,1267.94,CANCELLED
+SO-100167,2026-05-20,user033@example.com,  SOUTH ,2222.81,paid
+SO-100059,19/06/2026,user053@example.com,East,,paid
+SO-100187,2026-11-21,user033@example.com,north,2332.38,PAID
+SO-101001,06/11/2026,user041@example.com,North,1315.81,paid
+SO-100101,May 21 2026,User031@example.com , West,  380.66 , Paid 
+SO-100837,Jan 25 2026,user024@example.com, West,USD 511.48,paid
+SO-100132,13/11/2026,User056@example.com , South,  875.97 ,paid
+SO-101780,2026-03-12,user043@example.com,north,1940.5,paid
+SO-100777,21/04/2026,user019@example.com,North,  1259.48 ,paid
+SO-100412,2026-12-06,user058@example.com,West,$256.99,paid
+SO-100771,2026-12-13,user019@example.com,  NORTH ,264.06,paid
+SO-100442,20/06/2026,  USER020@EXAMPLE.COM,  EAST ,2010.81,paid
+SO-100698,2026-04-11,user001@example.com, East,USD 1842.65, Paid 
+SO-100855,2026-09-05,  USER005@EXAMPLE.COM,North,  543.08 ,paid
+SO-100301,2026-04-07,User050@example.com ,,1456.86, Cancelled 
+SO-100299,2026-02-25,  USER054@EXAMPLE.COM,north,USD 1255.54, Paid 
+SO-100758,30/09/2026,user014@example.com,East,1400.84, Paid 
+SO-100133,2026-02-22,user047@example.com,  NORTH ,  1948.15 ,paid
+SO-100285,2026-10-21,user016@example.com, East,328.92,CANCELLED
+SO-100979,2026-08-05,user029@example.com, West,"$1,151.18", Cancelled 
+SO-100837,Jan 25 2026,user024@example.com, West,USD 511.48,paid
+SO-100234,2026-05-18,user041@example.com,East,"$2,359.15",paid
+SO-100442,2026-06-20,  USER020@EXAMPLE.COM,east,2005.64, Refunded 
+SO-101541,Feb 26 2026,user039@example.com,north,  312.55 ,paid
+SO-101410,2026-04-10,  USER055@EXAMPLE.COM,South,950.00,paid
+SO-100062,03/09/2026,user036@example.com,  NORTH ,USD 1726.56, Paid 
+SO-100597,Dec 1 2025,user010@example.com,West,USD 237.54,paid
+SO-101039,10/07/2026,user027@example.com,west,$403.53,REFUNDED
+SO-100349,2026-04-21,user037@example.com,east,$353.21,paid
+SO-100860,2026-08-22,  USER015@EXAMPLE.COM,East,USD 266.96,paid
+SO-100534,2026-12-02,user023@example.com, West,224.68,paid
+SO-101951,2026-07-15,  USER031@EXAMPLE.COM,east,  1773.91 ,REFUNDED
+SO-100285,21/10/2026,user016@example.com, East,  283.79 ,PAID
+SO-101681,13/03/2026,User006@example.com ,  WEST ,  2226.33 ,paid
+SO-102515,Oct 5 2026,user010@example.com,east,1433.12,
+SO-100206,2026-12-17,  USER014@EXAMPLE.COM,  NORTH ,1929.93,paid
+SO-101696,2026-06-09,user046@example.com,South,USD 2369.01,refunded
+SO-101577,20/10/2026,  USER024@EXAMPLE.COM,north,USD 1923.01,refunded
+SO-102386,Dec 30 2026,user048@example.com,West,$797.38,REFUNDED
+SO-100019,12/08/2026,  USER006@EXAMPLE.COM,West,  947.33 , Paid 
+SO-101525,Jun 6 2026,user049@example.com,  SOUTH ,919.7,paid
+SO-100300,23/12/2025,User016@example.com ,South,USD 85.14,REFUNDED
+SO-100803,05/12/2026,  USER039@EXAMPLE.COM,North,2130.96,paid
+SO-101241,2026-08-26,User008@example.com ,,"$1,063.45", Paid 
+SO-101503,Oct 20 2026,user024@example.com, West,"$2,028.93",paid
+SO-101408,2026-09-04,  USER010@EXAMPLE.COM,East,USD 1868.42, Paid 
+SO-101850,28/03/2026,user057@example.com,North,558.95,paid
+SO-100360,19/12/2025,user031@example.com,South,  1205.64 ,paid
+SO-101775,2026-10-08,  USER020@EXAMPLE.COM,North,721.11, Paid 
+SO-101174,2026-01-12,user019@example.com,south,USD 416.76,CANCELLED
+SO-101285,13/05/2026,  USER045@EXAMPLE.COM,,$79.88,refunded
+SO-101193,12/08/2026,User036@example.com ,,1052.35,PAID
+SO-101348,Oct 18 2026,user031@example.com,East,"$1,413.84",paid
+SO-102356,Aug 18 2026,  USER052@EXAMPLE.COM,North,USD 786.07,paid
+SO-102087,2026-11-06,user024@example.com, North,2051.09,paid
+SO-100101,May 21 2026,User031@example.com , West,  380.66 , Paid 
+SO-102087,Nov 6 2026,user024@example.com,North,"$2,044.80",paid
+SO-102497,18/12/2025,user007@example.com,  NORTH ,$972.15,paid
+SO-102071,16/01/2026,user021@example.com,west,  1603.38 , Paid 
+SO-101615,2026-04-21,user057@example.com, West,"$1,717.13",paid
+SO-100185,Sep 26 2026,  USER056@EXAMPLE.COM,South,1082.33,paid
+SO-101057,2026-05-06,user006@example.com,East,"$2,368.92",PAID
+SO-102420,2026-11-18,user056@example.com, North,N/A,PAID
+SO-100491,2026-09-26,User010@example.com ,south,1976.92,paid
+SO-102196,2026-02-08,  USER023@EXAMPLE.COM,West,  1083.27 , Paid 
+SO-102439,2026-07-20,user039@example.com,North,587.57, Paid 
+SO-100767,2026-04-27,User047@example.com ,North,2079.51,paid
+SO-102153,21/01/2026,user026@example.com, East,2148.03,paid
+SO-101419,2026-12-25,user050@example.com,East,1738.4,paid
+SO-102324,2026-04-04,user029@example.com,North,  1805.62 ,paid
+SO-101155,02/05/2026,user029@example.com,  WEST ,2081.4,paid
+SO-102489,2026-03-24,user026@example.com, South,1840.98,cancelled
+SO-102426,2026-09-08,  USER018@EXAMPLE.COM,South,USD 701.38,paid
+SO-102189,2026-01-21,User055@example.com ,North,"$1,646.97",paid
+SO-101195,19/02/2026,user050@example.com,north,"$1,099.28", Cancelled 
+SO-102496,2026-07-12,user057@example.com,South,476.33, Refunded 
+SO-102125,2026-02-03,user033@example.com,South,USD 2135.83, Paid 
+SO-102563,2026-03-17,  USER058@EXAMPLE.COM,south,-12.00,paid
+SO-101410,2026-04-10,  USER055@EXAMPLE.COM,South,N/A,paid
+SO-102241,2026-01-01,user027@example.com,West,2400.49,REFUNDED
+SO-101615,2026-04-21,user057@example.com, West,N/A,paid
+SO-100610,2026-08-16,user046@example.com,south,"$1,394.72", Cancelled 
+SO-101609,21/09/2026,user055@example.com,East,USD 1822.68,PAID
+SO-100622,17/10/2026,user025@example.com,,1740.8,paid
+SO-100356,05/02/2026,user019@example.com,  SOUTH ,878.33,paid
+SO-102239,15/04/2026,user058@example.com, West,2488.40,paid
+SO-100855,Sep 5 2026,  USER005@EXAMPLE.COM,north,513.68,PAID
+SO-102540,2026-10-13,user056@example.com,west,1023.63,paid
+SO-100094,2026-01-01,user010@example.com,East,1789.20, Paid 
+SO-100312,May 30 2026,user034@example.com,West,USD 2009.24,paid
+SO-101260,Oct 15 2026,User018@example.com ,  WEST ,1307.48,paid
+SO-101628,2026-02-27,User002@example.com ,North,1703.63,refunded
+SO-100108,Oct 1 2026,  USER027@EXAMPLE.COM,west,1992.67,paid
+SO-102068,2026-11-10,user049@example.com,West,"$1,624.98",paid
+SO-100050,28/11/2026,user047@example.com,West,  2221.69 ,paid
+SO-101858,08/07/2026,user056@example.com,west,  2191.62 ,paid
+SO-100610,2026-08-16,user046@example.com,south,1388.60, Paid 
+SO-102487,Jul 14 2026,user020@example.com,west,  776.24 ,paid
+SO-101602,17/02/2026,user016@example.com,  WEST ,$627.21,PAID
+SO-101032,Dec 25 2025,User057@example.com ,South,"$1,190.83",paid
+SO-100037,2026-09-05,user048@example.com,East,1180.76,PAID
+SO-102296,2026-04-06,  USER044@EXAMPLE.COM,South,1076.42,
+SO-101983,2026-03-29,  USER003@EXAMPLE.COM, South,680.78,paid
+SO-101660,2026-09-21,User050@example.com , West,  165.89 ,CANCELLED
+SO-102023,Aug 22 2026,user006@example.com,West,2411.36, Paid 
+SO-101850,2026-03-28,user057@example.com,  NORTH ,521.15,paid
+SO-100125,09/09/2026,user001@example.com,West,"$1,719.78",paid
+SO-101085,2025-12-17,user022@example.com,East,711.11,paid
+SO-100994,2026-10-04,user016@example.com,East,  1792.26 ,cancelled
+SO-101654,2026-07-13,user027@example.com,North,$615.13,refunded
+SO-101135,2026-10-27,user058@example.com,North,"$1,430.07", Paid 
+SO-101878,09/10/2026,user043@example.com,South,2162.52, Paid 
+SO-101614,09/02/2026,User048@example.com ,north,  2499.77 ,refunded
+SO-101525,2026-06-06,user049@example.com,South,  878.70 ,PAID
+SO-101805,2026-08-27,user009@example.com,east,  419.71 ,refunded
+SO-102370,Dec 22 2026,  USER044@EXAMPLE.COM,North,1371.58,PAID
+SO-102292,20/10/2026,  USER029@EXAMPLE.COM,East,  438.98 ,paid
+SO-101137,2026-02-04,user027@example.com,  SOUTH ,1823.78,pending
+SO-101479,Mar 6 2026,user009@example.com,  EAST ,568.89,paid
+SO-100687,Sep 8 2026,  USER037@EXAMPLE.COM,  NORTH ,"$1,910.77", Cancelled 
+SO-100680,2025-12-11,user054@example.com,,2358.07,paid
+SO-102131,2026-06-18,user036@example.com, West,1303.23,refunded
+SO-101703,09/02/2026,  USER005@EXAMPLE.COM,  SOUTH ,  2400.09 ,paid
+SO-100276,Jan 17 2026,user029@example.com, North,1553.82,paid
+SO-100941,2025-12-09,user016@example.com,West,2335.56,refunded
+SO-100417,23/01/2026,User054@example.com ,East,2304.56,cancelled
+SO-101313,2026-05-12,user014@example.com, East,2051.84,paid
+SO-101603,2026-07-09,User037@example.com ,south,2407.44, Paid 
+SO-100258,13/07/2026,user000@example.com,north,"$1,932.50",paid
+SO-100709,01/06/2026,user007@example.com,East,1089.96,REFUNDED
+SO-101925,2026-04-28,user052@example.com,North,"$1,392.63", Refunded 
+SO-100417,23/01/2026,User054@example.com ,East,"$2,290.49",cancelled
+SO-100036,2025-12-17,user025@example.com,north,"$1,521.46", Paid 
+SO-102421,2026-05-18,user034@example.com, East,$772.32,paid
+SO-100405,15/12/2026,User001@example.com ,west,"$1,323.45",paid
+SO-100751,28/01/2026,user031@example.com,  EAST ,  478.01 , Paid 
+SO-100236,29/12/2026,user048@example.com,South,1783.43,cancelled
+SO-101479,Mar 6 2026,user009@example.com,  EAST ,568.89,paid
+SO-101395,2026-01-11,User006@example.com ,  NORTH ,1750.63,PAID
+SO-101567,2026-09-23,user017@example.com,West,2114.51,PAID
+SO-100695,Jul 30 2026,user026@example.com,,  397.39 ,PAID
+SO-100532,2026-08-15,user017@example.com,North,USD 1133.95,PAID
+SO-102015,Apr 1 2026,User046@example.com ,east,2060.16,cancelled
+SO-100091,Feb 28 2026,user002@example.com,South,"$1,352.34", Refunded 
+SO-102517,2026-08-19,user004@example.com,east,USD 115.51,PAID
+SO-100386,Feb 14 2026,user048@example.com,South,1752.08,refunded
+SO-102568,Feb 24 2026,user036@example.com,east,858.62,CANCELLED
+SO-100972,2026-03-05,user010@example.com,South,USD 643.92,paid
+SO-100950,2026-09-12,user002@example.com, South,1568.33,paid
+SO-102425,2026-01-04,user045@example.com, West,1382.45, Paid 
+SO-100201,2026-06-03,  USER029@EXAMPLE.COM,West,551.95,PAID
+SO-102358,2026-01-21,user038@example.com, East,$983.41,refunded
+SO-102593,2026-03-01,  USER022@EXAMPLE.COM,North,288.08,PAID
+SO-100002,30/01/2026,user022@example.com,North,1496.57,paid
+SO-101786,11/07/2026,  USER027@EXAMPLE.COM,  EAST ,USD 1823.01,PAID
+SO-102568,Feb 24 2026,user036@example.com,East,  839.47 ,paid
+SO-101007,Jan 23 2026,  USER048@EXAMPLE.COM,north,1904.67, Cancelled 
+SO-100447,2026-06-28,user046@example.com, East,"$1,656.74",paid
+SO-101152,02/03/2026,user057@example.com,  EAST ,846.97,cancelled
+SO-101395,Jan 11 2026,User006@example.com , North,1733.02,paid
+SO-101352,2026-12-29,user059@example.com,West,528.45,paid
+SO-101848,14/03/2026,  USER050@EXAMPLE.COM,  EAST ,$205.86, Paid 
+SO-101088,04/12/2026,user038@example.com,East,1744.75,paid
+SO-102120,22/12/2026,user049@example.com,East,USD 657.97,paid
+SO-102458,2026-07-30,User040@example.com ,West,371.93,paid
+SO-100864,01/01/2026,user006@example.com, East,USD 1876.22,paid
+SO-100900,Dec 8 2026,user046@example.com, North,"$1,101.85",paid
+SO-100982,13/12/2026,user057@example.com,north,,PAID
+SO-100301,2026-04-07,User050@example.com ,,1432.65,paid
+SO-100887,2026-12-25,user024@example.com,  SOUTH ,1531.91,refunded
+SO-101948,10/03/2026,user005@example.com,,  1683.10 ,paid
+SO-100260,Dec 13 2026,user004@example.com,North,565.21,PAID
+SO-101107,2026-04-18,  USER019@EXAMPLE.COM, South,1866.68,paid
+SO-100831,2026-02-16,user027@example.com,East,  1406.77 ,PAID
+SO-100370,2026-09-15,user036@example.com,west,2235.4,PAID
+SO-100277,2026-03-28,  USER024@EXAMPLE.COM,east,USD 1076.63,paid
+SO-100229,04/09/2026,User014@example.com ,  WEST ,897.02,paid
+SO-100599,Dec 18 2026,user006@example.com,North,$873.74,paid
+SO-102040,2026-01-07,user000@example.com,north,1620.64,paid
+SO-100229,2026-09-04,User014@example.com ,West,881.28,paid
+SO-100007,2026-11-03,User007@example.com ,North,896.64,paid
+SO-101007,2026-01-23,  USER048@EXAMPLE.COM, North,1856.70,paid
+SO-100137,2026-11-01,user056@example.com,south,1630.03,PAID
+SO-101982,2026-05-25,user036@example.com,,253.15,PAID
+SO-101708,2026-05-01,user056@example.com,East,1785.07,paid
+SO-100959,10/09/2026,  USER019@EXAMPLE.COM,north,  195.25 ,PAID
+SO-102449,14/10/2026,User034@example.com ,South,  2055.32 , Paid 
+SO-100791,May 16 2026,  USER001@EXAMPLE.COM,South,USD 1132.53,paid
+SO-100205,25/11/2026,user045@example.com,South,"$1,751.78",cancelled
+SO-100446,Apr 4 2026,user000@example.com,West,1836.45, Paid 
+SO-102015,01/04/2026,User046@example.com ,east,2045.64,paid
+SO-100721,2026-03-15,  USER036@EXAMPLE.COM,east,  1135.62 , Paid 
+SO-100128,Aug 17 2026,user048@example.com,East,  2455.42 ,cancelled
+SO-100754,22/05/2026,user034@example.com, South,"$2,101.21", Paid 
+SO-100306,2026-08-28,user045@example.com,West,"$1,123.67",paid
+SO-101113,2026-04-25,  USER053@EXAMPLE.COM,South,USD 443.72,PAID
+SO-102480,05/12/2026,  USER043@EXAMPLE.COM,north,1342.39, Paid 
+SO-100446,Apr 4 2026,user000@example.com,West,1836.45, Paid 
+SO-102388,2026-09-01,user037@example.com, East,641.09,PAID
+SO-102321,2025-12-24,user015@example.com,,1006.39,PAID
+SO-101033,2026-02-25,user050@example.com,East,852.47,REFUNDED
+SO-100089,Mar 12 2026,User032@example.com ,South,1195.75, Paid 
+SO-100607,Apr 3 2026,user012@example.com,East,$383.74,paid
+SO-100970,2026-04-19,  USER023@EXAMPLE.COM,,1589.24,paid
+SO-100092,2026-12-17,User050@example.com ,West,1063.16,refunded
+SO-101492,2026-05-07,user005@example.com, North,887.88,paid
+SO-100453,Jun 3 2026,User058@example.com ,West,"$2,355.04", Paid 
+SO-102280,12/11/2026,user018@example.com,  WEST ,2268.42,paid
+SO-100128,17/08/2026,user048@example.com,East,2408.64, Paid 
+SO-100763,Sep 29 2026,user049@example.com,East,$208.52,CANCELLED
+SO-100089,Mar 12 2026,User032@example.com ,south,"$1,157.58",paid
+SO-102220,2026-10-23,user020@example.com, West,  921.37 ,paid
+SO-101768,Jun 16 2026,user046@example.com,South,  992.70 ,paid
+SO-102558,03/07/2026,user011@example.com,West,483.65,PAID
+SO-100919,16/09/2026,user008@example.com, East,$177.06,paid
+SO-101651,2026-01-01,user053@example.com,west,325.56,paid
+SO-101862,Dec 29 2026,user047@example.com,East,USD 596.09,PAID
+SO-102251,2026-12-11,user001@example.com,  EAST ,2442.43,PAID
+SO-101202,2026-09-10,user050@example.com,  WEST ,  2082.78 ,PAID
+SO-101713,08/08/2026,user033@example.com,North,1094.40,paid
+SO-100722,2026-08-08,  USER012@EXAMPLE.COM,West,964.11,paid
+SO-100902,20/10/2026,user036@example.com,  NORTH ,"$2,374.01",paid
+SO-100352,05/09/2026,user008@example.com,South,1555.97,paid
+SO-102251,11/12/2026,user001@example.com,  EAST ,2428.24,paid
+SO-102323,2026-01-24,  USER051@EXAMPLE.COM,east,USD 2014.99,PAID
+SO-102027,09/08/2026,user047@example.com,North,483.56,paid
+SO-102366,20/02/2026,user040@example.com,West,272.84,paid
+SO-101359,2026-10-21,  USER024@EXAMPLE.COM,  SOUTH ,292.55,cancelled
+SO-102258,2026-10-08,user010@example.com,North,1600.23,paid
+SO-101399,Dec 15 2025,user008@example.com,  SOUTH ,560.58,PAID
+SO-101660,2026-09-21,User050@example.com , West,$144.85,paid
+SO-100190,11/10/2026,user021@example.com,North,42.21,PAID
+SO-101637,25/04/2026,  USER008@EXAMPLE.COM,east,$541.59,REFUNDED
+SO-101838,2026-11-29,user050@example.com, North,2124.26,paid
+SO-101208,09/05/2026,user032@example.com,South,  1654.92 ,paid
+SO-101846,2026-02-13,user022@example.com,West,$888.26,cancelled
+SO-100376,2026-05-09,user042@example.com,West,$670.23,paid
+SO-102264,11/08/2026,user000@example.com,east,"$1,137.92",paid
+SO-100548,Jun 8 2026,user022@example.com,West,1183.49,paid
+SO-100902,20/10/2026,user036@example.com,  NORTH ,"$2,374.01",paid
+SO-101973,2026-08-11,user044@example.com,West,  675.86 ,refunded
+SO-100055,2026-12-28,user021@example.com,west,  691.24 ,PAID
+SO-102170,2025-12-12,user019@example.com,east,2409.45, Paid 
+SO-102112,2026-05-20,User011@example.com ,East,USD 2297.12,cancelled
+SO-100181,2026-01-02,user052@example.com, East,2073.06, Refunded 
+SO-101529,Feb 4 2026,  USER046@EXAMPLE.COM,  NORTH ,  564.29 ,paid
+SO-100988,2026-07-05,user019@example.com,west,232.89,PAID
+SO-100480,2025-12-08,User026@example.com ,  EAST ,$658.90,PAID
+SO-101148,2026-04-14,User017@example.com ,  NORTH ,"$1,856.17", Paid 
+SO-100008,2026-08-21,User055@example.com ,West,1961.5,PAID
+SO-101782,Mar 1 2026,  USER042@EXAMPLE.COM,West,USD 203.46,CANCELLED
+SO-102043,01/12/2026,user013@example.com,West,668.6,cancelled
+SO-101946,Sep 13 2026,user057@example.com,west,1279.48,paid
+SO-101339,Apr 12 2026,User047@example.com ,east,  209.74 ,paid
+SO-102350,2026-01-15,user017@example.com, West,1841.44,paid
+SO-102161,Apr 11 2026,  USER008@EXAMPLE.COM,South,  1840.64 ,PAID
+SO-102280,2026-11-12,user018@example.com,west,"$2,235.09",paid
+SO-100402,2026-05-19,user052@example.com,East,1282.95,paid
+SO-100974,2026-05-22,user006@example.com,North,1487.95,paid
+SO-100233,19/09/2026,user007@example.com,East,659.23,paid
+SO-100489,2025-12-17,user027@example.com,North,2481.58, Paid 
+SO-101657,17/07/2026,user011@example.com,east,USD 1814.64,paid
+SO-101289,2026-10-22,  USER043@EXAMPLE.COM,West,1248.77,paid
+SO-100538,01/01/2026,User025@example.com ,south,USD 2030.88,paid
+SO-101218,16/08/2026,user021@example.com,  EAST ,1636.75,PAID
+SO-101712,2026-03-17,user015@example.com,  WEST ,640.83,paid
+SO-100924,2026-07-06,user019@example.com,West,997.33, Refunded 
+SO-100458,2026-01-19,user052@example.com,West,$636.16,paid
+SO-100988,2026-07-05,user019@example.com,west,232.89,PAID
+SO-100773,2026/03/05,  USER005@EXAMPLE.COM, East,USD 1284.89,paid
+SO-100920,2026-10-22,User012@example.com ,South,"$1,960.58",paid
+SO-100307,21/04/2026,User028@example.com ,north,  452.09 ,PAID
+SO-102532,15/05/2026,user011@example.com,West,$654.19,REFUNDED
+SO-100911,2026-06-03,user017@example.com,  NORTH ,2415.00,PAID
+SO-101375,13/11/2026,user027@example.com,  EAST ,"$1,030.23",refunded
+SO-102055,02/11/2026,user059@example.com, North,  2476.78 ,paid
+SO-100525,Dec 22 2026,  USER004@EXAMPLE.COM,East,1077.68,PAID
+SO-100040,2026-07-01,user002@example.com,North,154.32,paid
+SO-101130,2026-09-26,user025@example.com,North,$501.85,paid
+SO-100141,02/08/2026,user001@example.com,east,559.61,PAID
+SO-100204,2026-01-17,  USER056@EXAMPLE.COM,south,USD 966.89,paid
+SO-101752,Mar 26 2026,User051@example.com ,  NORTH ,  672.67 ,paid
+SO-100886,2026-11-17,user015@example.com, North,1268.07, Paid 
+SO-101642,2026-06-28,user036@example.com, West,1567.15,refunded
+SO-102337,07/07/2026,user038@example.com,  SOUTH ,  667.64 ,PAID
+SO-101806,2026-01-13,user016@example.com,East,2183.84,paid
+SO-101372,2026-09-26,User042@example.com ,South,$534.25,paid
+SO-101347,07/07/2026,user019@example.com,  NORTH ,726.34,PAID
+SO-100628,2026-12-25,user010@example.com, South,"$1,852.30", Paid 
+SO-101987,05/08/2026,  USER041@EXAMPLE.COM, West,40.58,paid
+SO-100524,27/01/2026,user024@example.com,  NORTH ,USD 637.74, Paid 
+SO-100968,12/01/2026,User023@example.com ,,141.06, Paid 
+SO-101518,Jul 23 2026,  USER032@EXAMPLE.COM, East,  94.10 ,paid
+SO-100419,2026-01-06,user029@example.com,South,1589.60,paid
+SO-101881,2026-06-21,user010@example.com,  WEST ,438.34,paid
+SO-100366,2026-10-19,  USER056@EXAMPLE.COM,  WEST ,$456.82,paid
+SO-101492,2026-05-07,user005@example.com, North,N/A,paid
+SO-100341,2026-03-01,user024@example.com,  EAST ,USD 1801.18,PAID
+SO-100324,2026-06-17,user016@example.com, East,USD 2282.61,PAID
+SO-101361,Jun 24 2026,user047@example.com,West,2374.70,paid
+SO-102250,2026-08-03,user016@example.com,south,  2115.44 ,refunded
+SO-101733,2026-08-12,User015@example.com ,East,$867.32,PAID
+SO-101993,Jul 21 2026,User026@example.com ,east,161.54,cancelled
+SO-100543,16/03/2026,  USER013@EXAMPLE.COM,East,1682.77,paid
+SO-100921,01/01/2026,user052@example.com, North,USD 975.65,paid
+SO-100922,2026-03-27,user047@example.com,West,USD 2173.12,paid
+SO-100204,17/01/2026,  USER056@EXAMPLE.COM,south,959.13,PAID
+SO-101529,Feb 4 2026,  USER046@EXAMPLE.COM,  NORTH ,  564.29 ,paid
+SO-102190,2026-08-30,user004@example.com,north,1157.12,paid
+SO-100912,2026-08-02,user016@example.com,North,791.14,unknown
+SO-101738,2026-03-09,user004@example.com,North,1248.05, Paid 
+SO-101467,05/03/2026,user034@example.com,East,"$2,032.19",paid
+SO-100673,May 10 2026,user004@example.com,East,1864.50,cancelled
+SO-101351,2026-07-10,user019@example.com,  EAST ,1742.97,refunded
+SO-100045,2026-08-11,user009@example.com, West,1571.25,PAID
+SO-101993,2026-07-21,User026@example.com ,East,130.36, Paid 
+SO-102013,2026-03-04,user031@example.com,West,473.94,paid
+SO-100637,2026-10-01,user044@example.com,east,880.12,paid
+SO-100114,2026-04-19,User029@example.com ,West,  1913.49 ,PAID
+SO-101596,01/07/2026,user002@example.com, East,778.53, Paid 
+SO-102166,08/09/2026,user018@example.com,West,700.31,cancelled
+SO-101430,2026-05-31,user003@example.com,South,"$2,284.67",paid
+SO-101677,26/01/2026,user044@example.com,south,354.73,cancelled
+SO-100269,2026-12-11,  USER057@EXAMPLE.COM, North,$126.96,refunded
+SO-100493,30/05/2026,user014@example.com,North,$406.19, Paid 
+SO-101486,13/01/2026,user014@example.com,  WEST ,1300.03,cancelled
+SO-101144,Feb 6 2026,User005@example.com ,south,USD 1172.54,paid
+SO-101867,2026-03-06,user050@example.com,south,1571.55,paid
+SO-101738,2026-03-09,user004@example.com,North,1248.05, Paid 
+SO-100256,May 9 2026,User051@example.com ,,790.26,paid
+SO-100789,2026-08-23,user055@example.com,north,798.54,paid
+SO-101229,27/03/2026,user014@example.com,east,$666.49, Paid 
+SO-102518,Dec 31 2025,user023@example.com,South,1898.48,PAID
+SO-101404,27/03/2026,user002@example.com, West,424.79,paid
+SO-102284,Apr 6 2026,  USER042@EXAMPLE.COM,north,1841.47,PAID
+SO-101110,2026-10-01,User015@example.com ,west,USD 1769.50,paid
+SO-100385,2026-01-17,  USER031@EXAMPLE.COM,East,747.03,PAID
+SO-101630,25/11/2026,user013@example.com,  NORTH ,1940.03,paid
+SO-100873,2026-08-03,User026@example.com ,North,$517.96,paid
+SO-101532,Dec 23 2025,user026@example.com,North,$426.38,paid
+SO-100232,05/07/2026,User055@example.com ,  NORTH ,  781.05 ,paid
+SO-102166,2026-09-08,user018@example.com,West,$684.81,PAID
+SO-102267,2026-05-11,  USER006@EXAMPLE.COM,  WEST ,1347.59, Paid 
+SO-101814,Sep 29 2026,user037@example.com,North,163.95,refunded
+SO-101441,17/11/2026,user051@example.com,West,  2059.76 ,paid
+SO-100152,16/08/2026,user000@example.com, East,695.36,paid
+SO-100966,01/08/2026,user037@example.com, North,1349.82,paid
+SO-101232,2026-06-11,user057@example.com,  WEST ,1598.65, Refunded 
+SO-100403,2025-12-16,user007@example.com,North,174.64,PAID
+SO-100522,2026-11-22,  USER028@EXAMPLE.COM,North,"$1,521.50", Paid 
+SO-100877,29/01/2026,user047@example.com,West,  2294.16 , Paid 
+SO-100673,May 10 2026,user004@example.com,East,N/A,cancelled
+SO-102431,2026-09-22,user003@example.com,west,1830.95,PAID
+SO-101425,2026-07-12,user008@example.com, East,"$1,463.65",cancelled
+SO-101718,2026-04-10,user000@example.com,North,  2115.18 ,PAID
+SO-101938,2026-03-28,user041@example.com,south,2318.8,paid
+SO-101281,Jun 10 2026,user006@example.com,east,USD 1149.87,PAID
+SO-101456,2026-02-04,User028@example.com ,West,"$1,332.20",paid
+SO-101689,2026-06-19,user057@example.com,  EAST ,  427.84 ,cancelled
+SO-100890,Sep 5 2026,user001@example.com,north,447.14,PAID
+SO-100266,2026-05-18,user059@example.com,West,USD 1964.71,paid
+SO-101229,2026-03-27,user014@example.com,East,$641.50,paid
+SO-100235,2026-01-24,user047@example.com,  SOUTH ,1629.16,paid
+SO-100926,28/07/2026,user001@example.com,west,516.14, Paid 
+SO-100054,16/12/2026,user017@example.com,South,528.23, Paid 
+SO-101689,2026-06-19,user057@example.com,east,$418.04,paid
+SO-101999,2026-08-12,user053@example.com,North,  116.53 ,paid
+SO-101005,2026-07-11,User033@example.com ,West,-12.00,paid
+SO-101461,2026-02-19,user028@example.com, South,112.15,PAID
+SO-101851,31/02/2026,User049@example.com ,west,"$2,109.46",refunded
+SO-101590,16/12/2025,user052@example.com, East,"$2,336.47",cancelled
+SO-101903,2026-03-22,user049@example.com,South,784.64, Paid 
+SO-100890,Sep 5 2026,user001@example.com,  NORTH ,423.19,paid
+SO-100129,Dec 1 2026,user007@example.com,North,918.27,paid
+SO-100052,2026-06-01,  USER052@EXAMPLE.COM,north,1858.19,paid
+SO-100288,2026-06-30,user035@example.com,  SOUTH ,873.08,paid
+SO-100581,2026-09-15,user049@example.com,south,  160.03 , Paid 
+SO-100848,Oct 7 2026,user017@example.com,east,  197.14 ,paid
+SO-100948,2026-05-31,  USER031@EXAMPLE.COM,North,"$1,481.78", Paid 
+SO-101355,05/06/2026,User031@example.com ,  SOUTH ,USD 1023.12,paid
+SO-101725,Mar 8 2026,user045@example.com,west,423.32, Paid 
+SO-101025,Sep 7 2026,User047@example.com , South,USD 1070.46,PAID
+SO-100180,11/01/2026,user019@example.com,South,1813.28,paid
+SO-101136,29/07/2026,user026@example.com,North,"$2,346.91",paid
+SO-101677,2026-01-26,user044@example.com,  SOUTH ,337.96,PAID
+SO-100403,2025-12-16,user007@example.com,North,174.64,PAID
+SO-100745,2026-11-08,user008@example.com, West,USD 309.32,paid
+SO-102013,04/03/2026,user031@example.com, West,$470.51, Paid 
+SO-102581,2026-09-17,User025@example.com ,West,"$1,112.79",paid
+SO-102009,2026-05-21,user042@example.com,North,  1574.78 ,paid
+SO-101668,2026-01-13,  USER045@EXAMPLE.COM,West,2253.41,REFUNDED
+SO-101494,02/06/2026,user048@example.com,  EAST ,114.87,paid
+SO-101115,2026-05-01,  USER022@EXAMPLE.COM,West,1305.13,paid
+SO-100555,12/11/2026,user043@example.com,  NORTH ,2036.7, Paid 
+SO-102510,18/06/2026,user028@example.com,north,  1393.80 ,refunded
+SO-102206,31/01/2026,User001@example.com , West,USD 2192.22,
+SO-102185,31/10/2026,user048@example.com,  WEST ,$166.63, Paid 
+SO-102367,2026-05-16,user044@example.com,East,USD 1398.07,paid
+SO-100077,2026-04-05,user009@example.com,  SOUTH ,913.41, Paid 
+SO-101097,16/06/2026,user000@example.com, West,2346.94,paid
+SO-100397,2026-06-06,user018@example.com,North,"$2,438.35",paid
+SO-102381,26/10/2026,User042@example.com , West,255.32,paid
+SO-101594,2026-11-03,user046@example.com,East,"$1,725.99",paid
+SO-102228,2026-04-20,User035@example.com ,South,$17.46,paid
+SO-102185,31/10/2026,user048@example.com,  WEST ,$166.63, Paid 
+SO-100857,2026-01-06,user059@example.com,east,USD 1472.76, Paid 
+SO-101759,2026-05-14,user034@example.com, West,  178.23 ,paid
+SO-101255,2026-10-07,user005@example.com,North,"$2,311.28", Cancelled 
+SO-100666,15/08/2026,user044@example.com,  WEST ,206.34, Paid 
+SO-100313,08/08/2026,user010@example.com, West,2018.4,paid
+SO-102381,2026-10-26,User042@example.com ,  WEST ,230.37,refunded
+SO-101832,26/01/2026,user010@example.com, South,1069.38,paid
+SO-100604,2026-06-14,user059@example.com,  EAST ,392.46, Refunded 
+SO-100272,Dec 3 2025,user040@example.com,North,"$2,438.32",refunded
+SO-101423,2026-04-04,user031@example.com,South,"$1,368.15",PAID
+SO-102255,05/04/2026,User018@example.com ,West,N/A,paid
+SO-101018,Jul 9 2026,User042@example.com ,  EAST ,USD 1015.37,paid
+SO-101326,29/08/2026,user059@example.com,East,USD 2458.41,paid
+SO-101832,2026-01-26,user010@example.com,  SOUTH ,  1036.31 ,paid
+SO-100745,2026-11-08,user008@example.com,West,284.04,paid
+SO-102017,2026-04-02,user008@example.com,South,  2242.38 ,paid
+SO-101582,2026-04-10,  USER057@EXAMPLE.COM,West,USD 1134.82,pending
+SO-100172,Jan 23 2026,user048@example.com,North,  1762.18 ,paid
+SO-101210,Nov 26 2026,User041@example.com ,North,"$2,101.96",CANCELLED
+SO-101267,25/05/2026,user021@example.com,  NORTH ,  1437.36 , Paid 
+SO-101188,14/10/2026,  USER008@EXAMPLE.COM, East,1992.84,paid
+SO-100918,12/03/2026,user003@example.com,  NORTH ,12.3.4, Paid 
+SO-101721,2026-12-21,User025@example.com ,West,415.35,paid
+SO-101172,16/10/2026,user009@example.com,South,1113.09,paid
+SO-102282,2026-10-28,user018@example.com,West,"$1,264.61",REFUNDED
+SO-101379,2026-03-05,User027@example.com ,West,1020.63, Refunded 
+SO-101576,2026-02-17,user029@example.com,,2324.32,PAID
+SO-100666,15/08/2026,user044@example.com,  WEST ,N/A, Paid 
+SO-100398,Aug 3 2026,user006@example.com, South,  2152.34 ,paid
+SO-100880,2026-09-20,  USER000@EXAMPLE.COM,South,860.24, Refunded 
+SO-101590,16/12/2025,user052@example.com, East,USD 2307.97,paid
+SO-100439,2026-10-24,user014@example.com,East,"$2,345.14",paid
+SO-102574,May 9 2026,user056@example.com,  WEST ,  1738.83 ,paid
+SO-100866,24/08/2026,user022@example.com,south,1780.42,cancelled
+SO-101482,2026-06-29,user022@example.com,south,456.48,PAID
+SO-100339,2026-12-23,user002@example.com,North,-12.00,paid
+SO-101083,2026-11-02,user005@example.com,west,  657.58 ,paid
+SO-100627,2026-05-20,user026@example.com,east,575.61,paid
+SO-101125,2026-12-10,user032@example.com,South,1993.18,paid
+SO-101639,05/08/2026,user055@example.com,North,2454.28, Paid 
+SO-101028,26/06/2026,user033@example.com,  WEST ,541.45,paid
+SO-100409,05/08/2026,user038@example.com,  SOUTH ,1869.77,PAID
+SO-100931,Jan 17 2026,user017@example.com,North,"$2,365.47",paid
+SO-102565,2026-04-01,user023@example.com, South,$289.45,paid
+SO-101120,16/09/2026,user018@example.com,West,"$2,340.27", Paid 
+SO-100983,2026-05-31,user050@example.com,East,"$2,486.68",PAID
+SO-100631,Jan 19 2026,user057@example.com, East,877.16, Paid 
+SO-100398,Aug 3 2026,user006@example.com, South,N/A,paid
+SO-100983,2026-05-31,user050@example.com,East,"$2,486.68",PAID
+SO-100098,2026-01-20,  USER005@EXAMPLE.COM,  WEST ,"$1,042.87",paid
+SO-100521,Jun 25 2026,user009@example.com, West,$824.99, Paid 
+SO-101414,2026-01-02,user038@example.com,  WEST ,  2053.36 ,PAID
+SO-101558,Nov 23 2026,User022@example.com ,east,USD 1650.30,paid
+SO-101905,2026-09-20,user052@example.com,,"$1,478.70",PAID
+SO-101649,Nov 3 2026,user014@example.com, West,254.28, Paid 
+SO-102229,23/07/2026,user018@example.com,North,$531.98,PAID
+SO-100949,2026-06-09,  USER033@EXAMPLE.COM, North,$366.33,paid
+SO-100333,2026/03/05,user015@example.com, South,$315.98, Paid 
+SO-101542,2025-12-04,User025@example.com ,South,19.44,paid
+SO-101965,16/09/2026,  USER049@EXAMPLE.COM,South,USD 462.26,paid
+SO-102338,05/11/2026,user016@example.com,North,1970.17,PAID
+SO-100443,05/09/2026,user055@example.com, East,USD 1083.73, Cancelled 
+SO-102533,19/07/2026,User018@example.com ,  SOUTH ,  1814.80 ,cancelled
+SO-101325,2026-11-05,user046@example.com, East,  601.54 ,paid
+SO-101693,19/11/2026,user050@example.com,West,1903.98,cancelled
+SO-102295,2026-04-18,User020@example.com ,east,1455.11, Cancelled 
+SO-101692,26/08/2026,  USER014@EXAMPLE.COM,East,USD 2226.92,PAID
+SO-102407,2026-11-29,user006@example.com,North,  1116.34 ,REFUNDED
+SO-101328,2026-09-04,user008@example.com,East,"$2,107.19", Paid 
+SO-100973,May 14 2026,user044@example.com,North,  2479.38 ,paid
+SO-101298,10/06/2026,user055@example.com, South,$394.30, Paid 
+SO-101273,09/12/2026,User012@example.com ,West,  696.70 , Paid 
+SO-102106,2026-04-18,user016@example.com,  NORTH ,135.23, Paid 
+SO-100215,05/03/2026,user048@example.com, East,645.36,paid
+SO-100573,Sep 13 2026,  USER048@EXAMPLE.COM,west,USD 951.37,paid
+SO-100768,15/11/2026,User022@example.com ,West,997.04,refunded
+SO-102457,2026-08-05,user011@example.com,  WEST ,1214.65,paid
+SO-102122,2026-04-13,user038@example.com,west,559.34, Paid 
+SO-100178,Aug 10 2026,user024@example.com,  WEST ,1053.11,PAID
+SO-101298,10/06/2026,user055@example.com, South,$394.30, Paid 
+SO-102017,2026-04-02,user008@example.com,South,  2242.38 ,paid
+SO-101325,2026-11-05,user046@example.com, East,N/A,paid
+SO-101160,2026-06-30,  USER048@EXAMPLE.COM,East,1032.2,paid
+SO-100572,2026-10-15,  USER052@EXAMPLE.COM, West,2469.09, Paid 
+SO-100594,25/03/2026,user036@example.com,east,"$1,316.29",paid
+SO-100361,Feb 7 2026,user042@example.com, West,1467.25,PAID
+SO-102293,2026-07-05,user025@example.com,North,1239.17,paid
+SO-100901,Jun 20 2026,  USER022@EXAMPLE.COM, West,2095.08, Cancelled 
+SO-101333,30/04/2026,User019@example.com ,  EAST ,USD 2402.56, Paid 
+SO-101227,Aug 4 2026,user023@example.com,east,1756.91,CANCELLED
+SO-101224,Jul 25 2026,user038@example.com,west,637.38,paid
+SO-100275,2026-10-03,User006@example.com ,West,  1723.39 ,PAID
+SO-100281,2026-11-22,user048@example.com,East,USD 1314.08,PAID
+SO-101494,02/06/2026,user048@example.com,  EAST ,114.87,paid
+SO-101473,20/09/2026,user013@example.com,South,"$1,556.27",paid
+SO-101010,Oct 7 2026,user030@example.com,east,  920.76 ,refunded
+SO-100172,Jan 23 2026,user048@example.com,North,  1762.18 ,paid
+SO-100964,2026-09-23,user044@example.com,  SOUTH ,744.54,PAID
+SO-102038,Oct 5 2026,user009@example.com,East,USD 2165.42,paid
+SO-102533,2026-07-19,User018@example.com ,  SOUTH ,1791.22,paid
+SO-100852,Oct 5 2026,user018@example.com,West,  1274.69 ,refunded
+SO-100053,2026-12-21,User026@example.com ,north,1202.49,paid
+SO-101639,05/08/2026,user055@example.com,North,2454.28, Paid 
+SO-100825,Apr 17 2026,user003@example.com,South,  214.45 , Paid 
+SO-101645,Feb 4 2026,user038@example.com,West,USD 1873.89,PAID
+SO-101920,May 30 2026,user047@example.com, North,1325.60,cancelled
+SO-100333,2026/03/05,user015@example.com, South,$315.98, Paid 
+SO-102038,Oct 5 2026,user009@example.com,East,N/A,paid
+SO-102114,30/11/2026,user049@example.com,West,USD 366.09,paid
+SO-100021,04/04/2026,user046@example.com,east,1643.57,paid
+SO-102460,2026-05-27,user000@example.com,,"$1,001.52",paid
+SO-100927,2025-12-13,user024@example.com,South,$728.64,paid
+SO-101028,2026-06-26,user033@example.com,  WEST ,506.31,paid
+SO-101855,2026-01-31,user027@example.com,North,723.1,paid
+SO-100281,2026-11-22,user048@example.com,East,USD 1314.08,PAID
+SO-100712,2026-08-10,user041@example.com,East,$996.50,PAID
+SO-101198,16/08/2026,user059@example.com,West,USD 808.70,paid
+SO-101741,2026-12-25,user027@example.com,East,  2486.99 ,cancelled
+SO-101658,May 8 2026,  USER040@EXAMPLE.COM,East,USD 1339.45,paid
+SO-101937,2026-05-03,user003@example.com,North,"$2,134.29",paid
+SO-101176,11/12/2026,user026@example.com,west,1521.12,PAID
+SO-100700,2026-04-23,user050@example.com,  NORTH ,USD 2251.52,paid
+SO-100749,May 30 2026,  USER005@EXAMPLE.COM, North,$176.04,paid
+SO-101741,2026-12-25,user027@example.com,East,"$2,474.60",PAID
+SO-102274,2026-04-19,user048@example.com,East,USD 1357.50,paid
+SO-100778,2026-03-28,user016@example.com,west,625.18, Paid 
+SO-100083,12/11/2026,  USER046@EXAMPLE.COM,West,1053.8,cancelled
+SO-101693,Nov 19 2026,user050@example.com,West,1884.12,PAID
+SO-101006,2026-02-15,user058@example.com,North,1200.28, Paid 
+SO-102409,2026-05-06,user013@example.com, West,309.08,PAID
+SO-101017,Nov 15 2026,user052@example.com,South,21.92,pending
+SO-100431,2026-03-05,user027@example.com,South,678.78,paid
+SO-101453,2026-02-13,user043@example.com, West,1899.74,paid
+SO-100134,2026-07-06,user033@example.com,  SOUTH ,"$2,301.00",paid
+SO-101631,06/08/2026,user031@example.com,South,1055.79,refunded
+SO-101384,Jan 8 2026,  USER031@EXAMPLE.COM,South,331.48,paid
+SO-100084,2026-01-20,user030@example.com,South,1174.52,paid
+SO-102343,2026-09-03,User017@example.com ,West,USD 1542.34,refunded
+SO-100372,2026-09-29,user006@example.com,South,USD 2174.88, Cancelled 
+SO-101022,Jan 22 2026,user046@example.com, East,468.33, Paid 
+SO-100454,30/01/2026,user046@example.com,east,2007.57,paid
+SO-100284,,user048@example.com,east,986.86,PAID
+SO-102142,21/02/2026,user006@example.com,south,  1994.38 ,PAID
+SO-100021,04/04/2026,user046@example.com,east,1643.57,paid
+SO-100174,Mar 6 2026,  USER023@EXAMPLE.COM,West,"$1,541.87", Paid 
+SO-100155,Dec 20 2025,User053@example.com ,East,$920.65,paid
+SO-100682,01/01/2026,user001@example.com,west,619.01,PAID
+SO-102411,2026-05-17,  USER053@EXAMPLE.COM,  WEST ,"$1,529.66",refunded
+SO-101547,Apr 16 2026,  USER021@EXAMPLE.COM,West,  286.25 ,cancelled
+SO-100273,2026-08-29,  USER048@EXAMPLE.COM, North,687.73, Paid 
+SO-100311,2026-03-30,user008@example.com,south,"$2,488.89",paid
+SO-100081,2026-10-23,User058@example.com ,east,"$1,058.47", Paid 
+SO-100293,Sep 30 2026,user046@example.com,North,USD 1081.29, Refunded 
+SO-102212,27/11/2026,user021@example.com,  WEST ,  60.84 ,paid
+SO-101606,12/11/2026,user049@example.com,East,353.42,paid
+SO-102254,Apr 8 2026,user047@example.com, North,"$1,405.62", Paid 
+SO-101164,22/04/2026,user008@example.com,South,USD 1588.60,PAID
+SO-100268,07/03/2026,  USER020@EXAMPLE.COM,  WEST ,  669.82 , Paid 
+SO-102271,26/03/2026,user050@example.com,north,"$1,163.32",paid
+SO-100504,Jul 30 2026,user045@example.com,South,$964.92, Paid 
+SO-101740,2026-12-28,user007@example.com,north,USD 1553.58,PAID
+SO-101228,17/12/2026,user029@example.com,  SOUTH ,810.28,paid
+SO-101627,2026-02-19,  USER041@EXAMPLE.COM,east,$196.14,PAID
+SO-101790,Feb 21 2026,user008@example.com,north,22.53,paid
+SO-102412,Aug 24 2026,user057@example.com,East,1580.61, Paid 
+SO-100770,30/08/2026,user030@example.com, West,996.17,paid
+SO-100428,2026-02-16,user028@example.com, West,636.55,paid
+SO-100510,Jan 6 2026,user006@example.com,North,USD 1395.59,PAID
+SO-101267,25/05/2026,user021@example.com,  NORTH ,  1437.36 , Paid 
+SO-102254,Apr 8 2026,user047@example.com, North,"$1,405.62", Paid 
+SO-102335,Feb 2 2026,User031@example.com ,West,USD 1620.17,PAID
+SO-100657,17/09/2026,user056@example.com,south,$174.81,paid
+SO-100527,2026-09-21,User016@example.com ,south,$82.96,paid
+SO-102335,Feb 2 2026,User031@example.com ,West,USD 1620.17,PAID
+SO-100635,2026-10-18,User030@example.com ,west,1689.17,paid
+SO-100372,2026-09-29,user006@example.com,South,2151.71, Paid 
+SO-100261,Oct 8 2026,user022@example.com,north,2186.01,cancelled
+SO-101823,Jun 10 2026,User039@example.com ,East,372.38,CANCELLED
+SO-101478,2026-03-28,user043@example.com, East,"$1,467.88",paid
+SO-100648,2026-02-22,user043@example.com,East,696.17,cancelled
+SO-100024,Jan 25 2026,user018@example.com,West,  10.25 ,paid
+SO-100879,2026-01-21,user023@example.com,North,973.37,PAID
+SO-101338,2026-11-16,user045@example.com,East,"$1,028.38",refunded
+SO-101580,Jan 17 2026,User048@example.com , South,1418.70,paid
+SO-101392,17/10/2026,user020@example.com,east,330.63,paid
+SO-100420,2026-01-23,user017@example.com,South,$628.80,PAID
+SO-100502,2026-01-29,user029@example.com,west,488.87,paid
+SO-100928,26/10/2026,user049@example.com,north,USD 1777.26,PAID
+SO-100718,08/11/2026,user000@example.com,North,1860.69,paid
+SO-100496,2026-09-08,User040@example.com ,  WEST ,"$1,499.05",paid
+SO-100842,2026-08-04,  USER020@EXAMPLE.COM,South,  2424.78 ,refunded
+SO-102281,30/06/2026,user013@example.com,north,1850.21,PAID
+SO-100401,17/12/2025,User057@example.com ,east,N/A,paid
+SO-101447,2026-02-21,user013@example.com,,427.88,paid
+SO-100024,Jan 25 2026,user018@example.com,West,  10.25 ,paid
+SO-102227,2026-07-30,user010@example.com,south,2245.95,paid
+SO-101823,10/06/2026,User039@example.com ,  EAST ,  353.28 , Paid 
+SO-102179,Dec 20 2026,User047@example.com ,South,2377.34,paid
+SO-101262,24/09/2026,  USER020@EXAMPLE.COM, North,  148.17 ,unknown
+SO-101168,2026-01-23,user002@example.com, West,2450.09,cancelled
+SO-101457,2026-02-01,user056@example.com, West,2456.29,paid
+SO-100135,02/09/2026,  USER039@EXAMPLE.COM,  EAST ,1103.54, Paid 
+SO-100875,24/11/2026,user013@example.com,East,1397.95,PAID
+SO-101612,18/02/2026,  USER018@EXAMPLE.COM,south,380.71,paid
+SO-101547,16/04/2026,  USER021@EXAMPLE.COM,west,241.41,PAID
+SO-102201,2026-02-11,  USER022@EXAMPLE.COM,East,1412.04,paid
+SO-102513,2026-02-20,user013@example.com,North,605.71,refunded
+SO-100694,2026-06-02,user036@example.com,South,  1337.81 ,paid
+SO-100996,2026-12-08,user005@example.com,East,USD 590.46,paid
+SO-102561,2026-11-17,user025@example.com, South,  493.98 , Paid 
+SO-100475,24/02/2026,user010@example.com,South,1213.63,cancelled
+SO-100650,30/12/2025,user056@example.com,West,  2188.47 , Paid 
+SO-100283,26/10/2026,  USER037@EXAMPLE.COM,  SOUTH ,186.88, Paid 
+SO-101299,2026-01-29,User006@example.com ,South,2030.78,PAID
+SO-100787,15/10/2026,user016@example.com,,$107.71, Paid 
+SO-102042,Apr 9 2026,user034@example.com,North,1758.84, Paid 
+SO-100470,2026-09-28,user005@example.com,east,87.71,paid
+SO-102404,May 17 2026,user008@example.com,East,"$1,440.04",paid
+SO-102365,2026-05-05,user049@example.com, West,$987.02, Paid 
+SO-102365,2026-05-05,user049@example.com,west,USD 981.28, Paid 
+SO-101142,Feb 13 2026,user022@example.com,North,907.42,paid
+SO-101412,06/04/2026,user010@example.com,North,537.13,PAID
+SO-101799,09/07/2026,user020@example.com,  EAST ,1897.25,paid
+SO-102290,2026-09-26,user012@example.com,  WEST ,1415.57,paid
+SO-100792,18/01/2026,User013@example.com ,East,$655.44,PAID
+SO-100430,2026/03/05,user000@example.com,South,2208.35,paid
+SO-100060,2026-08-20,User014@example.com ,East,634.40,PAID
+SO-102049,2026-09-02,user058@example.com,east,954.87, Cancelled 
+SO-101690,,user001@example.com,west,983.95,paid
+SO-100039,2026-12-08,user027@example.com,  NORTH ,  1647.33 ,paid
+SO-100456,10/09/2026,  USER059@EXAMPLE.COM,North,  252.46 ,paid
+SO-100715,2026-12-24,user025@example.com,east,1626.09,paid
+SO-101664,22/12/2025,user051@example.com, North,2067.94,pending
+SO-102049,2026-09-02,user058@example.com,east,954.87, Cancelled 
+SO-101358,2026-07-06,user015@example.com, North,  1042.68 ,paid
+SO-102042,2026-04-09,user034@example.com,North,1724.34,paid
+SO-100614,28/10/2026,  USER032@EXAMPLE.COM,east,USD 241.70, Paid 
+SO-100263,2026-04-03,user024@example.com,North,$102.50,paid
+SO-100250,31/03/2026,user038@example.com,West,"$1,244.96",paid
+SO-102567,2026-11-21,user005@example.com,south,  58.25 ,paid
+SO-101687,2026-04-28,User059@example.com , North,USD 68.77,PAID
+SO-101587,14/06/2026,user029@example.com, East,1536.48,paid
+SO-102474,05/07/2026,user053@example.com, West,1614.38,cancelled
+SO-100163,2026-06-17,user057@example.com,north,USD 1495.17,cancelled
+SO-101910,Mar 6 2026,user004@example.com,East,2334.14, Paid 
+SO-101519,2026-07-07,User046@example.com ,  NORTH ,1755.23,paid
+SO-101538,2025-12-25,user051@example.com,,1073.34,paid
+SO-101587,2026-06-14,user029@example.com,East,1488.88, Paid 
+SO-100736,14/05/2026,User050@example.com ,South,$104.51,paid
+SO-102419,yesterday,user041@example.com,East,1340.25,paid
+SO-101192,Dec 17 2025,user001@example.com,west,"$1,739.10",paid
+SO-101523,11/12/2025,User056@example.com ,South,USD 1201.68,paid
+SO-102444,23/06/2026,  USER040@EXAMPLE.COM,north,USD 1751.35,refunded
+SO-102442,2026-03-31,user017@example.com,North,  37.14 ,paid
+SO-100636,2026-01-30,user017@example.com,North,USD 1309.00,cancelled
+SO-102408,Sep 5 2026,user016@example.com,East,2092.85,PAID
+SO-102547,12/01/2026,user052@example.com,south,  1229.14 ,refunded
+SO-100986,11/08/2026,user052@example.com, South,  1751.34 ,PAID
+SO-101435,2026-04-19,user031@example.com,south,$828.98,PAID
+SO-100685,2026-10-29,user048@example.com,,$355.67,paid
+SO-101487,2026-12-24,User044@example.com ,North,USD 752.14,refunded
+SO-100018,Dec 2 2026,User021@example.com ,West,1297.63,paid
+SO-102408,Sep 5 2026,user016@example.com,  EAST ,2060.56,refunded
+SO-101200,25/02/2026,user035@example.com,  WEST ,$584.12,paid
+SO-100623,27/11/2026,user014@example.com,  NORTH ,  2140.07 ,paid
+SO-102315,Jul 2 2026,user022@example.com,east,$399.29,paid
+SO-101324,Dec 16 2026,user008@example.com,,10.82,cancelled
+SO-102596,2026-12-01,user009@example.com,  EAST ,  529.58 , Paid 
+SO-100744,21/08/2026,user041@example.com,South,  2031.29 ,PAID
+SO-102245,2026-02-15,user047@example.com,West,USD 1672.91,refunded
+SO-100613,2026-06-28,  USER025@EXAMPLE.COM,  SOUTH ,2286.20,PAID
+SO-101600,28/10/2026,user058@example.com,,  2057.54 ,paid
+SO-100833,2026-11-26,user006@example.com,South,  1704.06 , Cancelled 
+SO-100634,18/04/2026,  USER051@EXAMPLE.COM,South,1570.13,paid
+SO-101435,2026-04-19,user031@example.com,south,N/A,PAID
+SO-100163,2026-06-17,user057@example.com,North,  1493.57 ,paid
+SO-101803,21/01/2026,user010@example.com,West,1055.96, Paid 
+SO-101744,2026-06-29,  USER002@EXAMPLE.COM,North,  1743.98 , Paid 
+SO-100362,Aug 26 2026,user043@example.com,North,2099.05,paid
+SO-100998,2025-12-22,user016@example.com,West,"$1,997.15",paid
+SO-101491,2026-09-23,user032@example.com,East,USD 571.01, Paid 
+SO-100350,2026-02-12,user041@example.com,  NORTH ,"$1,477.36", Paid 
+SO-102474,05/07/2026,user053@example.com,West,"$1,597.20",cancelled
+SO-101145,26/07/2026,user044@example.com,North,USD 936.95,cancelled
+SO-101151,2026-03-27,  USER026@EXAMPLE.COM, East,1980.60,refunded
+SO-102225,Nov 13 2026,user015@example.com,East,USD 745.26,paid
+SO-100047,2025-12-25,user052@example.com,  WEST ,2268.99, Cancelled 
+SO-100889,2026-10-26,user010@example.com,east,1603.21,paid
+SO-100562,2026-04-25,user026@example.com,East,171.33, Paid 
+SO-102544,Jul 21 2026,user024@example.com,west,904.71,paid
+SO-100350,2026-02-12,user041@example.com,  NORTH ,N/A, Paid 
+SO-100028,2026-02-06,user047@example.com,  EAST ,416.53,paid
+SO-101168,23/01/2026,user002@example.com,West,"$2,402.78",paid
+SO-101638,Dec 7 2026,user001@example.com,North,453.25, Paid 
+SO-102596,2026-12-01,user009@example.com,  EAST ,  529.58 , Paid 
+SO-100564,2026-07-31,user059@example.com,East,"$1,410.66",paid
+SO-101145,26/07/2026,user044@example.com,North,USD 936.95,cancelled
+SO-100907,2026-12-17,User049@example.com ,North,USD 1617.56, Refunded 
+SO-100490,19/11/2026,user006@example.com,South,1443.91,paid
+SO-100726,2025-12-09,user003@example.com,west,2420.66, Paid 
+SO-100688,2026-06-14,user018@example.com, West,  1842.47 ,paid
+SO-100259,2026-11-28,User004@example.com ,South,2065.57,PAID
+SO-101491,2026-09-23,user032@example.com,East,USD 571.01, Paid 
+SO-102005,2026-01-24,user052@example.com,north,1374.30,PAID
+SO-101815,28/06/2026,  USER035@EXAMPLE.COM,  EAST ,$897.59,paid
+SO-102302,Jan 19 2026,  USER005@EXAMPLE.COM,South,647.57,PAID
+SO-100954,May 9 2026,User023@example.com ,South,722.46,PAID
+SO-101809,06/10/2026,User039@example.com ,West,USD 1652.60,paid
+SO-100411,12/05/2026,  USER049@EXAMPLE.COM,East,11.14,REFUNDED
+SO-102576,Jun 8 2026,user028@example.com,West,264.62,PAID
+SO-101009,25/12/2026,User055@example.com ,west,1806.97,paid
+SO-101508,2026-09-09,user004@example.com, East,2497.16,PAID
+SO-101706,2026-01-03,user057@example.com, South,43.10,paid
+SO-102588,01/07/2026,User028@example.com ,  NORTH ,2317.31, Paid 
+SO-102276,Nov 22 2026,  USER026@EXAMPLE.COM,east,2492.01, Paid 
+SO-100674,Dec 26 2026,user053@example.com,south,"$1,832.94",paid
+SO-100166,Jul 20 2026,user058@example.com,North,2479.03,PAID
+SO-102036,30/03/2026,user049@example.com, East,USD 542.00, Paid 
+SO-101909,2026-04-05,user034@example.com,,$93.27,paid
+SO-102567,2026-11-21,user005@example.com,South,$38.14, Paid 
+SO-102149,29/04/2026,User059@example.com ,South,156.70,paid
+SO-100671,06/02/2026,user049@example.com, West,1484.33,refunded
+SO-101647,09/12/2026,user033@example.com,west,  1796.29 ,PAID
+SO-100586,Aug 6 2026,User010@example.com ,West,"$2,021.24", Paid 
+SO-101673,Feb 23 2026,user047@example.com,west,2495.26,paid
+SO-100271,2026-09-12,User034@example.com , East,660.36,paid
+SO-100461,01/03/2026,User033@example.com ,North,271.12,CANCELLED
+SO-102448,2026-01-24,user053@example.com,West,608.25, Cancelled 
+SO-102143,2026-10-24,  USER051@EXAMPLE.COM,South,  1859.56 ,paid
+SO-100602,30/03/2026,user052@example.com, West,  2394.00 ,unknown
+SO-100241,2026-07-24,  USER003@EXAMPLE.COM,West,521.66,cancelled
+SO-100872,2026-01-18,user006@example.com,East,781.90,PAID
+SO-101950,Jan 3 2026,user046@example.com,North,1866.05,paid
+SO-100625,2026-03-14,user050@example.com,south,1834.66,refunded
+SO-100854,2026-11-27,user027@example.com, North,  212.23 , Paid 
+SO-102103,11/04/2026,User009@example.com ,North,"$2,111.93", Cancelled 
+SO-100742,2026-12-30,user026@example.com,East,USD 121.13,paid
+SO-100956,2026-07-07,user035@example.com,South,1473.81,PAID
+SO-102103,11/04/2026,User009@example.com ,North,2070.50,paid
+SO-100441,2026-05-24,user010@example.com, East,1572.82,paid
+SO-101949,Apr 7 2026,user034@example.com,North,"$1,391.63",PAID
+SO-101588,2026-10-01,user045@example.com,  NORTH ,abc,paid
+SO-102203,16/09/2026,user039@example.com,  EAST ,372.26,paid
+SO-100297,2026-10-12,  USER051@EXAMPLE.COM,  SOUTH ,  354.03 ,paid
+SO-100117,2026-09-14,  USER011@EXAMPLE.COM,West,1942.47,CANCELLED
+SO-100241,2026-07-24,  USER003@EXAMPLE.COM, West,476.49, Cancelled 
+SO-101979,2026-11-02,user050@example.com,West,2227.08,PAID
+SO-102484,27/05/2026,user025@example.com,West,758.83, Paid 
+SO-102315,2026-07-02,user022@example.com,  EAST ,  388.31 , Paid 
+SO-100207,13/09/2026,user042@example.com,West,  1913.26 ,cancelled
+SO-101021,Dec 21 2025,user046@example.com, East,$605.79,paid
+SO-100655,2026-02-12,user056@example.com,east,  2051.11 , Paid 
+SO-101170,Oct 16 2026,user014@example.com,south,2348.42,paid
+SO-101765,2026-03-22,user044@example.com,south,335.10,paid
+SO-100960,12/06/2026,user004@example.com,South,629.41,paid
+SO-101471,2026-03-24,  USER018@EXAMPLE.COM,east,$405.61,REFUNDED
+SO-100183,23/07/2026,  USER029@EXAMPLE.COM,south,1643.7, Paid 
+SO-102588,01/07/2026,User028@example.com ,  NORTH ,USD 2275.23,paid
+SO-101403,Feb 13 2026,user028@example.com,South,2471.94, Paid 
+SO-101376,2026-06-20,user018@example.com,east,  161.30 , Paid 
+SO-100210,2026-03-27,User024@example.com ,north,1392.13,paid
+SO-101307,2026-06-21,user053@example.com,South,2191.16,paid
+SO-100932,2026-01-27,  USER033@EXAMPLE.COM, South,1557.38, Cancelled 
+SO-101985,2026-08-24,user047@example.com,South,  163.65 , Paid 
+SO-102074,13/11/2026,User045@example.com ,north,790.44,paid
+SO-102528,24/12/2026,  USER044@EXAMPLE.COM,  NORTH ,617.90, Paid 
+SO-102526,Dec 9 2025,  USER044@EXAMPLE.COM,East,678.36,REFUNDED
+SO-101653,Oct 17 2026,user040@example.com,  EAST ,"$2,257.37",paid
+SO-100297,2026-10-12,  USER051@EXAMPLE.COM,  SOUTH ,  354.03 ,paid
+SO-101643,Sep 12 2026,User022@example.com , South,2045.76,paid
+SO-100633,2026-05-06,user035@example.com, South,"$2,358.93",PAID
+SO-100191,2026-10-31,user059@example.com,North,"$1,025.36",PAID
+SO-101839,2026-06-19,  USER028@EXAMPLE.COM, West,  689.99 ,paid
+SO-102173,2026-09-04,user015@example.com,south,"$2,351.56",paid
+SO-102164,Nov 29 2026,User051@example.com ,East,266.78, Paid 
+SO-100629,14/05/2026,user038@example.com,South,"$1,758.22", Refunded 
+SO-102121,2026-03-12,user018@example.com,east,"$1,591.00",paid
+SO-100705,05/05/2026,User029@example.com ,East,"$1,988.09",paid
+SO-101319,Sep 28 2026,user013@example.com,North,1854.59,paid
+SO-102419,yesterday,user041@example.com,East,1340.25,paid
+SO-101053,Mar 8 2026,user047@example.com, South,USD 928.01,paid
+SO-101424,2026-06-11,user043@example.com,west,  2022.54 ,paid
+SO-101756,2026-10-27,  USER051@EXAMPLE.COM, West,1523.3, Paid 
+SO-102121,12/03/2026,user018@example.com,East,1565.54,refunded
+SO-102353,2026-01-09,User041@example.com ,South,"$2,018.62",paid
+SO-102182,11/02/2026,user001@example.com, East,1374.24,paid
+SO-100278,2026-05-02,user002@example.com,  SOUTH ,1888.24,paid
+SO-101405,Jul 6 2026,user011@example.com,South,USD 971.43,PAID
+SO-101570,Jun 13 2026,  USER001@EXAMPLE.COM,  NORTH ,USD 1851.28, Cancelled 
+SO-101918,09/12/2026,User036@example.com ,  EAST ,1662.17,paid
+SO-101376,2026-06-20,user018@example.com,east,  161.30 , Paid 
+SO-100888,Feb 2 2026,user053@example.com,West,1186.19,paid
+SO-100124,2026-01-06,user004@example.com,south,438.28,paid
+SO-102223,2026-07-01,user014@example.com, West,61.22,paid
+SO-101593,02/03/2026,user004@example.com,north,1006.57,PAID
+SO-101021,Dec 21 2025,user046@example.com, East,$605.79,paid
+SO-100030,15/05/2026,user053@example.com,South,253.59,PAID
+SO-102535,2026-09-12,user052@example.com, East,2473.02,paid
+SO-102445,2026-10-30,user054@example.com,south,432.97,paid
+SO-100109,Mar 30 2026,User047@example.com ,  NORTH ,1414.01,refunded
+SO-102101,23/01/2026,User050@example.com ,  SOUTH ,1930.30,paid
+SO-101975,2026-02-25,User008@example.com ,east,USD 1081.96, Paid 
+SO-102197,15/11/2026,User030@example.com ,East,  743.55 ,paid
+SO-102261,2026-06-29,User002@example.com ,east,  1136.00 ,PAID
+SO-101505,24/04/2026,  USER011@EXAMPLE.COM,West,  1462.71 ,paid
+SO-101417,2026-10-08,user046@example.com, West,606.1,CANCELLED
+SO-100925,Dec 7 2026,user056@example.com,West,1514.27,paid
+SO-102551,Nov 21 2026,user041@example.com,  NORTH ,38.48,paid
+SO-100859,2026-03-30,  USER037@EXAMPLE.COM,East,  2375.01 ,PAID
+SO-102069,2026-12-27,user027@example.com,East,"$1,037.89", Paid 
+SO-100354,2026-10-06,  USER053@EXAMPLE.COM,East,672.31,PAID
+SO-101310,2026-10-19,user023@example.com,South,1862.90,PAID
+SO-102456,26/04/2026,user003@example.com,West,31.18,cancelled
+SO-101864,15/08/2026,  USER053@EXAMPLE.COM,,"$1,500.38",paid
+SO-102081,2026-06-24,  USER008@EXAMPLE.COM,north,USD 1231.09,PAID
+SO-102456,2026-04-26,user003@example.com, West,  19.27 ,PAID
+SO-102139,12/01/2026,user011@example.com,  WEST ,"$1,963.25", Paid 
+SO-101581,2026-04-13,user056@example.com, South,  2375.27 ,paid
+SO-100735,2026-07-14,User002@example.com ,East,2247.38,pending
+SO-102299,Sep 3 2026,user011@example.com,East,2405.02,refunded
+SO-102374,19/02/2026,User029@example.com , East,  2177.18 ,paid
+SO-100495,2026-03-23,user036@example.com,north,USD 455.41,paid
+SO-100317,22/03/2026,User057@example.com ,,901.28,REFUNDED
+SO-100264,Aug 14 2026,user048@example.com,West,  2051.73 ,PAID
+SO-101907,28/10/2026,user036@example.com,south,USD 1478.30,paid
+SO-100664,06/02/2026,  USER046@EXAMPLE.COM,east,"$2,479.64",PAID
+SO-102378,Sep 3 2026,user029@example.com, South,USD 2264.25,paid
+SO-102575,2026-05-26,user000@example.com,south,1548.04,paid
+SO-101748,2026-12-25,user010@example.com,West,USD 1628.50,REFUNDED
+SO-102550,18/07/2026,user014@example.com,  WEST ,1085.8,refunded
+SO-100997,Sep 18 2026,  USER015@EXAMPLE.COM,West,277.59, Paid 
+SO-101422,Apr 4 2026,User053@example.com ,West,$377.25,paid
+SO-100997,Sep 18 2026,  USER015@EXAMPLE.COM,West,277.59, Paid 
+SO-101063,2026-11-01,user018@example.com, North,  1101.22 , Paid 
+SO-100558,2026-08-09,user008@example.com,West,"$1,274.41",refunded
+SO-101129,30/06/2026,  USER020@EXAMPLE.COM,South,2496.73,paid
+SO-102580,2026-05-14,user034@example.com,West,888.86,paid
+SO-102549,2026-07-20,user030@example.com,South,2468.09,paid
+SO-102101,23/01/2026,User050@example.com ,  SOUTH ,N/A,paid
+SO-100323,2026-10-28,user037@example.com,South,  2184.90 , Paid 
+SO-101303,2026-04-08,user058@example.com,west,  853.17 ,cancelled
+SO-102564,31/08/2026,user050@example.com,north,$314.23,PAID
+SO-100171,2026-05-28,user026@example.com,,2233.46, Paid 
+SO-101907,2026-10-28,user036@example.com,South,1441.17, Paid 
+SO-101802,2025-12-14,  USER025@EXAMPLE.COM,South,924.17,refunded
+SO-102082,2026-08-15,User011@example.com ,  EAST ,1868.42,PAID
+SO-101053,08/03/2026,user047@example.com,South,894.32,paid
+SO-101103,Apr 4 2026,user050@example.com,south,"$1,047.45",refunded
+SO-101748,2026-12-25,user010@example.com,West,N/A,REFUNDED
+SO-100459,11/04/2026,user018@example.com,West,379.73,paid
+SO-102150,2026-11-24,  USER025@EXAMPLE.COM, North,1751.50,paid
+SO-102151,Feb 14 2026,user045@example.com,North,"$1,674.44",PAID
+SO-100321,08/04/2026,user014@example.com,East,$62.64,paid
+SO-102249,Jun 16 2026,user040@example.com,east,  2133.70 , Paid 
+SO-100240,26/11/2026,user000@example.com,,284.2,paid
+SO-100868,2026-12-24,user042@example.com,  SOUTH ,1377.37,paid
+SO-101371,Aug 13 2026,User033@example.com ,East,USD 2406.88,CANCELLED
+SO-102022,05/04/2026,user013@example.com,East,$801.18,cancelled
+SO-100710,2026-09-03,user028@example.com,East,  1349.64 ,CANCELLED
+SO-101076,2026-02-16,User041@example.com ,south,  905.24 ,paid
+SO-102069,2026-12-27,user027@example.com,East,"$1,037.89", Paid 
+SO-100393,12/06/2026,user008@example.com,West,USD 2286.01,refunded
+SO-101544,2026-12-14,user050@example.com,South,  2146.42 ,paid
+SO-101644,2026-08-18,user007@example.com,east,"$2,109.21",paid
+SO-100710,2026-09-03,user028@example.com,East,  1349.64 ,CANCELLED
+SO-101027,2026-01-15,  USER006@EXAMPLE.COM, North,2462.67,refunded
+SO-100321,2026-04-08,user014@example.com,East,15.67,paid
+SO-101584,2026-06-20,user037@example.com,East,USD 1362.60,paid
+SO-101178,2026-09-21,User043@example.com ,North,  551.09 ,cancelled
+SO-101793,2026-10-23,user026@example.com,,1613.10, Paid 
+SO-101793,2026-10-23,user026@example.com,,1607.66, Paid 
+SO-100591,2026-02-03,user033@example.com, South,  359.86 ,REFUNDED
+SO-102465,2025-12-26,user030@example.com,north,$476.52,CANCELLED
+SO-102446,Feb 1 2026,user045@example.com,  NORTH ,$810.85, Paid 
+SO-101305,10/09/2026,user019@example.com,South,USD 1230.53,paid
+SO-102490,04/01/2026,user027@example.com,East,934.94,paid
+SO-100611,06/06/2026,user019@example.com, West,USD 2361.39,refunded
+SO-102024,2026-10-20,user002@example.com,South,  1342.54 ,paid
+SO-101129,Jun 30 2026,  USER020@EXAMPLE.COM,south,  2482.23 ,refunded
+SO-100611,06/06/2026,user019@example.com, West,N/A,refunded
+SO-101391,2026-03-29,user057@example.com,south,$885.19,paid
+SO-101535,2026-08-23,user017@example.com,south,473.97,paid
+SO-102091,2026-02-15,  USER011@EXAMPLE.COM,North,"$1,401.50",paid
+SO-100796,Apr 6 2026,user053@example.com,West,965.00,PAID
+SO-102054,Jul 2 2026,User004@example.com ,West,  1344.61 ,paid
+SO-100937,Jan 27 2026,  USER023@EXAMPLE.COM,South,2209.43,pending
+SO-101874,2026-03-17,user045@example.com,East,  2080.77 , Refunded 
+SO-100932,27/01/2026,  USER033@EXAMPLE.COM,  SOUTH ,1550.56, Paid 
+SO-101617,22/11/2026,user027@example.com,East,USD 754.52,paid
+SO-101964,11/07/2026,user040@example.com,South,508.6, Cancelled 
+SO-100580,Dec 17 2025,  USER052@EXAMPLE.COM,South,$448.88, Paid 
+SO-102455,Nov 16 2026,  USER038@EXAMPLE.COM,South,1376.96,paid
+SO-100711,May 31 2026,user036@example.com,north,USD 66.39, Paid 
+SO-101082,11/12/2026,user049@example.com, North,  2313.45 ,paid
+SO-102194,2026-06-16,user024@example.com,  EAST ,1644.70,paid
+SO-100813,Mar 13 2026,user006@example.com,East,  948.48 ,paid
+SO-101178,Sep 21 2026,User043@example.com ,North,$501.74,paid
+SO-100942,2026-08-12,User009@example.com ,East,1342.16,refunded
+SO-100449,Sep 30 2026,  USER034@EXAMPLE.COM,east,USD 1716.98,paid
+SO-100415,31/03/2026,user004@example.com,west,1550.35,paid
+SO-100498,12/09/2026,user011@example.com,West,783.48, Paid 
+SO-100220,10/12/2026,user025@example.com,North,"$1,134.22",PAID
+SO-101116,Jan 25 2026,  USER023@EXAMPLE.COM,east,USD 819.75,paid
+SO-101996,06/06/2026,user011@example.com, South,1146.31,paid
+SO-101079,2026-01-24,user023@example.com,north,"$1,735.87",CANCELLED
+SO-102194,2026-06-16,user024@example.com,  EAST ,1644.70,paid
+SO-102597,Apr 27 2026,User052@example.com , North,528.13,REFUNDED
+SO-101270,2026-11-16,user014@example.com,east,  2495.05 ,paid
+SO-102102,2026-11-12,user045@example.com,,"$1,022.22",PAID
+SO-102380,2026-09-29,user010@example.com,West,98.33,PAID
+SO-100892,2026-10-18,user011@example.com,  SOUTH ,USD 880.68,PAID
+SO-101406,2026-01-05,user037@example.com, North,  2251.55 ,paid
+SO-102098,Aug 14 2026,User053@example.com ,North,564.01,cancelled
+SO-102459,2026-05-03,user013@example.com,East,351.61,paid
+SO-100815,11/05/2026,  USER021@EXAMPLE.COM, East,"$1,648.33",paid
+SO-102331,26/03/2026,  USER010@EXAMPLE.COM,  EAST ,1730.65, Paid 
+SO-100418,2026-02-27,  USER038@EXAMPLE.COM,West,34.17,PAID
+SO-100231,2026-01-03,user018@example.com, North,  1142.37 ,paid
+SO-101701,14/02/2026,user047@example.com, West,1872.80,paid
+SO-101096,Mar 24 2026,User051@example.com ,  WEST ,1529.06,paid
+SO-101031,2026-08-09,  USER048@EXAMPLE.COM, East,622.11,paid
+SO-100034,11/09/2026,user008@example.com,east,985.53,paid
+SO-100351,30/11/2026,user028@example.com,South,$502.77, Paid 
+SO-100669,05/01/2026,user004@example.com,West,"$1,318.16",paid
+SO-100400,Jan 5 2026,  USER051@EXAMPLE.COM,West,USD 161.54,cancelled
+SO-100151,2026-10-14,user028@example.com,  SOUTH ,989.42,paid
+SO-102584,2026-09-29,user034@example.com,West,$650.97,REFUNDED
+SO-101257,23/10/2026,user048@example.com, East,1078.26,paid
+SO-101971,Jul 22 2026,User027@example.com ,North,"$1,683.04",paid
+SO-100552,03/01/2026,user003@example.com,  SOUTH ,  610.09 ,PAID
+SO-100463,Apr 26 2026,user057@example.com, East,  1729.92 , Paid 
+SO-100448,Jul 1 2026,user038@example.com,west,USD 1898.86,paid
+SO-100373,2026-09-07,user024@example.com,West,1541.87,REFUNDED
+SO-102562,31/12/2026,  USER056@EXAMPLE.COM,North,1258.95,paid
+SO-100752,2026-04-24,user055@example.com, West,"$1,442.73",paid
+SO-101426,2026-07-06,user054@example.com,North,  486.20 , Paid 
+SO-100145,2026-02-25,User043@example.com ,North,  1121.62 ,paid
+SO-101975,2026-02-25,User008@example.com ,East,  1057.65 ,PAID
+SO-101171,Nov 15 2026,user040@example.com,  SOUTH ,555.24,paid
+SO-101900,Feb 14 2026,  USER010@EXAMPLE.COM,North,USD 1464.85,PAID
+SO-101076,16/02/2026,User041@example.com ,South,858.83,paid
+SO-100344,2026-07-26,user032@example.com,South,2253.58,paid
+SO-100373,2026-09-07,user024@example.com,West,1541.87,REFUNDED
+SO-100038,19/12/2025,user027@example.com,North,$773.92,paid
+SO-100056,21/01/2026,  USER020@EXAMPLE.COM,East,  1112.03 ,paid
+SO-100620,21/04/2026,  USER047@EXAMPLE.COM,South,1965.65, Paid 
+SO-101282,2026-12-03,user023@example.com,North,  2275.62 , Paid 
+SO-101674,Mar 9 2026,User049@example.com ,  WEST ,1380.96,paid
+SO-101507,Jan 1 2026,user054@example.com,East,-12.00,paid
+SO-101433,2026-03-23,user031@example.com,North,USD 894.65,paid
+SO-101887,2026-03-30,user049@example.com,south,USD 692.20, Refunded 
+SO-100894,2026-05-20,user014@example.com,west,"$1,925.08", Paid 
+SO-100346,31/10/2026,User023@example.com ,West,  2261.71 ,PAID
+SO-101382,Jan 4 2026,user021@example.com,  EAST ,  2277.76 ,paid
+SO-100309,May 28 2026,user049@example.com,East,USD 254.36, Paid 
+SO-102152,10/08/2026,user056@example.com,  SOUTH ,1373.28,refunded
+SO-101409,2026-01-23,user031@example.com,East,2029.98,PAID
+SO-100344,2026-07-26,user032@example.com,South,2253.58,paid
+SO-101644,2026-08-18,user007@example.com,east,N/A,paid
+SO-101466,21/01/2026,user009@example.com,South,USD 998.99,PAID
+SO-100894,2026-05-20,user014@example.com,west,"$1,925.08", Paid 
+SO-100445,04/08/2026,user016@example.com,South,USD 82.67, Paid 
+SO-100359,Aug 17 2026,User002@example.com ,North,$985.32,PAID
+SO-101585,18/09/2026,User037@example.com ,South,"$1,263.53", Paid 
+SO-100255,2026-10-07,  USER010@EXAMPLE.COM,  WEST ,100.73,cancelled
+SO-101073,22/09/2026,  USER029@EXAMPLE.COM,North,261.75,refunded
+SO-102493,2026-08-29,user037@example.com,West,  1928.80 ,paid
+SO-100396,02/08/2026,user052@example.com,South,  2409.66 ,paid
+SO-101221,2026-05-08,user040@example.com,North,1116.89,PAID
+SO-101377,2026-09-26,  USER047@EXAMPLE.COM,east,1885.89,paid
+SO-100741,17/06/2026,user005@example.com,East,1467.51,refunded
+SO-100080,16/05/2026,user014@example.com, South,2050.06,PAID
+SO-102511,2026-13-01,User057@example.com ,South,USD 1252.12,REFUNDED
+SO-101450,2026-11-29,user057@example.com, South,1815.64,paid
+SO-101833,2026-11-21,user037@example.com,south,1165.63,PAID
+SO-100472,2026-06-28,user031@example.com,north,1871.83,cancelled
+SO-101323,14/05/2026,user059@example.com, West,321.85,paid
+SO-102553,07/05/2026,user016@example.com,south,  197.34 ,paid
+SO-101466,21/01/2026,user009@example.com,South,950.27,REFUNDED
+SO-100552,03/01/2026,user003@example.com,  SOUTH ,N/A,PAID
+SO-100392,Feb 11 2026,user052@example.com,North,USD 1265.83,paid
+SO-101268,09/09/2026,  USER010@EXAMPLE.COM,South,  94.96 ,PAID
+SO-101900,14/02/2026,  USER010@EXAMPLE.COM,North,1450.94,paid
+SO-100064,2026-10-30,user055@example.com,North,1679.06,paid
+SO-100565,2026-11-09,user058@example.com,  NORTH ,  888.70 ,cancelled
+SO-100946,2026-02-04,user027@example.com,east,USD 1036.40,paid
+SO-102070,14/11/2026,user053@example.com,East,2047.63,CANCELLED
+SO-100933,Sep 8 2026,user022@example.com,west,375.99,refunded
+SO-101048,25/08/2026,  USER016@EXAMPLE.COM,North,282.02, Paid 
+SO-102067,2026-08-07,user000@example.com,  NORTH ,  259.44 ,paid
+SO-100971,Jan 2 2026,user046@example.com,South,1310.76,paid
+SO-101626,Mar 27 2026,user006@example.com,East,354.05, Refunded 
+SO-101807,Mar 11 2026,  USER041@EXAMPLE.COM,west,"$1,394.23",paid
+SO-100379,2026-09-06,User031@example.com ,West,1619.76,PAID
+SO-102594,Aug 28 2026,  USER023@EXAMPLE.COM,south,"$1,972.61",PAID
+SO-102259,17/09/2026,user026@example.com,  SOUTH ,  2405.63 ,cancelled
+SO-101608,2026-02-15,User054@example.com ,  WEST ,1659.89,PAID
+SO-102252,2025-12-29,user050@example.com,east,USD 1845.44,cancelled
+SO-100304,04/10/2026,user036@example.com,West,$685.61,CANCELLED
+SO-101913,2026-06-12,  USER058@EXAMPLE.COM,  WEST ,1000.31,refunded
+SO-102224,2026-10-30,user010@example.com,  EAST ,1872.78,paid
+SO-101377,2026-09-26,  USER047@EXAMPLE.COM,East,USD 1839.80,paid
+SO-101243,2026-12-09,User021@example.com ,North,USD 1751.99, Paid 
+SO-100474,Jan 20 2026,  USER002@EXAMPLE.COM,North,1187.97, Paid 
+SO-102156,16/03/2026,user006@example.com,east,"$1,010.91",refunded
+SO-100878,2026-03-17,user003@example.com,north,USD 517.07,paid
+SO-101679,2026-12-19,user036@example.com,  NORTH ,929.8,paid
+SO-100780,2026-12-28,  USER046@EXAMPLE.COM,West,  2493.35 ,paid
+SO-101066,2026-10-06,User017@example.com ,east,"$2,420.24",refunded
+SO-101888,01/06/2026,User007@example.com ,West,"$2,057.49",refunded
+SO-101238,27/10/2026,user009@example.com,East,$644.54, Paid 
+SO-100004,2026-06-25,User058@example.com , West,USD 12.13,paid
+SO-100788,Oct 30 2026,User001@example.com ,West,2251.26,PAID
+SO-100731,2026-11-08,  USER026@EXAMPLE.COM,north,  948.37 ,refunded
+SO-102341,28/06/2026,user043@example.com,west,351.17,paid
+SO-100553,28/03/2026,user008@example.com,south,1754.12,PAID
+SO-100213,2026-02-02,user048@example.com,North,  58.27 ,paid
+SO-101824,Apr 25 2026,User057@example.com ,North,2121.43,cancelled
+SO-102348,2026-03-18,  USER052@EXAMPLE.COM, East,370.13,paid
+SO-101853,Mar 17 2026,user011@example.com,  WEST ,USD 1845.16,paid
+SO-102329,27/11/2026,  USER004@EXAMPLE.COM,,  1041.82 , Refunded 
+SO-101336,2026-02-13,user032@example.com,West,USD 2384.33, Paid 
+SO-101124,15/12/2025,  USER029@EXAMPLE.COM,  WEST ,"$1,847.87",paid
+SO-101335,28/07/2026,user028@example.com, East,1507.99,PAID
+SO-100139,05/01/2026,user022@example.com,,USD 1676.97,paid
+SO-101416,09/10/2026,user028@example.com,South,1368.72, Refunded 
+SO-101186,2026-05-21,user025@example.com, North,1622.95,paid
+SO-101023,2025-12-21,user053@example.com,North,,cancelled
+SO-101963,2026-02-26,user009@example.com,east,$908.78,paid
+SO-101621,22/11/2026,user034@example.com, West,779.93,paid
+SO-101119,18/10/2026,user040@example.com,West,8.11,refunded
+SO-100147,2026-09-26,  USER054@EXAMPLE.COM,West,1794.06,PAID
+SO-101318,27/10/2026,user043@example.com,East,707.14,PAID
+SO-100492,2026-09-02,user007@example.com,west,USD 2243.06,paid
+SO-101336,2026-02-13,user032@example.com,West,  2347.50 ,refunded
+SO-102531,Mar 12 2026,User032@example.com ,west,277.30,cancelled
+SO-100805,04/07/2026,user036@example.com,South,1582.93,paid
+SO-100992,Apr 16 2026,user037@example.com, South,1507.76, Cancelled 
+SO-102319,2026-06-08,  USER053@EXAMPLE.COM,North,"$2,368.88",CANCELLED
+SO-101666,2026-12-29,user037@example.com, West,USD 235.84,paid
+SO-101521,2026-07-26,user010@example.com,South,"$2,013.96",paid
+SO-101860,19/04/2026,user013@example.com, West,846.99,PAID
+SO-100404,30/10/2026,user020@example.com,,2386.52,PAID
+SO-102252,2025-12-29,user050@example.com,East,"$1,809.30",paid
+SO-102413,Apr 5 2026,user032@example.com,  EAST ,USD 2009.52, Paid 
+SO-100120,2026-07-19,user024@example.com,North,USD 1307.41, Paid 
+SO-101081,2026-08-01,user000@example.com,North,  1401.82 ,paid
+SO-101086,24/01/2026,user023@example.com,East,"$2,459.51", Paid 
+SO-102443,2026-11-07,user053@example.com,North,166.30,PAID
+SO-100382,2026-01-28,User013@example.com ,east,819.87, Paid 
+SO-100834,Aug 29 2026,user038@example.com,East,2284.72,paid
+SO-101317,Aug 22 2026,user049@example.com,,2387.31,paid
+SO-100808,17/04/2026,user000@example.com,South,  2003.60 , Paid 
+SO-102115,2026-08-16,user050@example.com,,303.17,refunded
+SO-101071,2026-12-21,user049@example.com,South,"$1,510.70",PAID
+SO-101860,19/04/2026,user013@example.com, West,846.99,PAID
+SO-102016,06/08/2026,user053@example.com,West,867.58,paid
+SO-100563,2026-05-06,user018@example.com,  NORTH ,$142.79, Paid 
+SO-102003,2026-08-12,  USER046@EXAMPLE.COM,South,1082.24,paid
+SO-101161,Oct 24 2026,user039@example.com,,USD 2404.82, Paid 
+SO-101734,2026-07-25,User042@example.com ,  SOUTH ,USD 757.78,paid
+SO-101521,2026-07-26,user010@example.com,South,"$2,013.96",paid
+SO-101427,22/10/2026,user019@example.com,East,USD 1007.27,unknown
+SO-102461,Sep 14 2026,user041@example.com,West,$530.11,paid
+SO-100303,2026-09-06,user001@example.com,west,USD 177.53,PAID
+SO-101716,Jul 9 2026,  USER045@EXAMPLE.COM, South,190.97,paid
+SO-100255,07/10/2026,  USER010@EXAMPLE.COM, West,63.86,paid
+SO-101023,2025-12-21,user053@example.com,North,,cancelled
+SO-101898,2026-06-10,user031@example.com, South,502.38,REFUNDED
+SO-101735,08/09/2026,user025@example.com,north,  2272.42 , Paid 
+SO-101886,Apr 18 2026,user057@example.com,North,1685.74,paid
+SO-100690,08/12/2026,user002@example.com,East,USD 145.99, Paid 
+SO-100316,31/05/2026,user031@example.com,South,USD 1742.56,paid
+SO-101898,2026-06-10,user031@example.com, South,502.38,REFUNDED
+SO-101055,2026-09-13,user048@example.com,north,"$2,187.41", Paid 
+SO-101203,13/10/2026,user020@example.com, South,USD 2382.19,PAID
+SO-100779,2026-11-08,  USER029@EXAMPLE.COM, North,USD 1913.60,refunded
+SO-100660,21/12/2025,user055@example.com,West,"$2,099.63", Paid 
+SO-100690,08/12/2026,user002@example.com,East,N/A, Paid 
+SO-100042,2026-03-26,user029@example.com,,2209.46,refunded
+SO-101515,Aug 9 2026,user000@example.com,east,  2482.00 , Refunded 
+SO-102060,08/08/2026,user022@example.com,  WEST ,USD 118.38, Paid 
+SO-101446,2026-02-21,  USER035@EXAMPLE.COM,South,1399.46, Paid 
+SO-102233,02/01/2026,  USER000@EXAMPLE.COM, East,"$2,241.96",paid
+SO-101330,2026-11-15,user000@example.com,  NORTH ,2348.43,paid
+SO-102215,Jan 28 2026,user046@example.com,North,1881.57,paid
+SO-100624,2026-06-02,user056@example.com,north,2231.95,paid
+SO-100725,17/09/2026,user010@example.com,East,$431.85,paid
+SO-102084,2026-07-10,user053@example.com,East,1476.79,paid
+SO-102469,2026-08-17,user003@example.com, North,USD 1523.11, Refunded 
+SO-101722,2026-02-08,user058@example.com,  EAST ,"$2,019.14",PAID
+SO-100903,2026-09-03,user041@example.com,East,USD 1111.96, Paid 
+SO-101933,01/07/2026,user024@example.com,  EAST ,"$1,328.40",paid
+SO-102110,22/05/2026,user032@example.com,West,USD 1486.46,PAID
+SO-102414,2026-06-18,user043@example.com,East,"$1,867.16",paid
+SO-100769,Jun 8 2026,User014@example.com ,South,2477.87,paid
+SO-101327,02/12/2026,user058@example.com,East,$787.82,paid
+SO-101879,14/02/2026,user059@example.com,West,  2135.62 , Paid 
+SO-100643,05/06/2026,User016@example.com ,East,465.8,paid
+SO-100122,12/03/2026,user048@example.com,South,$730.29,refunded
+SO-101970,17/07/2026,user006@example.com,South,USD 1034.89,refunded
+SO-102556,2026-08-17,user040@example.com,South,  405.31 ,refunded
+SO-101365,Jul 21 2026,  USER016@EXAMPLE.COM,West,  1551.77 ,CANCELLED
+SO-100782,2026-01-26,user049@example.com,East,2356.50,paid
+SO-100377,19/09/2026,user009@example.com,South,  142.49 ,cancelled
+SO-100587,2026-06-27,  USER045@EXAMPLE.COM,east,USD 1540.60,paid
+SO-100377,19/09/2026,user009@example.com,  SOUTH ,$100.19,paid
+SO-101158,2026-07-20,user037@example.com, East,2381.86,PAID
+SO-100082,23/01/2026,user009@example.com,South,1509.33,paid
+SO-100189,09/08/2026,  USER004@EXAMPLE.COM,  NORTH ,"$1,298.96",paid
+SO-100090,11/11/2026,user019@example.com,south,365.40,refunded
+SO-101240,2026-13-01,user052@example.com,South,"$2,142.77",PAID
+SO-100127,2026-06-21,user027@example.com,East,"$1,823.32",paid
+SO-100338,2026-07-02,User008@example.com ,East,$357.25,paid
+SO-102291,2026-12-27,user008@example.com,North,"$1,896.84",paid
+SO-102205,30/01/2026,user048@example.com,East,269.53,paid
+SO-102305,07/12/2026,user025@example.com, South,2012.06,paid
+SO-100467,01/08/2026,User024@example.com ,North,632.67, Paid 
+SO-100766,2026-12-04,user032@example.com,West,"$2,380.32", Paid 
+SO-101452,Jun 9 2026,user051@example.com,West,128.66,PAID
+SO-100353,2026-10-11,  USER043@EXAMPLE.COM,  NORTH ,"$1,695.48",cancelled
+SO-101852,24/01/2026,User013@example.com ,  EAST ,USD 920.05,paid
+SO-102165,31/08/2026,user044@example.com,East,790.2,cancelled
+SO-101143,05/03/2026,user026@example.com,East,1954.67, Paid 
+SO-102062,24/05/2026,  USER032@EXAMPLE.COM,west,2442.84,PAID
+SO-101292,11/08/2026,user058@example.com,South,285.44,CANCELLED
+SO-101932,Jun 30 2026,user053@example.com,East,1261.77,REFUNDED
+SO-100530,25/04/2026,user055@example.com, South,1208.59,paid
+SO-101484,Jan 13 2026,user024@example.com, West,  1927.70 ,paid
+SO-101563,2026-03-12,user046@example.com, East,USD 2178.17,cancelled
+SO-102305,07/12/2026,user025@example.com, South,2012.06,paid
+SO-101879,14/02/2026,user059@example.com,West,  2135.62 , Paid 
+SO-102436,2026-04-08,user047@example.com,South,302.31,paid
+SO-101349,2026-02-17,user052@example.com,south,1337.64,paid
+SO-100426,2026-12-08,user045@example.com,South,"$1,833.79",paid
+SO-101573,29/07/2026,user000@example.com,south,USD 655.65,PAID
+SO-101246,2026-03-29,user025@example.com,North,USD 2080.70,cancelled
+SO-102094,2026-06-18,user007@example.com,North,1114.08,cancelled
+SO-101436,2026-04-08,User054@example.com ,East,$173.12, Paid 
+SO-102256,25/06/2026,user005@example.com, South,"$1,710.51",paid
+SO-102180,Jan 7 2026,user042@example.com,South,"$1,257.08",paid
+SO-100642,2026-07-09,user004@example.com,south,2270.98,paid
+SO-102311,2026-09-28,user028@example.com,South,USD 175.71,paid
+SO-102403,2026-07-16,user057@example.com, North,"$1,947.60",PAID
+SO-100227,2026-05-31,user034@example.com,west,2013.49,paid
+SO-102165,2026-08-31,user044@example.com,East,  743.80 ,PAID
+SO-101560,2026-01-17,user026@example.com, South,USD 299.63,paid
+SO-102097,Jul 10 2026,user000@example.com,  NORTH ,69.74, Paid 
+SO-102351,2026-04-11,user002@example.com,West,  1803.23 , Refunded 
+SO-101320,2026-03-20,user000@example.com,south,USD 2305.73,paid
+SO-101781,23/01/2026,user019@example.com,west,744.68,cancelled
+SO-101302,2026-07-21,user015@example.com,North,2471.13,paid
+SO-100291,13/02/2026,user001@example.com, West,  2145.49 ,cancelled
+SO-101562,2026-05-23,user025@example.com,west,  2353.38 ,paid
+SO-101343,May 7 2026,user004@example.com,  SOUTH ,  2059.34 ,paid
+SO-102527,03/02/2026,  USER006@EXAMPLE.COM,East,722.28, Paid 
+SO-102586,2026-03-07,user036@example.com, East,USD 2268.04,REFUNDED
+SO-101682,03/03/2026,user018@example.com,  NORTH ,1510.14, Refunded 
+SO-102585,12/04/2026,user040@example.com,,  1061.61 ,paid
+SO-102090,2026-11-02,user036@example.com,East,USD 573.23, Paid 
+SO-100750,2026-07-12,user039@example.com, East,"$1,148.48",paid
+SO-102598,24/08/2026,user017@example.com,  SOUTH ,"$1,553.07",cancelled
+SO-100697,Apr 7 2026,  USER038@EXAMPLE.COM,East,534.65,paid
+SO-102174,2026-06-13,user032@example.com,East,1458.37,paid
+SO-101662,2026-06-08,user020@example.com,south,2189.90,paid
+SO-102165,2026-08-31,user044@example.com,East,  743.80 ,PAID
+SO-101847,Oct 17 2026,user040@example.com,north,1340.65,paid
+SO-102346,18/04/2026,user026@example.com,  WEST ,1656.45,PAID
+SO-100425,08/01/2026,user006@example.com, South,1486.70,paid
+SO-102132,2026-06-14,User003@example.com ,west,"$1,799.87",paid
+SO-101077,2026-10-07,user004@example.com,  SOUTH ,USD 2157.93,PAID
+SO-100332,2026-05-13,user018@example.com,west,2210.9,paid
+SO-101480,2026-12-31,user044@example.com, South,1057.56,paid
+SO-100765,2026-05-03,User015@example.com ,East,1029.33,PAID
+SO-100905,18/06/2026,user037@example.com, South,  996.03 , Cancelled 
+SO-102309,May 6 2026,user001@example.com,West,304.23,paid
+SO-100066,Jul 5 2026,user039@example.com,West,USD 2490.31,refunded
+SO-101162,01/08/2026,user016@example.com,North,62.05,paid
+SO-101134,2026-03-23,user038@example.com,west,$46.30,paid
+SO-100375,2026-08-31,user041@example.com,North,USD 1135.36,cancelled
+SO-101578,26/01/2026,user031@example.com,north,USD 646.17,refunded
+SO-102369,2026-03-18,user057@example.com,North,1520.45,PAID
+SO-100617,Mar 22 2026,user019@example.com,North,$22.85,refunded
+SO-101655,2026-10-03,  USER036@EXAMPLE.COM,west,1437.50,cancelled
+SO-101206,2026-05-30,User009@example.com ,  SOUTH ,1294.08, Refunded 
+SO-100653,May 5 2026,  USER043@EXAMPLE.COM,South,295.23,cancelled
+SO-101019,2026-06-20,user004@example.com,West,USD 1525.96,PAID
+SO-100603,2026-08-05,user049@example.com,West,907.93,refunded
+SO-100170,2026-08-10,  USER035@EXAMPLE.COM,  SOUTH ,USD 2352.20,paid
+SO-100824,2026-02-12,user031@example.com,East,2126.92,paid
+SO-100798,2026-02-03,user020@example.com,South,409.24,cancelled
+SO-101207,Jun 6 2026,user023@example.com,south,835.97,PAID
+SO-101764,2026-07-21,user056@example.com,West,1837.44,cancelled
+SO-100800,2026-06-05,user007@example.com, East,925.46, Paid 
+SO-102328,08/04/2026,user021@example.com,  NORTH ,2410.29, Cancelled 
+SO-102301,02/04/2026,user001@example.com,south,  1623.73 ,CANCELLED
+SO-101739,2026-06-04,  USER034@EXAMPLE.COM,South,USD 1565.31,paid
+SO-100010,Dec 14 2026,user025@example.com,East,USD 2402.98, Refunded 
+SO-100743,2026-01-20,user045@example.com,East,  1685.22 ,paid
+SO-101866,08/07/2026,user022@example.com,west,USD 807.81, Paid 
+SO-101209,2026-12-24,user058@example.com,West,  1210.72 ,paid
+SO-102394,10/01/2026,user028@example.com,North,"$1,967.89", Paid 
+SO-101863,2026-05-14,User024@example.com ,West,  1206.40 ,paid
+SO-100014,2026-06-03,  USER009@EXAMPLE.COM, West,"$1,412.00",paid
+SO-102398,Oct 19 2026,User014@example.com ,North,  903.15 , Paid 
+SO-101087,11/01/2026,user016@example.com,  SOUTH ,1787.73,pending
+SO-102430,22/02/2026,  USER054@EXAMPLE.COM,South,USD 581.06,PAID
+SO-100546,2026-09-30,User040@example.com ,East,"$1,356.53",CANCELLED
+SO-102130,2026-11-10,user020@example.com,north,$912.99,cancelled
+SO-101389,2026-11-19,user055@example.com, South,"$1,879.79",PAID
+SO-101084,25/06/2026,user035@example.com,  WEST ,715.33,refunded
+SO-102322,25/11/2026,user004@example.com,  SOUTH ,  759.25 ,paid
+SO-100529,2026-08-30,User029@example.com ,  WEST ,USD 1686.50,paid
+SO-101149,2026-10-01,  USER020@EXAMPLE.COM,East,222.32,paid
+SO-100506,11/04/2026,  USER006@EXAMPLE.COM,East,2452.60,paid
+SO-102583,09/06/2026,user057@example.com,East,"$1,527.53",REFUNDED
+SO-100546,2026-09-30,User040@example.com ,East,"$1,345.11", Paid 
+SO-101483,2025-12-28,  USER025@EXAMPLE.COM,South,"$1,978.29",paid
+SO-101531,11/12/2026,user009@example.com,South,USD 852.25,refunded
+SO-101564,21/11/2026,User042@example.com , West,1909.02,PAID
+SO-100314,15/01/2026,user045@example.com,West,  588.49 ,paid
+SO-102369,2026-03-18,user057@example.com,North,1520.45,PAID
+SO-100157,2026-09-21,  USER041@EXAMPLE.COM,South,USD 1478.10, Cancelled 
+SO-102019,2026-10-16,User023@example.com ,West,1021.17,PAID
+SO-100794,05/06/2026,user007@example.com,East,USD 1675.86, Paid 
+SO-101785,05/12/2026,  USER048@EXAMPLE.COM,north,USD 1799.26,paid
+SO-101773,2026-09-02,  USER031@EXAMPLE.COM, East,USD 348.36,REFUNDED
+SO-100990,30/08/2026,user005@example.com,North,"$2,414.89",REFUNDED
+SO-100508,26/11/2026,user029@example.com,  SOUTH ,  1180.60 ,paid
+SO-102464,2026-03-09,  USER039@EXAMPLE.COM,east,367.96,paid
+SO-102334,2026-06-30,  USER004@EXAMPLE.COM,west,432.1,paid
+SO-101058,2026-07-03,user036@example.com,north,USD 421.25, Paid 
+SO-100115,2026-08-19,user044@example.com,North,  1188.21 , Paid 
+SO-101543,Nov 12 2026,  USER036@EXAMPLE.COM,South,928.63,paid
+SO-101711,Apr 3 2026,User022@example.com ,West,  1854.74 ,REFUNDED
+SO-101777,2026-09-23,user000@example.com, East,1248.08,REFUNDED
+SO-100093,Apr 30 2026,user036@example.com,South,  547.68 , Paid 
+SO-101464,2026-03-11,  USER014@EXAMPLE.COM,West,283.35,paid
+SO-100243,2026-10-26,User016@example.com , East,1476.53,paid
+SO-100828,17/06/2026,user051@example.com,East,USD 2125.17,paid
+SO-102135,04/01/2026,user026@example.com,south,2205.03, Paid 
+SO-101727,2026-08-20,User025@example.com ,,USD 1833.37,paid
+SO-101380,23/11/2026,user027@example.com,North,"$1,790.30", Paid 
+SO-100425,08/01/2026,user006@example.com, South,N/A,paid
+SO-100252,02/01/2026,User042@example.com ,South,USD 2492.64,paid
+SO-101448,May 21 2026,user059@example.com,South,1625.75,paid
+SO-102373,Dec 17 2026,user018@example.com, South,$633.01,cancelled
+SO-101068,2026-03-21,user032@example.com,east,1194.79, Paid 
+SO-101669,2026-04-13,user020@example.com, North,$561.77, Paid 
+SO-100391,2026-04-24,  USER010@EXAMPLE.COM,,  2435.04 ,paid
+SO-101591,28/02/2026,user037@example.com,North,364.24,paid
+SO-100734,2025-12-23,user021@example.com, South,1363.23,paid
+SO-100670,Jun 10 2026,user032@example.com,South,1396.33,paid
+SO-101003,05/08/2026,user042@example.com,East,"$2,092.01",paid
+SO-100198,11/12/2025,user009@example.com,north,2136.56,paid
+SO-102320,03/04/2026,user051@example.com,north,2448.41,paid
+SO-101811,02/06/2026,  USER047@EXAMPLE.COM,south,95.61,PAID
+SO-101787,05/04/2026,user019@example.com,west,978.40,PAID
+SO-102481,01/11/2026,user027@example.com,East,"$1,982.93",PAID
+SO-100523,Jul 31 2026,User039@example.com ,West,2023.49,paid
+SO-102162,2026-09-06,user054@example.com,North,USD 1280.52,PAID
+SO-101294,Feb 20 2026,  USER000@EXAMPLE.COM, North,2440.47,PAID
+SO-102008,2026-04-27,user049@example.com,West,1230.99,paid
+SO-100262,2026-12-23,user007@example.com, South,USD 2033.51, Paid 
+SO-102454,2026-01-07,user030@example.com, South,"$1,181.76",PAID
+SO-100957,2026-03-18,user049@example.com,east,$521.98,paid
+SO-100292,Feb 15 2026,User054@example.com , West,741.34,paid
+SO-102483,Apr 12 2026,user043@example.com,north,2017.85, Paid 
+SO-100347,Jun 16 2026,user023@example.com,West,352.96,paid
+SO-100093,30/04/2026,user036@example.com,South,509.05,PAID
+SO-100551,Feb 13 2026,  USER023@EXAMPLE.COM,West,2246.60,PAID
+SO-101597,Jun 27 2026,user044@example.com,West,83.11, Paid 
+SO-101019,2026-06-20,user004@example.com, West,1497.55,paid
+SO-100242,2026-03-17,user053@example.com,West,  687.07 , Paid 
+SO-101804,2026-05-22,user046@example.com,,USD 661.25,paid
+SO-101678,2026-04-29,user037@example.com,south,1794.99, Paid 
+SO-102025,2026-03-22,user023@example.com,East,1385.63,paid
+SO-100319,Jun 28 2026,user043@example.com,south,"$1,260.69",paid
+SO-101742,Jan 26 2026,user022@example.com,East,1814.38,REFUNDED
+SO-102157,13/04/2026,User039@example.com , East,791.73,paid
+SO-100371,2026-08-25,user037@example.com,West,1430.42,paid
+SO-101947,Mar 6 2026,user010@example.com,north,2334.1,paid
+SO-100895,2026-06-27,user037@example.com,  SOUTH ,"$1,831.45",paid
+SO-101368,12/04/2026,user044@example.com,West,$232.78, Paid 
+SO-102011,21/01/2026,user032@example.com,  NORTH ,USD 212.45,paid
+SO-102028,2026-12-13,User011@example.com ,South,USD 1343.91,paid
+SO-102396,2026-11-07,user032@example.com,North,USD 25.38,paid
+SO-102035,Oct 24 2026,  USER023@EXAMPLE.COM,South,$313.39,paid
+SO-101904,2026-06-21,user020@example.com,East,1745.43, Paid 
+SO-100006,Apr 17 2026,user046@example.com,West,USD 191.98,PAID
+SO-102363,19/01/2026,user017@example.com,  SOUTH ,USD 1836.63,paid
+SO-100063,2026-11-04,user038@example.com,north,"$1,921.53",paid
+SO-100310,11/07/2026,  USER008@EXAMPLE.COM,East,877.64,PAID
+SO-100162,2026-02-06,  USER034@EXAMPLE.COM,  NORTH ,USD 1302.86, Paid 
+SO-101976,2026-10-08,User045@example.com ,South,"$1,891.32",cancelled
+SO-100929,20/12/2025,user048@example.com,  SOUTH ,1865.92,paid
+SO-100363,2026-07-26,user009@example.com,south,1482.27,PAID
+SO-101421,Jun 21 2026,user038@example.com, North,1598.33,paid
+SO-101633,2026-08-26,  USER047@EXAMPLE.COM,west,1806.42,paid
+SO-102359,2026-03-28,user039@example.com,  NORTH ,"$1,971.10",cancelled
+SO-100729,26/05/2026,user034@example.com,,519.57,refunded
+SO-101686,Sep 3 2026,  USER056@EXAMPLE.COM,West,USD 1636.15,paid
+SO-100733,2026-09-16,user006@example.com,north,  1102.79 ,paid
+SO-100432,2026-05-11,user034@example.com,north,  2364.75 , Paid 
+SO-100818,2026-09-24,User040@example.com ,  SOUTH ,$336.06, Paid 
+SO-102326,Jun 4 2026,user020@example.com,south,USD 400.99,paid
+SO-100432,2026-05-11,user034@example.com,north,  2364.75 , Paid 
+SO-101182,2026-10-19,user023@example.com,east,"$2,006.28",paid
+SO-100914,2026-06-15,user020@example.com, East,  720.29 ,CANCELLED
+SO-100957,Mar 18 2026,user049@example.com,East,  498.14 ,paid
+SO-101189,2026-09-03,user057@example.com,South,  173.80 ,paid
+SO-102287,27/10/2026,user022@example.com,North,  91.31 ,refunded
+SO-102278,2026-05-22,user023@example.com,East,1151.13,cancelled
+SO-101105,Mar 10 2026,User025@example.com ,East,1193.75, Paid 
+SO-100646,2026-10-26,  USER040@EXAMPLE.COM,North,  2096.77 ,refunded
+SO-100696,2026-09-26,user025@example.com,south,USD 1166.68,PAID
+SO-100593,2026-11-14,user021@example.com,,  274.77 ,PAID
+SO-102481,01/11/2026,user027@example.com, East,-12.00,paid
+SO-100696,2026-09-26,user025@example.com,south,"$1,126.57",paid
+SO-102066,2026-03-19,user025@example.com,  SOUTH ,1830.59,paid
+SO-100790,2026-02-14,User029@example.com , West,USD 2146.91,paid
+SO-102222,20/10/2026,user042@example.com,south,  411.97 ,paid
+SO-101108,2026-02-08,user032@example.com,  SOUTH ,USD 59.00, Refunded 
+SO-100830,2026-11-11,user042@example.com,east,USD 2150.65,PAID
+SO-100693,20/01/2026,user048@example.com,North,617.39,paid
+SO-101054,2026-04-20,user023@example.com,  SOUTH ,2458.22,paid
+SO-101344,2026-03-24,user045@example.com, North,938.73, Paid 
+SO-100194,Oct 6 2026,user050@example.com,  WEST ,  1192.48 ,PAID
+SO-102257,2026-05-20,user022@example.com,North,$275.86,paid
+SO-100295,2026-12-01,User032@example.com , West,491.98,CANCELLED
+SO-101635,23/12/2025,user048@example.com,North,777.65, Paid 
+SO-102501,09/11/2026,user043@example.com,  EAST ,2133.58,CANCELLED
+SO-100113,2026-01-06,user000@example.com,  WEST ,626.76,paid
+SO-101771,14/12/2025,user046@example.com,West,1379.17,paid
+SO-101893,Nov 4 2026,user058@example.com,East,289.43,PAID
+SO-102385,Jan 9 2026,User056@example.com ,north,USD 273.40, Paid 
+SO-102539,2026-04-18,User048@example.com , East,347.22,cancelled
+SO-101509,2026-03-16,user036@example.com,  SOUTH ,"$2,269.26", Paid 
+SO-101745,2026-05-15,User032@example.com ,West,631.47,paid
+SO-100295,01/12/2026,User032@example.com ,West,USD 458.29,paid
+SO-101552,2026-11-26,user044@example.com,east,  1796.01 ,paid
+SO-100863,2026-06-06,user002@example.com,East,USD 1722.04,paid
+SO-102104,Oct 4 2026,User028@example.com , East,USD 2008.86, Paid 
+SO-102014,24/08/2026,User032@example.com ,East,"$1,815.12",PAID
+SO-100364,2026-11-22,user053@example.com,East,2002.35,paid
+SO-102418,2026-11-29,user038@example.com,South,386.00,paid
+SO-101697,2026-06-30,user002@example.com,  NORTH ,1712.56, Paid 
+SO-100579,2026-04-09,user020@example.com,West,$868.98, Paid 
+SO-102327,2026-02-18,user057@example.com,south,$312.78,cancelled
+SO-100289,May 25 2026,user048@example.com,North,USD 1047.59,PAID
+SO-102435,10/12/2025,user046@example.com,  NORTH ,USD 539.97,paid
+SO-100196,02/08/2026,user015@example.com, West,USD 831.15, Paid 
+SO-101813,2026-11-03,  USER055@EXAMPLE.COM,South,580.57, Refunded 
+SO-100374,10/03/2026,user034@example.com, West,1904.57,PAID
+SO-101400,2026-06-13,user055@example.com, South,706.94,paid
+SO-100464,2026-07-22,user052@example.com,north,2443.54, Paid 
+SO-102176,Feb 14 2026,user006@example.com,north,"$2,014.61",paid
+SO-102116,Nov 17 2026,user017@example.com,North,"$2,320.67",paid
+SO-102138,2026-04-25,user047@example.com,North,1749.45, Paid 
+SO-100891,2025-12-26,user026@example.com,East,1318.86,cancelled
+SO-101288,02/06/2026,  USER008@EXAMPLE.COM, East,1369.97,paid
+SO-100112,2026-02-08,  USER042@EXAMPLE.COM,South,"$2,442.47",paid
+SO-100829,10/05/2026,user028@example.com,north,USD 1260.91,PAID
+SO-100869,Aug 6 2026,User042@example.com ,East,$629.89, Paid 
+SO-101684,2026-12-09,user044@example.com, North,USD 2469.91, Refunded 
+SO-100435,Sep 18 2026,user031@example.com,West,1047.79,refunded
+SO-100853,24/11/2026,user035@example.com,  SOUTH ,2067.66, Paid 
+SO-102507,21/11/2026,user008@example.com,North,"$1,402.41",cancelled
+SO-102160,Nov 30 2026,user017@example.com,south,USD 281.65,paid
+SO-100414,2026-07-28,user044@example.com,  WEST ,$139.70,paid
+SO-100846,06/06/2026,user002@example.com,South,"$1,215.51", Paid 
+SO-101788,2026-05-01,user040@example.com,West,"$1,050.33",refunded
+SO-100340,2026-07-27,user018@example.com,North,USD 1710.56,paid
+SO-101233,04/08/2026,user048@example.com,East,1628.14,paid
+SO-100863,2026-06-06,user002@example.com,East,USD 1722.04,paid
+SO-101042,30/01/2026,user022@example.com, South,906.12,paid
+SO-102393,22/10/2026,User031@example.com ,North,1857.76, Paid 
+SO-101624,02/11/2026,User023@example.com ,west,619.77,paid
+SO-102452,21/11/2026,  USER028@EXAMPLE.COM,South,USD 853.15,PAID
+SO-102010,07/08/2026,user014@example.com,North,2299.15,PAID
+SO-100915,2026-05-02,user018@example.com,east,1596.79,refunded
+SO-101923,2026-03-08,  USER005@EXAMPLE.COM,,2330.91,PAID
+SO-101885,2026-11-29,user012@example.com,south,958.82, Paid 
+SO-100391,2026-04-24,  USER010@EXAMPLE.COM,,"$2,426.39",refunded
+SO-102288,Nov 5 2026,user008@example.com,east,  1605.28 ,paid
+SO-101049,Feb 9 2026,  USER027@EXAMPLE.COM,east,$284.82,paid
+SO-100473,19/11/2026,user044@example.com,West,"$1,092.07",PAID
+SO-100073,11/05/2026,  USER045@EXAMPLE.COM,  NORTH ,  1598.24 ,paid
+SO-101463,05/03/2026,user039@example.com,west,466.78, Refunded 
+SO-101962,2026-12-14,User058@example.com ,East,  736.15 , Paid 
+SO-100078,2026-02-21,  USER018@EXAMPLE.COM,east,2320.55,paid
+SO-101476,09/01/2026,User019@example.com , South,600.11,paid
+SO-102176,2026-02-14,user006@example.com,north,1966.01,paid
+SO-100199,Oct 8 2026,User043@example.com ,East,1059.13,paid
+SO-101309,2026-09-17,user028@example.com,South,769.14,paid
+SO-100322,2025-12-29,user045@example.com,  NORTH ,1928.3,paid
+SO-102199,2026-03-28,User031@example.com ,west,  1816.57 ,refunded
+SO-101038,2026-08-22,user054@example.com,East,586.52,PAID
+SO-100608,12/12/2025,user056@example.com,West,887.38,PAID
+SO-100760,2026-11-17,user017@example.com,East,1785.57,paid
+SO-100343,Sep 15 2026,user030@example.com,west,"$1,786.89",paid
+SO-101169,2026-02-08,user016@example.com,north,$68.63,paid
+SO-101953,2026-12-28,user004@example.com, East,USD 144.94,paid
+SO-101683,21/12/2025,  USER056@EXAMPLE.COM,South,  1823.85 ,paid
+SO-101016,Nov 29 2026,User000@example.com ,South,USD 2120.26,refunded
+SO-101751,2026-11-05,user014@example.com,East,USD 2222.70,CANCELLED
+SO-102507,2026-11-21,user008@example.com,North,USD 1352.47, Paid 
+SO-101051,2026-05-13,user039@example.com,east,146.99,paid
+SO-102501,09/11/2026,user043@example.com,  EAST ,2133.58,CANCELLED
+SO-100867,30/09/2026,user004@example.com,South,USD 1139.51, Paid 
+SO-100501,Aug 2 2026,user034@example.com,South,$512.19, Paid 
+SO-101500,2026-02-06,user034@example.com,north,536.97,paid
+SO-101150,28/12/2026,user051@example.com,West,"$2,271.21",cancelled
+SO-101295,08/12/2026,user033@example.com,East,701.60,cancelled
+SO-102542,Dec 2 2026,  USER026@EXAMPLE.COM,,948.52, Refunded 
+SO-101030,Dec 22 2026,user044@example.com,South,552.48,paid
+SO-100957,Mar 18 2026,user049@example.com,East,N/A,paid
+SO-100199,Oct 8 2026,User043@example.com ,East,1059.13,paid
+SO-102441,03/09/2026,user051@example.com,East,98.82,paid
+SO-100078,2026-02-21,  USER018@EXAMPLE.COM,east,2320.55,paid
+SO-102416,23/01/2026,user028@example.com,South,17.82,paid
+SO-101064,2026-10-08,user056@example.com, East,USD 2380.55,paid
+SO-101265,28/07/2026,user032@example.com,west,1058.54,paid
+SO-100571,2026-10-16,user047@example.com, North,USD 1891.44,refunded
+SO-101619,06/02/2026,  USER025@EXAMPLE.COM,West,"$2,185.75", Paid 
+SO-101095,2026-04-30,user021@example.com,,1604.03,PAID
+SO-102327,Feb 18 2026,user057@example.com,South,309.15,paid
+SO-101064,08/10/2026,user056@example.com,east,"$2,370.00",paid
+SO-101402,2026-10-14,user001@example.com,west,582.01, Paid 
+SO-100193,2026-08-04,user021@example.com,  EAST ,  1297.34 ,paid
+SO-101265,28/07/2026,user032@example.com,West,1042.10,paid
+SO-101968,2026-01-18,user059@example.com, North,1115.69,paid
+SO-100476,2026-11-25,user047@example.com,west,$131.06,REFUNDED
+SO-102384,2026-09-11,user001@example.com,south,USD 1485.02,paid
+SO-102578,2026-12-13,user005@example.com,north,1628.54,PAID
+SO-100598,01/02/2026,user012@example.com,  NORTH ,1642.56,paid
+SO-101393,Apr 7 2026,user036@example.com,East,"$1,929.40",cancelled
+SO-102402,2026-09-10,User027@example.com ,south,276.47,paid
+SO-101924,2025-12-08,user013@example.com, East,2102.28,paid
+SO-102314,2026-09-06,user015@example.com,South,USD 69.63, Refunded 
+SO-100807,27/09/2026,user044@example.com,south,1858.88,paid
+SO-100847,2026-04-28,user042@example.com,South,274.41,paid
+SO-101197,2025-12-09,user023@example.com,South,  1312.14 ,paid
+SO-102198,2026-09-16,user004@example.com, North,$42.90,paid
+SO-100528,Jan 26 2026,user016@example.com, North,  2226.01 ,paid
+SO-101370,29/06/2026,user053@example.com,south,  240.78 ,PAID
+SO-100908,03/11/2026,user024@example.com, South,788.72,paid
+SO-102316,2026-05-12,user042@example.com, East,$489.85,paid
+SO-101133,2026-10-03,user009@example.com,West,438.39,REFUNDED
+SO-100899,2026-05-22,user005@example.com,North,2318.54,paid
+SO-102079,Jul 29 2026,user035@example.com,south,USD 263.00,paid
+SO-100626,06/06/2026,user011@example.com,West,2192.72,paid
+SO-102587,Nov 9 2026,user036@example.com, South,779.77,paid
+SO-101094,29/12/2026,  USER046@EXAMPLE.COM,North,abc,paid
+SO-102578,13/12/2026,user005@example.com,North,USD 1610.36, Paid 
+SO-102007,13/08/2026,  USER053@EXAMPLE.COM,  SOUTH ,729.46,paid
+SO-100821,31/02/2026,user023@example.com,north,  1746.04 ,paid
+SO-101038,2026-08-22,user054@example.com,East,565.88,paid
+SO-100862,2026-12-31,user034@example.com, North,  682.37 ,paid
+SO-102494,2026-01-17,user055@example.com,West,1008.64,refunded
+SO-100645,2026-06-23,user015@example.com,north,USD 308.77,paid
+SO-101147,2026-01-08,  USER026@EXAMPLE.COM,  SOUTH ,  1829.80 ,paid
+SO-100016,2026-09-12,user049@example.com, South,2216.48,paid
+SO-101187,2026-01-30,User049@example.com ,  WEST ,1506.11,PAID
+SO-102076,May 24 2026,  USER041@EXAMPLE.COM, West,658.99,PAID
+SO-101840,18/05/2026,user055@example.com, South,1748.86,paid
+SO-101892,2026-05-20,user023@example.com, West,352.76,paid
+SO-102509,2026-06-06,user001@example.com,north,"$1,616.06",paid
+SO-100549,17/04/2026,user008@example.com,east,2217.81,paid
+SO-100043,2026-05-24,user053@example.com,West,843.49,paid
+SO-101272,27/01/2026,User032@example.com ,east,"$1,761.85",paid
+SO-102137,Jul 14 2026,user018@example.com, South,  1120.28 ,cancelled
+SO-101180,2026-06-26,user015@example.com,  WEST ,USD 401.31, Cancelled 
+SO-100665,20/11/2026,user028@example.com,south,2095.82,paid
+SO-100214,2026-05-11,user039@example.com, South,1431.21,PAID
+SO-101173,2026-09-01,User037@example.com , East,198.39, Paid 
+SO-101315,02/12/2026,user033@example.com,south,1185.74,PAID
+SO-101952,Jun 20 2026,user044@example.com, West,847.85, Paid 
+SO-100437,07/06/2026,user005@example.com,North,  2316.45 ,PAID
+SO-101357,29/11/2026,user015@example.com,South,2382.66,paid
+SO-101826,31/02/2026,user025@example.com,West,USD 446.66, Refunded 
+SO-101000,02/06/2026,user052@example.com,west,  1298.85 ,paid
+SO-100978,2026-01-23,  USER007@EXAMPLE.COM,east,"$2,469.94",REFUNDED
+SO-100978,2026-01-23,  USER007@EXAMPLE.COM,east,N/A,REFUNDED
+SO-100975,2026-09-24,  USER050@EXAMPLE.COM, North,USD 2072.30,paid
+SO-100656,03/04/2026,user014@example.com,  WEST ,  900.93 , Paid 
+SO-101922,Aug 4 2026,user006@example.com,East,907.30,paid
+SO-102053,08/01/2026,user031@example.com,South,1658.73,refunded
+SO-100656,03/04/2026,user014@example.com,west,890.27, Cancelled 
+SO-100540,Dec 10 2026,user040@example.com,East,USD 1703.06,PAID
+SO-101754,2026-05-16,user037@example.com,West,321.05,paid
+SO-100348,2026-04-08,user023@example.com,west,$537.58,paid
+SO-100246,14/05/2026,user038@example.com,East,1256.55,paid
+SO-102298,2026-02-01,  USER026@EXAMPLE.COM,South,619.00,refunded
+SO-101916,Apr 16 2026,user004@example.com,west,"$2,276.94",PAID
+SO-101250,2026-01-16,user003@example.com,west,$409.99,paid
+SO-102383,10/05/2026,user003@example.com,East,  1366.55 , Paid 
+SO-102429,2026-04-29,user055@example.com,North,  306.94 ,paid
+SO-101620,2026-06-11,user044@example.com,North,$234.73,PAID
+SO-100308,2026-04-06,User043@example.com ,  WEST ,  344.29 ,paid
+SO-102134,2026-06-22,user042@example.com,East,2166.45,paid
+SO-100836,13/01/2026,user000@example.com,,$437.95, Paid 
+SO-100865,25/05/2026,User042@example.com ,West,2209.50,PAID
+SO-102214,03/09/2026,  USER023@EXAMPLE.COM,south,$464.96,paid
+SO-102145,2026-07-29,User058@example.com ,  EAST ,"$1,567.35", Cancelled 
+SO-102333,07/07/2026,user056@example.com, East,  1844.57 ,REFUNDED
+SO-102058,18/07/2026,user016@example.com,  EAST ,1349.94, Refunded 
+SO-101715,28/04/2026,user018@example.com,South,812.86,paid
+SO-100209,2026-05-06,user033@example.com,east,USD 881.26,paid
+SO-101140,2026-05-07,user024@example.com,south,18.42,CANCELLED
+SO-100279,31/02/2026,  USER049@EXAMPLE.COM,West,293.95, Paid 
+SO-100576,14/02/2026,  USER020@EXAMPLE.COM,East,125.35, Paid 
+SO-102146,2026-02-10,user029@example.com,  NORTH ,USD 2062.08,paid
+SO-100537,13/10/2026,  USER007@EXAMPLE.COM, East,890.92,refunded
+SO-100200,06/05/2026,  USER024@EXAMPLE.COM,East,360.09,paid
+SO-101625,21/12/2025,user030@example.com,north,"$1,813.54",refunded
+SO-101205,2026-12-07,user043@example.com,west,USD 2239.73, Cancelled 
+SO-102124,17/11/2026,User008@example.com ,north,$486.01,paid
+SO-100161,Feb 17 2026,user027@example.com,North,1011.14,PAID
+SO-101190,2026-05-16,User027@example.com ,,1931.42,cancelled
+SO-101767,2026-07-21,user038@example.com,  EAST ,1506.31,refunded
+SO-101205,2026-12-07,user043@example.com,  WEST ,2218.77,paid
+SO-101099,2026-03-24,user003@example.com,South,2409.74,paid
+SO-101579,2026-12-13,user010@example.com, North,"$1,563.37",paid
+SO-101555,26/11/2026,user007@example.com,north,2052.37,paid
+SO-101980,2026-03-28,user059@example.com,North,"$1,390.61",paid
+SO-101190,2026-05-16,User027@example.com ,,1931.42,cancelled
+SO-102472,Jun 2 2026,user035@example.com,West,233.89,paid
+SO-102242,2026-02-26,User057@example.com , East,2044.70,PAID
+SO-101548,May 8 2026,user043@example.com,east,1766.32,paid
+SO-101784,Dec 24 2026,user048@example.com,south,2103.68,cancelled
+SO-102375,Nov 8 2026,user059@example.com,west,1443.72,PAID
+SO-102506,2026-11-20,user051@example.com,North,"$1,462.50",PAID
+SO-101902,19/01/2026,user028@example.com,South,1724.98, Cancelled 
+SO-101069,2026-09-19,user050@example.com,south,  1069.02 ,cancelled
+SO-100421,2026-12-08,User025@example.com ,West,87.72,paid
+SO-102058,18/07/2026,user016@example.com,  EAST ,N/A, Refunded 
+SO-100686,Aug 6 2026,user038@example.com,West,1889.84,PAID
+SO-101078,21/09/2026,user046@example.com,East,USD 2453.53,PAID
+SO-100051,May 15 2026,user018@example.com,North,USD 1983.77,paid
+SO-102344,Jan 30 2026,user056@example.com,north,USD 1990.53,refunded
+SO-102560,2026-09-27,user004@example.com,east,1348.72,paid
+SO-101798,2026-07-28,user029@example.com,North,1015.74, Refunded 
+SO-101431,2026-07-31,User053@example.com ,East,772.66, Paid 
+SO-101074,2026-09-14,  USER001@EXAMPLE.COM, South,1498.97,paid
+SO-101015,Nov 21 2026,  USER042@EXAMPLE.COM,North,$807.46,paid
+SO-100560,Jan 12 2026,user036@example.com,East,1084.12,PAID
+SO-100898,2026-10-03,User024@example.com ,west,$850.93,paid
+SO-100658,Sep 14 2026,user046@example.com,East,1549.01, Paid 
+SO-100621,2026-10-29,User008@example.com ,North,1769.61,PAID
+SO-101941,,User016@example.com ,North,1058.51,refunded
+SO-102552,Feb 13 2026,  USER044@EXAMPLE.COM,East,"$1,010.35",PAID
+SO-101767,2026-07-21,user038@example.com,  EAST ,N/A,refunded
+SO-100621,2026-10-29,User008@example.com ,North,N/A,PAID
+SO-102352,Aug 12 2026,user005@example.com,East,$967.67,paid
+SO-101702,Jul 28 2026,user059@example.com,East,528.24,PAID
+SO-101190,2026-05-16,User027@example.com ,,N/A,cancelled
+SO-101074,2026-09-14,  USER001@EXAMPLE.COM, South,1498.97,paid
+SO-100589,23/08/2026,user013@example.com,  WEST ,108.02,paid
+SO-100681,Aug 10 2026,user044@example.com,West,  2166.62 ,paid
+SO-101226,2026-08-29,User050@example.com ,,  2238.12 ,paid
+SO-101373,2026-04-05,user040@example.com,east,12.3.4,PAID
+SO-101449,2026-08-27,  USER006@EXAMPLE.COM,east,943.12,cancelled
+SO-102304,2026-08-29,user059@example.com,North,"$1,376.11",paid
+SO-101743,Nov 30 2026,user022@example.com,,1662.44,paid
+SO-101622,Jun 18 2026,  USER004@EXAMPLE.COM,West,2018.11,paid
+SO-101438,2026-04-01,User037@example.com , North,1490.85, Paid 
+SO-100518,May 10 2026,user041@example.com, North,"$1,999.96",CANCELLED
+SO-101072,31/02/2026,user014@example.com, East,1804.07,paid
+SO-101431,2026-07-31,User053@example.com ,East,772.66, Paid 
+SO-101214,2026-03-24,user023@example.com,  EAST ,26.54,paid
+SO-101873,2026-03-06,user055@example.com,West,113.82,paid
+SO-101736,16/02/2026,user015@example.com,north,783.70,paid
+SO-101180,26/06/2026,user015@example.com,West,356.58,refunded
+SO-100958,Jan 28 2026,user049@example.com,North,  2427.17 ,paid
+SO-100844,18/04/2026,user028@example.com,South,  715.52 ,paid
+SO-101990,Oct 6 2026,User059@example.com ,  SOUTH ,"$1,612.85",CANCELLED
+SO-101875,2026-06-23,user058@example.com, North,$780.14,PAID
+SO-102237,22/03/2026,  USER000@EXAMPLE.COM,North,686.28,refunded
+SO-102384,2026-09-11,user001@example.com,south,1450.75,refunded
+SO-100208,2026-04-19,User014@example.com ,west,945.12,paid
+SO-102236,05/12/2026,  USER059@EXAMPLE.COM,west,  829.40 ,paid
+SO-102072,2026-03-14,user032@example.com,East,USD 2144.70,cancelled
+SO-101153,2026-01-28,user023@example.com,South,USD 1589.72,REFUNDED
+SO-101569,Apr 20 2026,user046@example.com,,1788.14,PAID
+SO-101623,23/12/2025,  USER055@EXAMPLE.COM,North,574.58,refunded
+SO-101526,Mar 31 2026,user057@example.com,  WEST ,"$2,260.73", Paid 
+SO-102181,2025-12-27,  USER026@EXAMPLE.COM, East,"$1,412.96", Paid 
+SO-102072,14/03/2026,user032@example.com,  EAST ,2134.82,PAID
+SO-100727,Mar 15 2026,user040@example.com,  NORTH ,  1041.96 , Paid 
+SO-101499,07/06/2026,user049@example.com,North,123.32,refunded
+SO-100217,Jun 7 2026,User039@example.com ,  WEST ,696.79,CANCELLED
+SO-101254,Mar 28 2026,user050@example.com,North,USD 1363.32,refunded
+SO-101784,Dec 24 2026,user048@example.com,south,2103.68,cancelled
+SO-101455,2026-08-23,user007@example.com,East,  2443.14 ,PAID
+SO-101611,08/03/2026,User037@example.com ,West,USD 1679.60,paid
+SO-101175,31/02/2026,  USER032@EXAMPLE.COM,West,  1033.17 ,PAID
+SO-102325,28/05/2026,user051@example.com,North,  2397.09 ,paid
+SO-100582,2026-01-29,user024@example.com,  NORTH ,$571.61,refunded
+SO-101604,2026-05-09,user056@example.com,East,779.63,paid
+SO-101118,Apr 9 2026,user014@example.com,South,  726.91 ,paid
+SO-102050,2026-07-11,user047@example.com, North,$485.82,paid
+SO-100413,15/10/2026,  USER050@EXAMPLE.COM,North,591.42,PAID
+SO-100804,04/06/2026,  USER047@EXAMPLE.COM,East,  767.67 ,CANCELLED
+SO-100466,2026-06-15,user007@example.com,north,USD 2320.35,paid
+SO-100358,2026-04-28,user028@example.com,north,619.51, Paid 
+SO-102181,2025-12-27,  USER026@EXAMPLE.COM, East,"$1,412.96", Paid 
+SO-101284,2026-04-09,user052@example.com,West,USD 2219.73,paid
+SO-101797,2026-07-10,user024@example.com,,2421.46,paid
+SO-100208,2026-04-19,User014@example.com ,west,N/A,paid
+SO-101044,Jan 29 2026,User049@example.com ,West,467.27,PAID
+SO-101760,09/05/2026,user057@example.com,  WEST ,"$1,912.17", Refunded 
+SO-100179,18/12/2026,  USER042@EXAMPLE.COM,West,USD 1319.87,paid
+SO-100675,2026-03-01,user006@example.com,West,  1498.67 ,paid
+SO-101401,26/04/2026,  USER041@EXAMPLE.COM,East,$616.34, Paid 
+SO-101043,Aug 5 2026,user043@example.com,east,  2209.61 ,paid
+SO-100212,2026-06-16,user004@example.com,north,740.02,refunded
+SO-101533,01/05/2026,user013@example.com,north,USD 867.75,paid
+SO-102546,yesterday,user006@example.com,East,  2141.77 ,paid
+SO-101346,30/04/2026,  USER001@EXAMPLE.COM,East,643.86,PAID
+SO-100106,Sep 20 2026,  USER038@EXAMPLE.COM,West,22.12,paid
+SO-100358,28/04/2026,user028@example.com,north,591.49,refunded
+SO-100882,Sep 8 2026,user034@example.com,East,2379.34,paid
+SO-100410,2026-12-23,user002@example.com,south,2102.74,paid
+SO-102577,25/10/2026,user024@example.com,North,$183.22,paid
+SO-101977,2026-05-14,user015@example.com,south,540.73,PAID
+SO-102172,2026-09-24,user022@example.com,  NORTH ,775.08, Cancelled 
+SO-100197,2026-03-30,user010@example.com,South,459.1,paid
+SO-100814,2026-01-29,  USER025@EXAMPLE.COM,  NORTH ,617.63,paid
+SO-101061,2026-06-03,User045@example.com ,north,USD 1181.63,PAID
+SO-101277,2026-05-11,  USER003@EXAMPLE.COM,North,468.47,paid
+SO-101571,,user015@example.com,West,USD 636.71,refunded
+SO-101493,2026-05-05,user029@example.com,North,"$1,239.80",paid
+SO-100566,2026-12-14,user048@example.com,  NORTH ,  2314.36 ,refunded
+SO-101572,2026-04-24,user046@example.com,North,901.43,PAID
+SO-100542,2026-08-28,  USER022@EXAMPLE.COM,  WEST ,  725.28 ,paid
+SO-101528,06/12/2026,user004@example.com, East,USD 34.18, Paid 
+SO-101958,2026-04-13,user018@example.com,North,USD 1727.84,paid
+SO-100357,2026-09-25,user022@example.com, North,  1600.64 ,cancelled
+SO-101902,19/01/2026,user028@example.com,south,  1709.02 ,PAID
+SO-100723,22/01/2026,User019@example.com ,South,1503.70,paid
+SO-102503,2026-12-12,User014@example.com ,west,USD 1516.47, Refunded 
+SO-100679,2026-12-11,User011@example.com ,  WEST ,232.85, Paid 
+SO-100785,Oct 31 2026,  USER040@EXAMPLE.COM,South,$696.67,paid
+SO-101536,Mar 11 2026,user017@example.com,South,2147.45, Refunded 
+SO-101719,Jun 17 2026,User032@example.com ,West,159.7,paid
+SO-101791,2026-08-18,user048@example.com,  WEST ,1079.53, Paid 
+SO-100345,2026-10-06,user045@example.com,North,USD 117.14,CANCELLED
+SO-100845,2025-12-14,user003@example.com, North,USD 1920.61,paid
+SO-100345,Oct 6 2026,user045@example.com,north,USD 71.53,PAID
+SO-100717,14/02/2026,  USER029@EXAMPLE.COM,South,2039.86,PAID
+SO-100559,2026-02-07,user029@example.com,east,USD 2000.77,PAID
+SO-101758,30/09/2026,user017@example.com,South,510.82,PAID
+SO-101350,20/02/2026,  USER053@EXAMPLE.COM,north,$481.29,CANCELLED
+SO-101599,2026-04-03,user054@example.com,west,USD 671.63,paid
+SO-100225,2026-01-07,  USER011@EXAMPLE.COM,South,174.78,refunded
+SO-101242,2026-04-19,User058@example.com ,South,1984.82,paid
+SO-100730,May 9 2026,  USER002@EXAMPLE.COM,south,  242.22 , Paid 
+SO-101749,2026-12-11,user051@example.com,East,  133.59 ,PAID
+SO-101185,2026-03-26,user058@example.com,north,2299.62,paid
+SO-101350,20/02/2026,  USER053@EXAMPLE.COM,North,443.50,paid
+SO-100991,2026-07-01,user011@example.com,  WEST ,171.47,paid
+SO-100001,2026-06-03,user025@example.com,east,$552.73,PAID
+SO-101915,2026-04-15,user046@example.com,East,242.41,PAID
+SO-101667,2026-09-22,  USER051@EXAMPLE.COM,  EAST ,$678.81,paid
+SO-100592,09/01/2026,User033@example.com ,North,  977.97 ,pending
+SO-102171,2026-10-12,user028@example.com,  SOUTH ,1415.89,refunded
+SO-102077,21/12/2026,  USER036@EXAMPLE.COM,South,"$1,686.14",cancelled
+SO-102089,Nov 1 2026,user027@example.com,east,$417.22,PAID
+SO-102368,2026-01-29,user020@example.com,North,1473.52,refunded
+SO-102012,2026-12-22,user024@example.com,east,$532.08, Paid 
+SO-100267,2025-12-04,user001@example.com,west,  1576.14 ,paid
+SO-101554,17/01/2026,user043@example.com,west,"$1,604.93",PAID
+SO-101117,2026-09-29,user043@example.com,south,  1849.69 ,PAID
+SO-100802,2026-12-28,user021@example.com, East,1633.88, Paid 
+SO-100856,2026-12-09,user020@example.com,South,USD 1719.76,PAID
+SO-102183,2026-01-17,User051@example.com ,South,1614.85, Paid 
+SO-100981,15/04/2026,User000@example.com ,east,677.55, Paid 
+SO-102516,12/07/2026,User046@example.com ,South,$460.53, Paid 
+SO-100406,2026-10-13,user010@example.com,  EAST ,$62.71, Cancelled 
+SO-100488,2026-08-18,user023@example.com,North,2173.32,cancelled
+SO-100762,2026-05-22,user025@example.com,West,USD 615.42,paid
+SO-101755,Aug 13 2026,user048@example.com,  SOUTH ,"$2,457.50",PAID
+SO-102410,2026-05-11,user048@example.com,west,1006.88,paid
+SO-100138,2026-01-04,user045@example.com,South,725.59,paid
+SO-102272,2026-09-07,  USER036@EXAMPLE.COM,North,2103.31,PAID
+SO-101774,2026-11-08,user008@example.com, West,USD 1898.63,paid
+SO-100739,2025-12-22,user042@example.com,south,2028.91,paid
+SO-101445,2026-08-17,user032@example.com,east,"$2,346.48",paid
+SO-102226,2025-12-22,User038@example.com ,West,2272.05,PAID
+SO-100667,Jul 21 2026,user022@example.com,East,"$1,614.63",paid
+SO-100182,2026-07-17,user035@example.com, East,USD 1435.04,paid
+SO-102001,2026-09-09,user022@example.com,North,2007.85,paid
+SO-102579,08/01/2026,user058@example.com,,$945.51,cancelled
+SO-101329,2026-06-25,user013@example.com,  SOUTH ,2182.87,refunded
+SO-100488,2026-08-18,user023@example.com,North,2143.99,paid
+SO-102491,2026-01-22,User005@example.com ,East,698.29,paid
+SO-102047,2026-06-07,  USER045@EXAMPLE.COM,north,  33.52 , Paid 
+SO-100568,10/08/2026,  USER038@EXAMPLE.COM,West,291.67,refunded
+SO-101157,2026-09-13,user020@example.com,West,1076.95,paid
+SO-100965,2026-09-21,User038@example.com ,South,$233.05,paid
+SO-102499,Sep 17 2026,user048@example.com,West,"$1,235.14",paid
+SO-102557,2026-03-31,user010@example.com,East,"$1,767.77",unknown
+SO-101245,May 19 2026,user051@example.com,  WEST ,1821.27,paid
+SO-100806,23/03/2026,user034@example.com, North,934.41,paid
+SO-100068,26/08/2026,user014@example.com,East,2493.26,paid
+SO-100987,Nov 17 2026,User039@example.com , North,"$2,494.98", Paid 
+SO-100494,16/11/2026,user017@example.com,South,1682.45, Paid 
+SO-101269,2026-11-11,user013@example.com,  EAST ,2132.41,PAID
+SO-101046,Oct 2 2026,  USER000@EXAMPLE.COM,South,948.40,paid
+SO-101829,2026-12-20,  USER059@EXAMPLE.COM,South,  1147.49 , Paid 
+SO-101454,14/02/2026,user004@example.com,South,USD 947.79,PAID
+SO-102078,2026-02-14,  USER028@EXAMPLE.COM,North,2036.74,paid
+SO-101506,2025-12-09,  USER047@EXAMPLE.COM,North,$105.26,PAID
+SO-101906,29/06/2026,  USER045@EXAMPLE.COM,  NORTH ,"$1,041.60", Cancelled 
+SO-102200,2026-08-10,User053@example.com ,east,2327.95,paid
+SO-100061,2026-03-15,  USER035@EXAMPLE.COM,South,"$1,612.72", Paid 
+SO-101451,2026-10-15,user036@example.com,south,1808.46,refunded
+SO-100460,13/12/2026,  USER010@EXAMPLE.COM,West,786.35, Cancelled 
+SO-100287,06/06/2026,User056@example.com ,West,$709.69, Paid 
+SO-101369,18/12/2026,user020@example.com, East,USD 1531.82, Paid 
+SO-101724,2026-12-08,user058@example.com, South,112.57, Paid 
+SO-101783,Nov 1 2026,User044@example.com ,north,  1516.31 ,paid
+SO-102086,2026-11-29,user035@example.com,  EAST ,USD 2031.32, Refunded 
+SO-101458,2026-05-09,user026@example.com,North,"$2,228.59", Paid 
+SO-101849,2026-05-12,user043@example.com,  NORTH ,706.78, Paid 
+SO-100156,May 27 2026,user056@example.com,  EAST ,USD 1912.69,refunded
+SO-100969,01/11/2026,user017@example.com,South,812.57, Paid 
+SO-102306,2026-10-18,user055@example.com,West,1921.36,paid
+SO-102306,2026-10-18,user055@example.com,West,1917.00,paid
+SO-100516,2026-05-22,user053@example.com,south,237.99,PAID
+SO-100747,2026-04-10,User018@example.com ,East,$713.92,paid
+SO-101512,2026-07-30,user054@example.com,South,USD 1509.17,paid
+SO-101106,Jan 14 2026,user023@example.com,West,54.56,PAID
+SO-101906,2026-06-29,  USER045@EXAMPLE.COM,North,1024.99,PAID
+SO-100388,21/08/2026,user003@example.com,South,$980.62, Paid 
+SO-102061,Jun 17 2026,  USER055@EXAMPLE.COM,West,1571.08,paid
+SO-100000,2026-10-23,user017@example.com,East,2397.31,PAID
+SO-102128,Nov 7 2026,user045@example.com, North,  2117.46 ,refunded
+SO-101792,2026-08-27,user058@example.com,east,967.12,PAID
+SO-101774,Nov 8 2026,user008@example.com,West,USD 1897.35,cancelled
+SO-101154,2025-12-27,user037@example.com, West,2118.08,paid
+SO-102379,2026-05-30,user038@example.com,  SOUTH ,1671.89,refunded
+SO-100149,2026-11-14,user011@example.com, North,42.72, Refunded 
+SO-100216,08/03/2026,user039@example.com, North,$375.14,paid
+SO-101831,24/01/2026,User038@example.com , West,$241.74, Paid 
+SO-101387,Oct 18 2026,User031@example.com ,north,872.72,paid
+SO-101691,2026/03/05,user053@example.com,West,497.56,paid
+SO-102310,2026-04-12,user005@example.com,South,2375.55,paid
+SO-102263,2026-11-06,user005@example.com,North,925.35,paid
+SO-101849,12/05/2026,user043@example.com,North,686.56, Paid 
+SO-101321,19/09/2026,user045@example.com,South,$124.11,paid
+SO-102371,09/01/2026,User010@example.com , East,1972.31,paid
+SO-100465,22/12/2025,user058@example.com,North,19.24,PAID
+SO-100477,2026-07-30,User053@example.com ,East,1739.01,paid
+SO-102057,Feb 20 2026,user039@example.com,South,  770.81 ,refunded
+SO-101698,2026-03-22,user049@example.com, South,"$1,780.73",paid
+SO-102372,2026-03-15,  USER005@EXAMPLE.COM, East,USD 1493.49,paid
+SO-101929,2026-01-22,User016@example.com ,West,2044.62,cancelled
+SO-102570,2026-10-06,  USER050@EXAMPLE.COM,  SOUTH ,USD 479.07,PAID
+SO-100218,2026-03-19,user047@example.com,  SOUTH ,"$1,757.41",refunded
+SO-101557,23/10/2026,user003@example.com,North,  1281.18 ,paid
+SO-100896,2026-10-21,user045@example.com, North,  1629.67 ,REFUNDED
+SO-102427,Jan 21 2026,user017@example.com,west,123.65,paid
+SO-101942,yesterday,user043@example.com,North,1838.58,paid
+SO-100759,15/08/2026,user001@example.com,  EAST ,971.63,paid
+SO-101966,Apr 2 2026,user015@example.com,East,  348.35 , Paid 
+SO-101056,06/10/2026,user009@example.com,South,USD 213.18,cancelled
+SO-100483,2026-06-29,user016@example.com, West,"$1,129.71",paid
+SO-102519,2026-09-22,  USER014@EXAMPLE.COM,  NORTH ,$164.21, Paid 
+SO-101059,03/03/2026,user023@example.com, South,"$1,821.18",paid
+SO-101089,2026-04-14,user002@example.com,South,  1245.75 ,cancelled
+SO-101650,Sep 12 2026,user002@example.com,west,"$2,048.74",paid
+SO-100069,2025-12-07,User011@example.com ,North,USD 510.47,paid
+SO-100874,11/09/2026,User024@example.com ,North,USD 1932.82,paid
+SO-100835,27/10/2026,user022@example.com,  EAST ,791.83,paid
+SO-100380,03/09/2026,user009@example.com,  WEST ,1529.44, Paid 
+SO-101220,2026-05-09,user034@example.com,,$114.79,paid
+SO-100630,2026-10-04,user018@example.com,west,USD 1521.23,refunded
+SO-102105,2026-10-02,  USER037@EXAMPLE.COM,West,2114.34,cancelled
+SO-101252,2026-03-09,user018@example.com,  WEST ,657.53,paid
+SO-102269,Apr 12 2026,user004@example.com,North,2432.89,PAID
+SO-102177,2026-07-08,user056@example.com,North,1200.84,paid
+SO-100838,2025-12-06,user030@example.com,  WEST ,"$1,325.58",paid
+SO-101496,Dec 13 2026,  USER032@EXAMPLE.COM,north,  23.45 ,PAID
+SO-101283,Dec 2 2026,user017@example.com,North,553.66,PAID
+SO-100406,2026-10-13,user010@example.com,  EAST ,30.31,paid
+SO-100677,2026-02-25,user045@example.com,  SOUTH ,  226.89 ,paid
+SO-101825,18/12/2025,User052@example.com ,North,USD 2478.30, Paid 
+SO-102437,Oct 11 2026,  USER039@EXAMPLE.COM,North,USD 2366.21,PAID
+SO-101089,2026-04-14,user002@example.com,South,  1245.75 ,cancelled
+SO-101322,09/05/2026,  USER023@EXAMPLE.COM,North,1977.59,paid
+SO-101014,2026-10-14,  USER056@EXAMPLE.COM,east,USD 1248.56,refunded
+SO-100849,2026-02-17,  USER028@EXAMPLE.COM,  NORTH ,2223.54,refunded
+SO-102529,2026-06-18,user056@example.com, North,USD 550.92,PAID
+SO-100136,06/09/2026,user006@example.com,East,  2182.05 ,paid
+SO-102476,03/06/2026,user029@example.com,East,"$2,461.90",paid
+SO-100505,30/04/2026,user051@example.com,south,USD 479.86,paid
+SO-101616,2026-09-10,user040@example.com,West,1217.94,PAID
+SO-101825,Dec 18 2025,User052@example.com ,north,2474.11,PAID
+SO-101709,Apr 9 2026,user011@example.com, East,"$2,098.99", Paid 
+SO-101253,18/04/2026,user026@example.com,North,663.34,refunded
+SO-100683,2026-12-21,user025@example.com, South,USD 1701.64,paid
+SO-100116,Apr 28 2026,user047@example.com, East,171.32,paid
+SO-100000,2026-10-23,user017@example.com,East,2397.31,PAID
+SO-101921,14/12/2026,user034@example.com, North,2481.75,REFUNDED
+SO-102080,22/06/2026,user030@example.com,East,$908.93,PAID
+SO-101928,2026-09-09,user048@example.com,East,1211.15,paid
+SO-101553,Aug 9 2026,user052@example.com,West,  855.97 ,paid
+SO-100876,25/09/2026,user050@example.com, East,908.74, Paid 
+SO-102260,Nov 23 2026,user049@example.com,North,USD 2052.62,paid
+SO-100601,2026-04-24,user040@example.com,East,2013.86,PAID
+SO-101762,2026-02-27,User056@example.com ,South,1473.60,CANCELLED
+SO-101434,Apr 7 2026,user027@example.com,East,$706.86,paid
+SO-101776,2026-02-05,  USER017@EXAMPLE.COM, West,1058.25,paid
+SO-101239,Jun 29 2026,user053@example.com,South,USD 1504.29,refunded
+SO-102077,21/12/2026,  USER036@EXAMPLE.COM,South,1674.64,CANCELLED
+SO-101468,2026-07-16,user015@example.com,South,  1150.24 ,paid
+SO-101139,09/09/2026,User057@example.com , East,  743.98 ,paid
+SO-101362,2026-02-21,user003@example.com,West,2152.04, Paid 
+SO-102382,May 10 2026,  USER002@EXAMPLE.COM, South,USD 1911.97,PAID
+SO-100569,16/05/2026,user048@example.com,west,1019.62,paid
+SO-100394,16/11/2026,user056@example.com,south,295.96,REFUNDED
+SO-102589,16/04/2026,User027@example.com , South,"$1,133.33",paid
+SO-100286,2026-10-07,user055@example.com,South,"$1,372.23",paid
+SO-100652,20/04/2026,user059@example.com,South,2217.67,paid
+SO-100384,2026-11-04,User027@example.com ,north,  1469.78 ,paid
+SO-101605,12/12/2026,user046@example.com,west,USD 2275.80, Paid 
+SO-102140,Jun 22 2026,User023@example.com ,East,USD 1552.16, Paid 
+SO-101789,2026-04-28,  USER002@EXAMPLE.COM, East,2317.60, Paid 
+SO-101959,Sep 14 2026,User054@example.com ,  NORTH ,658.11,paid
+SO-100575,24/05/2026,  USER002@EXAMPLE.COM, West,1644.90,PAID
+SO-100228,03/01/2026,user002@example.com,east,2434.64,PAID
+SO-100107,Aug 14 2026,User002@example.com ,East,656.01,PAID
+SO-102148,2026-09-21,User028@example.com , West,USD 556.94, Paid 
+SO-101165,28/02/2026,user021@example.com,South,"$1,001.62",paid
+SO-100533,2026-11-09,  USER024@EXAMPLE.COM,south,722.21,paid
+SO-102360,Oct 15 2026,User027@example.com ,  NORTH ,"$1,149.15",paid
+SO-100095,18/11/2026,user020@example.com,south,1508.63,PAID
+SO-100048,2026-07-21,  USER013@EXAMPLE.COM,South,USD 1411.28, Refunded 
+SO-100702,Aug 11 2026,user046@example.com, West,"$1,743.87",paid
+SO-100294,2026-11-10,user003@example.com,East,224.67,paid
+SO-102141,2026-08-18,user019@example.com,  EAST ,1602.09,paid
+SO-102372,2026-03-15,  USER005@EXAMPLE.COM,  EAST ,"$1,460.74",paid
+SO-102283,02/12/2026,user007@example.com, West,2058.48,refunded
+SO-101100,Nov 14 2026,  USER054@EXAMPLE.COM,North,USD 1170.75,PAID
+SO-101374,2026-05-10,user051@example.com,east,USD 1685.94,cancelled
+SO-102524,Dec 12 2026,user036@example.com,West,USD 1849.90,cancelled
+SO-101665,2026-08-08,user005@example.com, North,851.38,paid
+SO-102470,2026-01-29,user004@example.com,West,  1284.50 ,paid
+SO-101488,2026-04-12,user040@example.com,South,  2149.64 , Paid 
+SO-100536,2026-09-25,user047@example.com, South,"$2,487.71",paid
+SO-101663,2026-12-17,  USER022@EXAMPLE.COM,West,  2284.30 ,PAID
+SO-101216,2026-02-04,User040@example.com ,north,"$2,236.52",cancelled
+SO-101443,09/10/2026,  USER007@EXAMPLE.COM,,2416.68,PAID
+SO-101354,07/12/2025,user051@example.com,South,"$1,303.08", Paid 
+SO-101159,03/11/2026,user043@example.com,East,"$1,515.58",paid
+SO-101159,2026-11-03,user043@example.com,East,  1476.25 ,refunded
+SO-101489,05/09/2026,user047@example.com,north,USD 1711.68,paid
+SO-101889,May 11 2026,user015@example.com, West,  1763.01 , Cancelled 
+SO-102332,2026-04-09,user032@example.com, South,  2090.91 ,paid
+SO-100298,2026-06-22,User037@example.com , South,1655.36, Refunded 
+SO-101163,16/10/2026,user012@example.com, West,2075.19,PAID
+SO-102140,,User023@example.com ,east,"$1,519.42",paid
+SO-101004,2026-01-04,User036@example.com ,North,1253.7,paid
+SO-101827,2026-01-09,user003@example.com,,"$1,804.65",paid
+SO-101502,Jul 21 2026,user048@example.com,  WEST ,"$1,677.46",refunded
+SO-100619,2026-03-30,user055@example.com, East,678.81, Paid 
+SO-101340,2026-06-29,user008@example.com,South,  189.42 ,paid
+SO-101808,2026-09-22,user019@example.com,west,$163.53, Paid 
+SO-101553,Aug 9 2026,user052@example.com,West,  855.97 ,paid
+SO-102541,2026-06-14,user043@example.com,South,  40.93 ,PAID
+SO-102548,2026-12-01,user034@example.com,South,2260.35,PAID
+SO-101316,13/01/2026,user057@example.com,South,1355.36,cancelled
+SO-102231,18/12/2025,user018@example.com,  WEST ,721.01, Cancelled 
+SO-100811,2026-12-15,user010@example.com,West,1722.49,PAID
+SO-102204,20/10/2026,user014@example.com,North,529.92,paid
+SO-100265,2026-01-24,user006@example.com,east,$896.92,paid
+SO-100223,Nov 2 2026,user032@example.com, South,1815.29,paid
+SO-101280,21/10/2026,user008@example.com, East,  2004.70 ,cancelled
+SO-100079,Jul 24 2026,  USER028@EXAMPLE.COM,South,$511.66,paid
+SO-101128,2026-04-27,user027@example.com, West,1542.64,refunded
+SO-100585,Jan 22 2026,user008@example.com,  EAST ,USD 1453.31, Paid 
+SO-101459,2026-07-06,user048@example.com,North,USD 1678.44,paid
+SO-100884,Mar 7 2026,User007@example.com ,,366.86,paid
+SO-102046,2026-12-20,  USER055@EXAMPLE.COM, East,abc,paid
+SO-102039,01/06/2026,User039@example.com ,West,$684.66,PAID
+SO-100797,25/04/2026,user030@example.com,East,1712.08,paid
+SO-101166,2026-12-04,User046@example.com ,East,USD 1317.27,PAID
+SO-101870,Oct 9 2026,user003@example.com,south,1489.76,paid
+SO-102026,Dec 18 2026,user001@example.com,east,1513.59,paid
+SO-101462,2026-04-23,  USER047@EXAMPLE.COM,South,827.44,paid
+SO-101474,24/08/2026,user018@example.com,North,875.4,paid
+SO-101841,2026-10-14,User032@example.com ,West,1004.82, Refunded 
+SO-100748,2026-03-20,user010@example.com,  WEST ,"$2,189.65",paid
+SO-101274,2025-12-11,user033@example.com, North,1205.45,CANCELLED
+SO-100251,2026-10-20,User002@example.com ,West,1808.76,PAID
+SO-100327,29/07/2026,user031@example.com,  SOUTH ,2316.57,paid
+SO-102039,01/06/2026,User039@example.com ,west,666.21,PAID
+SO-101566,Nov 27 2026,user033@example.com,East,77.44,paid
+SO-102387,2026-11-03,User049@example.com ,west,479.19, Paid 
+SO-102400,24/07/2026,user006@example.com,  SOUTH ,"$1,299.18",PAID
+SO-102265,2026-03-07,user009@example.com,East,$977.90,cancelled
+SO-100533,2026-11-09,  USER024@EXAMPLE.COM, South,695.46,paid
+SO-100253,15/12/2026,User045@example.com ,west,2298.88,paid
+SO-100976,Mar 4 2026,user014@example.com,South,$907.64,CANCELLED
+SO-100390,2026-07-31,user031@example.com,South,391.51, Paid 
+SO-101954,25/10/2026,User008@example.com , West,  556.80 , Paid 
+SO-102208,2026-12-30,user040@example.com,south,1094.8, Cancelled 
+SO-102502,04/02/2026,user055@example.com,North,"$2,386.97",paid
+SO-100936,17/02/2026,User025@example.com ,North,707.45,paid
+SO-100154,2026-03-13,user031@example.com,  SOUTH ,  364.13 ,PAID
+SO-101895,Jul 11 2026,  USER048@EXAMPLE.COM,South,USD 527.97,cancelled
+SO-101661,2026-04-25,user046@example.com,  NORTH ,  2148.04 ,PAID
+SO-101707,2026-06-03,user028@example.com,East,"$1,260.28",PAID
+SO-100222,14/03/2026,  USER056@EXAMPLE.COM,  EAST ,1935.71, Paid 
+SO-100596,2026-08-06,user014@example.com,north,,PAID
+SO-101747,2026-07-16,user025@example.com,West,USD 1022.33,paid
+SO-101354,Dec 7 2025,user051@example.com,south,  1292.81 ,paid
+SO-102451,Nov 18 2026,  USER038@EXAMPLE.COM,  WEST ,USD 2137.01, Paid 
+SO-100797,25/04/2026,user030@example.com,East,1712.08,paid
+SO-101092,12/08/2026,user000@example.com,west,USD 1341.78,PAID
+SO-100938,2026-01-18,user022@example.com,north,  118.02 ,PAID
+SO-102479,2026-09-13,user049@example.com, North,139.25,paid
+SO-102191,Mar 27 2026,  USER031@EXAMPLE.COM,  SOUTH ,USD 999.56,paid
+SO-101278,20/10/2026,User051@example.com ,East,1838.07,paid
+SO-102244,2026-12-06,user039@example.com,West,2168.48,paid
+SO-101844,2026-04-07,User039@example.com ,West,1425.79, Paid 
+SO-100383,21/02/2026,user001@example.com,  EAST ,1237.06,PAID
+SO-101296,31/07/2026,user038@example.com,South,"$2,160.70",paid
+SO-100142,2026-03-09,user031@example.com,south,1787.05,PAID
+SO-102208,30/12/2026,user040@example.com,South,USD 1076.30,cancelled
+SO-100096,2026-04-04,user014@example.com, West,1222.57, Paid 
+SO-100248,2026-06-09,User059@example.com ,East,2091.41, Paid 
+SO-101439,20/04/2026,User039@example.com ,East,1249.67, Paid 
+SO-100381,2026-12-13,User048@example.com ,  SOUTH ,1380.27, Paid 
+SO-102505,May 11 2026,user004@example.com,east,2291.74,refunded
+SO-101954,25/10/2026,User008@example.com ,West,$541.50,paid
+SO-100173,23/10/2026,user056@example.com,West,321.71,paid
+SO-100822,08/07/2026,user037@example.com,  EAST ,  359.44 ,paid
+SO-100943,2026-07-25,  USER033@EXAMPLE.COM,East,"$1,365.63",paid
+SO-101930,08/07/2026,user017@example.com, East,410.54,paid
+SO-100535,18/09/2026,  USER010@EXAMPLE.COM,South,  2069.71 ,paid
+SO-101550,29/12/2025,user057@example.com,  NORTH ,1443.20,paid
+SO-101274,2025-12-11,user033@example.com,North,1172.37,paid
+SO-101156,2026-05-06,  USER014@EXAMPLE.COM,south,USD 463.72,PAID
+SO-101266,29/09/2026,user000@example.com,North,1028.73,refunded
+SO-101213,24/07/2026,user014@example.com,West,"$1,668.04",paid
+SO-102073,12/07/2026,  USER046@EXAMPLE.COM,West,  2296.26 , Paid 
+SO-101075,2026-11-03,user038@example.com,South,1444.87,REFUNDED
+SO-100756,2026-12-30,User024@example.com , North,1429.69, Paid 
+SO-102391,2026-09-15,  USER043@EXAMPLE.COM, North,USD 1942.49,PAID
+SO-100584,2026-05-10,user017@example.com,east,  2142.33 , Refunded 
+SO-102500,Jun 20 2026,user026@example.com,North,  1077.17 ,paid
+SO-102391,2026-09-15,  USER043@EXAMPLE.COM, North,USD 1942.49,PAID
+SO-100870,03/02/2026,user041@example.com,South,1507.79,paid
+SO-101830,14/08/2026,User056@example.com ,South,2427.42, Cancelled 
+SO-100515,2025-12-23,user016@example.com,north,1441.24, Paid 
+SO-101360,02/11/2026,user034@example.com,South,  8.83 ,paid
+SO-101844,2026-04-07,User039@example.com ,West,1425.79, Paid 
+SO-100883,05/09/2026,  USER040@EXAMPLE.COM, West,399.52,paid
+SO-100070,2026-06-06,user018@example.com,east,1187.63,PAID
+SO-101992,2026-05-04,user023@example.com,East,  1831.12 ,PAID
+SO-102572,2026-13-01,user013@example.com,south,1409.48,paid
+SO-101231,2026-02-05,user020@example.com,East,$769.50,paid
+SO-100165,2026-01-14,user042@example.com,South,571.49,paid
+SO-100335,Oct 20 2026,user031@example.com,  NORTH ,26.18,paid
+SO-102167,2026-04-26,user041@example.com,  NORTH ,  2307.88 ,paid
+SO-101845,21/02/2026,user021@example.com,South,1152.27,paid
+SO-100708,2026-05-06,  USER025@EXAMPLE.COM,south,1941.49,paid
+SO-101894,Aug 27 2026,user019@example.com,east,163.20,paid
+SO-102045,11/12/2026,  USER007@EXAMPLE.COM,South,USD 869.55, Paid 
+SO-100934,Mar 24 2026,user009@example.com,South,981.55,paid
+SO-101899,Jul 18 2026,  USER053@EXAMPLE.COM,North,1342.09,PAID
+SO-100702,Aug 11 2026,user046@example.com, West,"$1,743.87",paid
+SO-101212,2026-10-06,  USER055@EXAMPLE.COM,West,343.12,PAID
+SO-101498,18/10/2026,user015@example.com,South,USD 281.37, Paid 
+SO-101498,2026-10-18,user015@example.com,South,USD 236.07,PAID
+SO-102000,2026-10-21,user044@example.com,North,  1142.85 ,paid
+SO-100226,2026-09-29,user002@example.com,West,  490.58 ,paid
+SO-101036,03/06/2026,  USER012@EXAMPLE.COM,south,$183.53,paid
+SO-102433,Dec 25 2025,user024@example.com,west,"$1,904.38",refunded
+SO-100647,2026-06-21,user024@example.com,west,"$1,348.20", Cancelled 
+SO-100087,2026-06-07,user057@example.com,North,USD 672.80, Refunded 
+SO-101537,Nov 16 2026,User009@example.com , North,"$2,248.07",unknown
+SO-101908,2026-08-13,user025@example.com,  WEST ,"$1,816.70",paid
+SO-100826,27/11/2026,  USER052@EXAMPLE.COM,  SOUTH ,2242.30,paid
+SO-100545,20/05/2026,user026@example.com,,  2474.04 ,PAID
+SO-100140,2026-10-15,user043@example.com,West,1687.99,refunded
+SO-100578,11/04/2026,user049@example.com, East,$439.84,cancelled
+SO-101286,28/08/2026,user026@example.com,East,$146.24,paid
+SO-101899,Jul 18 2026,  USER053@EXAMPLE.COM,North,1342.09,PAID
+SO-101676,Sep 3 2026,User028@example.com ,East,747.49,paid
+SO-101258,07/11/2026,user048@example.com,North,190.51,paid
+SO-101163,Oct 16 2026,user012@example.com,West,2072.37,paid
+SO-101490,2026-10-05,user009@example.com, North,1514.37,cancelled
+SO-101331,2026-02-21,User037@example.com , West,2276.61,paid
+SO-101583,Jul 12 2026,user031@example.com,East,$524.29, Cancelled 
+SO-101801,31/02/2026,user040@example.com,West,1098.73,paid
+SO-100146,29/04/2026,user020@example.com,north,USD 1084.03,paid
+SO-101757,2026-05-01,user039@example.com,east,"$2,016.71",paid
+SO-100160,,User057@example.com ,east,2088.77, Paid 
+SO-102423,May 29 2026,user031@example.com,West,USD 2316.30,paid
+SO-101065,09/12/2025,User037@example.com ,  SOUTH ,1131.44, Paid 
+SO-102286,2026-05-22,user044@example.com,north,828.22,cancelled
+SO-102559,22/07/2026,user015@example.com,South,  2253.97 ,paid
+SO-101122,2026-01-29,user000@example.com,North,  877.83 ,paid
+SO-101291,Jul 22 2026,user056@example.com,West,USD 2138.85,cancelled
+SO-102118,Mar 15 2026,user047@example.com, South,  2156.06 ,paid
+SO-101545,06/10/2026,user050@example.com,  SOUTH ,107.51,paid
+SO-101984,2026-06-19,  USER026@EXAMPLE.COM,  WEST ,1952.14,cancelled
+SO-102582,2026-09-10,user019@example.com,  WEST ,1066.26,paid
+SO-101568,2026-03-12,user007@example.com,  EAST ,  2215.20 ,paid
+SO-101211,2026-01-27,user035@example.com,  WEST ,$915.56,paid
+SO-102500,Jun 20 2026,user026@example.com,North,  1077.17 ,paid
+SO-102297,2026-10-02,user038@example.com, South,664.4,refunded
+SO-101883,2026-02-08,user040@example.com, West,USD 320.65, Paid 
+SO-102377,May 6 2026,  USER008@EXAMPLE.COM,north,USD 629.14, Paid 
+SO-100940,07/02/2026,User037@example.com ,East,  2347.16 ,PAID
+SO-100703,2026-10-13,user008@example.com,North,  1313.80 ,CANCELLED
+SO-101012,2026-04-28,user000@example.com,  WEST ,949.82,paid
+SO-101510,05/03/2026,User016@example.com ,East,  1322.27 , Cancelled 
+SO-100638,May 7 2026,user025@example.com, South,"$1,412.20",PAID
+SO-100238,2026-03-17,user040@example.com,  EAST ,1584.76,paid
+SO-100639,16/06/2026,user039@example.com, East,2080.13,PAID
+SO-100977,2026-01-20,user052@example.com,South,1815.64,paid
+SO-100651,2026-05-26,user005@example.com,West,1263.6,paid
+SO-101444,Dec 22 2026,user035@example.com,,  1639.02 ,PAID
+SO-101641,14/11/2026,User019@example.com ,West,2095.81,paid
+SO-102037,Nov 26 2026,user056@example.com,south,USD 990.00, Paid 
+SO-100977,2026-01-20,user052@example.com,South,1815.64,paid
+SO-102573,2026-06-22,user009@example.com, West,258.36,PAID
+SO-100334,2026-01-17,User002@example.com ,,2101.52,CANCELLED
+SO-101818,25/12/2026,user040@example.com, South,2225.45,cancelled
+SO-101196,2026-11-20,user052@example.com,  NORTH ,2140.83,paid
+SO-102217,31/07/2026,user029@example.com,South,$442.20, Paid 
+SO-100703,13/10/2026,user008@example.com,North,1265.37, Paid 
+SO-101822,2026-08-17,user058@example.com, North,  1480.71 ,paid
+SO-101986,2026-07-23,user033@example.com, West,585.77,cancelled
+SO-102262,26/02/2026,user043@example.com,West,87.03,PAID
+SO-100810,2026-11-05,User048@example.com ,West,1337.29, Paid 
+SO-101891,2026-03-27,user027@example.com,North,  1248.29 ,paid
+SO-100457,May 1 2026,  USER004@EXAMPLE.COM,east,"$1,230.49",paid
+SO-102075,26/04/2026,user029@example.com,  WEST ,  1505.98 ,paid
+SO-100704,Feb 22 2026,User009@example.com ,  EAST ,  578.61 ,PAID
+SO-101196,2026-11-20,user052@example.com,  NORTH ,2140.83,paid
+SO-101641,14/11/2026,User019@example.com ,West,2095.81,paid
+SO-101986,2026-07-23,user033@example.com,west,565.26, Paid 
+SO-100930,Feb 12 2026,user027@example.com,East,1719.66,paid
+SO-102289,2026-06-29,  USER015@EXAMPLE.COM,East,2160.88,paid
+SO-100365,Apr 4 2026,user052@example.com,North,1462.58,paid
+SO-100253,2026-12-15,User045@example.com ,West,2282.58,paid
+SO-100099,2026-05-11,User009@example.com ,  WEST ,  1293.88 ,paid
+SO-102279,2026-12-06,user040@example.com,east,904.64,paid
+SO-101024,04/01/2026,  USER003@EXAMPLE.COM,south,USD 1854.33, Paid 
+SO-102031,2026-01-28,User057@example.com ,  NORTH ,726.90,paid
+SO-101926,2026-06-17,User041@example.com ,  NORTH ,1600.14,paid
+SO-100130,2026-01-31,  USER002@EXAMPLE.COM,North,1816.48,paid
+SO-101714,Nov 23 2026,  USER026@EXAMPLE.COM, North,41.79,PAID
+SO-101972,06/08/2026,user006@example.com,east,$443.76, Paid 
+SO-100318,2026-11-24,user008@example.com,East,817.63, Paid 
+SO-100427,2025-12-08,  USER011@EXAMPLE.COM, West,USD 1045.69,cancelled
+SO-100746,2026-01-30,  USER042@EXAMPLE.COM,South,USD 976.84, Paid 
+SO-101943,Dec 24 2026,user022@example.com,south,2071.26, Paid 
+SO-100486,2026-11-12,user044@example.com,,USD 400.61, Paid 
+SO-102492,yesterday,user012@example.com,east,624.59,cancelled
+SO-102163,05/12/2026,user055@example.com,South,  549.76 ,paid
+SO-101181,2026-08-30,user014@example.com, South,  1057.52 ,refunded
+SO-101249,2026-11-17,user048@example.com,West,2095.71,paid
+SO-101939,Nov 11 2026,User023@example.com ,West,"$2,198.62",CANCELLED
+SO-102520,2026-10-02,user048@example.com,west,1287.18,paid
+SO-102342,2026-08-26,user034@example.com,  NORTH ,$777.38,paid
+SO-100676,Jul 1 2026,user006@example.com,,$660.50,paid
+SO-100408,Jul 17 2026,user004@example.com,west,2018.71,paid
+SO-100775,Sep 28 2026,user056@example.com,  SOUTH ,USD 533.65,paid
+SO-101857,2026-03-22,user010@example.com,West,2445.04,paid
+SO-101695,2026-12-23,User007@example.com ,East,2346.02,PAID
+SO-100514,23/11/2026,user021@example.com,North,1232.02, Paid 
+SO-102095,2026-08-23,user019@example.com,North,  2335.92 ,paid
+SO-100438,2026-08-09,user011@example.com,North,USD 1701.53,paid
+SO-102113,2026-08-06,user023@example.com, South,173.63,paid
+SO-100416,2025-12-26,  USER009@EXAMPLE.COM,West,736.89,paid
+SO-100195,22/02/2026,user057@example.com, East,2044.63, Cancelled 
+SO-101390,2026-08-07,User022@example.com ,west,468.02,PAID
+SO-102525,2026-05-30,user008@example.com,South,217.77,paid
+SO-100755,23/02/2026,user048@example.com, North,905.06,PAID
+SO-102048,03/05/2026,user021@example.com,West,  1480.58 ,paid
+SO-101770,2026-06-27,  USER030@EXAMPLE.COM,West,"$2,233.93", Paid 
+SO-101978,Dec 21 2026,User020@example.com ,West,1999.55,paid
+SO-102085,05/02/2026,user041@example.com,South,  2051.50 ,paid
+SO-100615,Jan 11 2026,User057@example.com , North,$641.06,paid
+SO-100993,12/12/2026,  USER031@EXAMPLE.COM, East,$392.16,refunded
+SO-101259,2026-09-25,user027@example.com,  SOUTH ,$655.39,paid
+SO-100102,2026-11-29,User044@example.com ,south,"$1,447.18",paid
+SO-101589,2026-08-08,User043@example.com ,,"$1,394.15",cancelled
+SO-102136,20/11/2026,User044@example.com ,South,1397.42,paid
+SO-100282,2026-03-11,user038@example.com, West,1347.42,paid
+SO-102475,2026-02-28,  USER000@EXAMPLE.COM,  NORTH ,942.18,paid
+SO-101060,2026-04-30,user045@example.com,west,"$1,687.35",PAID
+SO-101629,2026-08-13,user044@example.com,south,846.57, Paid 
+SO-100148,2026-12-12,  USER030@EXAMPLE.COM,East,1757.92,paid
+SO-101308,Sep 18 2026,User052@example.com ,east,2297.55, Paid 
+SO-100906,25/10/2026,user059@example.com,West,2171.28,cancelled
+SO-102266,Feb 15 2026,user029@example.com,West,1524.48, Paid 
+SO-100355,2026-07-14,user037@example.com,  WEST ,"$1,948.94",PAID
+SO-102473,2026-05-08,user043@example.com,West,2214.08,PAID
+SO-102232,03/12/2026,user048@example.com,West,USD 2183.92,paid
+SO-101842,31/10/2026,  USER013@EXAMPLE.COM,west,  1944.87 ,PAID
+SO-101290,12/07/2026,User029@example.com ,South,656.58,refunded
+SO-100728,2026-09-11,User021@example.com ,West,$902.41,pending
+SO-101345,2026-10-09,user007@example.com,South,615.98, Paid 
+SO-101534,Apr 6 2026,User042@example.com ,north,1003.03,PAID
+SO-101236,2026-08-14,user018@example.com,East,USD 1930.67,paid
+SO-101472,Oct 4 2026,user014@example.com,West,  617.01 ,unknown
+SO-100561,2025-12-08,user002@example.com,West,  501.33 ,paid
+SO-101710,Dec 17 2025,user053@example.com, East,USD 1095.78,PAID
+SO-100500,15/04/2026,  USER059@EXAMPLE.COM,  WEST ,USD 2491.75,paid
+SO-101470,28/02/2026,User010@example.com , East,"$2,247.84",paid
+SO-101332,23/04/2026,user016@example.com,west,"$1,504.41", Paid 
+SO-102339,2026-11-10,user021@example.com,west,  290.85 ,REFUNDED
+SO-101694,2026-11-05,user023@example.com,North,431.57, Paid 
+SO-102545,Feb 2 2026,user046@example.com, West,, Paid 
+SO-102275,2026-07-15,user017@example.com,south,$495.20,PAID
+SO-100570,31/02/2026,user030@example.com,  EAST ,1932.88,cancelled
+SO-100025,20/07/2026,User051@example.com ,North,"$2,118.91",PAID
+SO-101248,Jan 29 2026,user052@example.com,north,1046.2,paid
+SO-102048,2026-05-03,user021@example.com,West,1446.59,paid
+SO-101470,Feb 28 2026,User010@example.com ,  EAST ,2226.38,PAID
+SO-100659,08/07/2026,user050@example.com,east,USD 1948.20,REFUNDED
+SO-102345,Dec 20 2026,user005@example.com,West,USD 231.05,paid
+SO-100290,22/01/2026,user023@example.com,North,1188.77, Paid 
+SO-100143,08/12/2025,user005@example.com,  EAST ,USD 571.94,paid
+SO-101177,2026-10-03,User023@example.com ,north,2253.27,paid
+SO-101230,16/02/2026,user031@example.com, West,$139.21,cancelled
+SO-101865,21/09/2026,user039@example.com, North,1096.54,PAID
+SO-101123,2026-04-20,user022@example.com,West,  88.88 ,paid
+SO-100462,Mar 28 2026,user031@example.com,North,"$1,117.31",paid
+SO-100520,2026-02-27,User007@example.com , East,472.95, Paid 
+SO-101035,Aug 27 2026,User030@example.com ,West,525.59,paid
+SO-100732,2026-01-27,User039@example.com ,North,1865.31,cancelled
+SO-102318,Oct 6 2026,user033@example.com,East,76.34,paid
+SO-101234,2026-04-19,user028@example.com, North,  2492.45 ,paid
+SO-101940,03/07/2026,user001@example.com,North,790.75,PAID
+SO-100378,2026-11-06,  USER052@EXAMPLE.COM,south,1972.79, Paid 
+SO-100211,2026-10-05,user036@example.com,  SOUTH ,2173.96,paid
+SO-100776,2026-02-05,user055@example.com,East,  677.52 , Paid 
+SO-100025,20/07/2026,User051@example.com ,North,"$2,118.91",PAID
+SO-102065,2026-11-12,user057@example.com,North,1719.47,refunded
+SO-100799,2026-09-24,user041@example.com,  NORTH ,,paid
+SO-102020,2026-12-05,  USER014@EXAMPLE.COM,west,1697.54,refunded
+SO-101961,2026-07-27,user048@example.com,south,  759.41 ,paid
+SO-100684,26/09/2026,  USER017@EXAMPLE.COM,North,682.40,paid
+SO-101420,01/04/2026,user016@example.com,  NORTH ,576.51,paid
+SO-101675,14/01/2026,user019@example.com,East,USD 1190.25,paid
+SO-101618,11/06/2026,User038@example.com ,East,"$1,594.88",REFUNDED
+SO-100143,08/12/2025,user005@example.com,  EAST ,USD 571.94,paid
+SO-101912,10/01/2026,user052@example.com,,$634.96,paid
+SO-101618,11/06/2026,User038@example.com ,East,"$1,594.88",REFUNDED
+SO-101672,Mar 22 2026,user046@example.com,East,1014.14,PAID
+SO-100716,Dec 17 2025,user026@example.com,East,2162.77,paid
+SO-100897,Nov 13 2026,user056@example.com,North,USD 2150.50, Paid 
+SO-102154,Jul 20 2026,user015@example.com,North,2142.12,REFUNDED
+SO-100654,2026-06-25,user002@example.com,west,2359.52,paid
+SO-100395,2026-03-09,user039@example.com,west,"$1,299.56", Paid 
+SO-101779,14/11/2026,user053@example.com,East,2375.28,paid
+SO-100557,17/06/2026,  USER044@EXAMPLE.COM,North,  1466.67 , Refunded 
+SO-100706,2026-01-24,user027@example.com,east,"$1,660.66",paid
+SO-101304,2026-02-13,User032@example.com ,South,  1350.18 ,PAID
+SO-100184,17/07/2026,User049@example.com , North,$80.15,paid
+SO-100707,2026-11-10,User022@example.com ,east,2110.98,paid
+SO-101334,2026-06-22,user025@example.com,West,$483.98,PAID
+SO-102238,03/02/2026,User026@example.com ,  NORTH ,$238.08,paid
+SO-100013,2026-05-23,User008@example.com ,South,496.05,paid
+SO-100841,24/07/2026,user051@example.com,South,  1877.82 ,paid
+SO-102192,28/09/2026,user051@example.com,West,USD 1185.21,paid
+SO-100302,2025-12-22,user017@example.com,East,695.02,cancelled
+SO-102498,May 17 2026,user028@example.com,North,  1795.66 ,paid
+SO-101610,2026-10-04,user032@example.com,East,1023.06, Paid 
+SO-101556,2026-12-10,user041@example.com,West,$590.19,paid
+SO-100662,Jan 11 2026,user051@example.com, South,118.31,paid
+SO-100541,2026-03-26,user019@example.com,  NORTH ,USD 2367.79,paid
+SO-100732,27/01/2026,User039@example.com ,  NORTH ,"$1,844.92",paid
+SO-100203,10/08/2026,user014@example.com,West,$102.48, Paid 
+SO-101020,2026-04-10,user026@example.com,  NORTH ,USD 1315.96,PAID
+SO-100676,01/07/2026,user006@example.com,,  618.28 , Paid 
+SO-101237,23/12/2026,user006@example.com,north,1293.22,paid
+SO-100618,2026-03-10,user026@example.com, East,  2192.53 ,PAID
+SO-100027,2026-05-07,user034@example.com, North,2209.86,PAID
+SO-100609,17/08/2026,user041@example.com,West,  853.63 ,paid
+SO-100823,2026-12-16,user050@example.com,West,1381.09,paid
+SO-101680,12/09/2026,user004@example.com,North,USD 691.00, Paid 
+SO-100916,2026-03-08,User041@example.com ,West,  2358.17 ,paid
+SO-101247,2026-08-14,user011@example.com,North,1726.29,paid
+SO-101411,2026-02-24,user051@example.com, South,681.42,PAID
+SO-102108,05/01/2026,user016@example.com,West,1899.81,PAID
+SO-101884,15/08/2026,user047@example.com,North,1762.15,paid
+SO-102064,2025-12-12,User034@example.com ,South,$630.92,paid
+SO-100520,2026-02-27,User007@example.com ,  EAST ,  462.94 ,cancelled
+SO-100031,Jan 3 2026,user034@example.com,north,USD 1728.56,PAID
+SO-100399,20/09/2026,user045@example.com, South,  1780.54 ,paid
+SO-100953,25/04/2026,user002@example.com,west,124.44,PAID
+SO-101817,2026-08-13,user004@example.com, East,1780.72,paid
+SO-102123,2026-03-11,user049@example.com,East,"$2,322.33",paid
+SO-101230,16/02/2026,user031@example.com,  WEST ,$106.05,paid
+SO-102059,04/01/2026,user039@example.com,,$786.31,paid
+SO-100632,2026-10-23,user042@example.com,South,1339.59,paid
+SO-100570,31/02/2026,user030@example.com,  EAST ,1932.88,cancelled
+SO-101235,Oct 4 2026,user009@example.com,West,$216.89,paid
+SO-100192,15/10/2026,user020@example.com,south,740.57,PAID
+SO-101363,2026-11-25,user049@example.com,North,N/A, Paid 
+SO-101026,2026-13-01,user039@example.com,South,"$1,894.46",refunded
+SO-101763,13/03/2026,user031@example.com,North,$832.74, Paid 
+SO-100326,Jun 5 2026,User028@example.com ,  WEST ,USD 1677.91,paid
+SO-100169,2026-06-29,user014@example.com,  EAST ,USD 1679.51,refunded
+SO-100618,2026-03-10,user026@example.com,East,USD 2167.79,paid
+SO-102247,2026-09-21,user041@example.com,South,  1380.51 , Paid 
+SO-100105,25/12/2025,user015@example.com,north,490.69,cancelled
+SO-101337,Mar 5 2026,user019@example.com,  EAST ,"$2,335.17", Refunded 
+SO-101876,2026-04-13,user004@example.com,east,  2107.48 ,paid
+SO-101694,2026-11-05,user023@example.com,North,431.57, Paid 
+SO-100753,2026-07-06,User034@example.com ,  SOUTH ,839.37,paid
+SO-101812,2026-07-30,user012@example.com,East,1480.86,paid
+SO-102277,30/10/2026,  USER002@EXAMPLE.COM,south,"$2,010.69",paid
+SO-102434,Dec 27 2026,  USER055@EXAMPLE.COM,East,$765.88,paid
+SO-100609,17/08/2026,user041@example.com,West,  828.78 ,paid
+SO-102591,2026-06-12,user004@example.com,West,USD 2216.18,CANCELLED
+SO-102092,2026-11-13,user013@example.com,  NORTH ,1122.39,paid
+SO-100539,2026-01-25,user028@example.com, West,  1651.54 ,paid
+SO-101728,2026-07-04,user020@example.com,south,USD 518.94,paid
+SO-101080,2026-09-07,user056@example.com,East,696.33,paid
+SO-102523,2026-03-10,  USER037@EXAMPLE.COM,  SOUTH ,USD 1783.89,PAID
+SO-101020,2026-04-10,user026@example.com,  NORTH ,USD 1315.96,PAID
+SO-102234,2026-09-01,user005@example.com,South,"$1,856.72",paid
+SO-100026,Feb 14 2026,user018@example.com,  EAST ,800.49,PAID
+SO-100989,2026-12-15,User021@example.com ,West,  22.66 ,paid
+SO-101997,Mar 4 2026,user048@example.com,,609.81,paid
+SO-100471,Sep 21 2026,user055@example.com,West,2204.48,paid
+SO-101945,2026-10-23,user046@example.com,West,1457.9,PAID
+SO-102571,Jan 23 2026,user015@example.com,east,756.05,paid
+SO-100520,2026-02-27,User007@example.com ,  EAST ,  462.94 ,cancelled
+SO-100065,28/03/2026,user013@example.com,West,1558.20,paid
+SO-100126,2026-10-01,user058@example.com,  EAST ,12.3.4, Paid 
+SO-100188,2026-08-09,user056@example.com,East,799.86, Paid 
+SO-100740,2026-03-04,user056@example.com,  EAST ,725.03,PAID
+SO-101794,2026-11-25,User005@example.com , North,$440.00,cancelled
+SO-102155,2026-09-27,  USER011@EXAMPLE.COM,north,546.25,paid
+SO-102004,2026-07-10,  USER044@EXAMPLE.COM,west,  102.93 ,paid
+SO-100738,2025-12-24,user027@example.com,North,1092.81, Paid 
+SO-100701,2026-08-19,user027@example.com, South,USD 753.84,PAID
+SO-102591,Jun 12 2026,user004@example.com,West,2190.49,refunded
+SO-100067,2026-01-12,user054@example.com,East,USD 245.19,PAID
+SO-100550,30/11/2026,user001@example.com,West,688.31,paid
+SO-101540,2026-08-24,  USER042@EXAMPLE.COM,East,224.54,PAID
+SO-100009,2026-10-16,User038@example.com ,north,USD 1611.47,paid
+SO-100444,2025-12-04,user003@example.com,  SOUTH ,"$1,225.40", Refunded 
+SO-102186,2026-06-15,user058@example.com,West,  539.33 ,PAID
+SO-101592,Apr 9 2026,user035@example.com,  WEST ,221.18, Cancelled 
+SO-100336,12/06/2026,user057@example.com,West,383.86,paid
+SO-100714,yesterday,user016@example.com,,  909.82 ,paid
+SO-101859,03/03/2026,user045@example.com,  WEST ,$483.36,cancelled
+SO-102246,08/06/2026,  USER014@EXAMPLE.COM,East,2352.31,paid
+SO-100429,2026-11-21,user023@example.com,east,USD 503.95, Refunded 
+SO-101861,2026-03-20,user036@example.com,East,2255.30,paid
+SO-101293,2026-06-20,user057@example.com,East,"$1,897.63",paid
+SO-102234,2026-09-01,user005@example.com,South,N/A,paid
+SO-100531,31/12/2025,user006@example.com,North,USD 1470.63,paid
+SO-101828,25/06/2026,user000@example.com,  EAST ,$189.74,cancelled
+SO-101111,Jul 8 2026,user009@example.com,  NORTH ,  2229.69 ,paid
+SO-101179,10/02/2026,User009@example.com ,South,  2129.69 ,paid
+SO-102569,2026-12-18,  USER050@EXAMPLE.COM,North,2178.17,paid
+SO-100967,22/06/2026,  USER043@EXAMPLE.COM,west,"$1,400.47",cancelled
+SO-100967,2026-06-22,  USER043@EXAMPLE.COM,West,1358.01,paid
+SO-100497,2026-10-19,  USER019@EXAMPLE.COM,North,  1734.94 ,paid
+SO-100574,2026-12-01,user029@example.com,  NORTH ,804.78,PAID
+SO-100678,Mar 1 2026,user042@example.com,East,2166.4,cancelled
+SO-100249,2026-05-21,user000@example.com,  WEST ,USD 1147.91,paid
+SO-100065,28/03/2026,user013@example.com,West,1558.20,paid
+SO-100244,May 1 2026,User049@example.com ,North,383.13, Paid 
+SO-100328,25/12/2026,  USER017@EXAMPLE.COM, South,575.36,REFUNDED
+SO-100963,Sep 14 2026,user059@example.com,North,1618.40, Paid 
+SO-100944,2026-02-23,user006@example.com,  WEST ,  1786.01 , Paid 
+SO-102277,2026-10-30,  USER002@EXAMPLE.COM, South,1976.96,paid
+SO-100507,Aug 27 2026,user044@example.com,  NORTH ,960.79,paid
+SO-101648,19/12/2025,user024@example.com,south,  1600.68 , Paid 
+SO-100046,16/11/2026,user005@example.com,East,USD 2467.04,cancelled
+SO-102253,2026-11-30,user004@example.com,  EAST ,  2377.53 ,refunded
+SO-102144,2026-09-13,user020@example.com,east,USD 772.03,paid
+SO-101843,2026-09-02,user003@example.com, West,  58.96 ,refunded
+SO-101040,03/10/2026,  USER043@EXAMPLE.COM,West,617.46,paid
+SO-101646,13/08/2026,user030@example.com, West,287.87,refunded
+SO-100032,Jan 26 2026,user033@example.com,West,407.14,PAID
+SO-101276,Nov 13 2026,user023@example.com,West,"$2,383.36",paid
+SO-101251,Dec 20 2025,User058@example.com ,North,2427.36, Paid 
+SO-101311,2026-06-22,  USER028@EXAMPLE.COM, East,  1315.01 ,cancelled
+SO-100511,13/03/2026,user037@example.com,south,1740.97,paid
+SO-101215,2026-08-07,user018@example.com,North,$463.79, Paid 
+SO-102235,29/10/2026,user049@example.com,  SOUTH ,"$1,554.44",paid
+SO-101988,2026-11-03,user007@example.com, East,USD 771.29,paid
+SO-100961,2026-09-12,user024@example.com,south,953.69,refunded
+SO-101341,2026-11-06,user019@example.com,south,USD 346.21,cancelled
+SO-101598,Sep 1 2026,user014@example.com,West,$72.82,cancelled
+SO-102397,2026-03-12,user015@example.com,  SOUTH ,USD 789.22,paid
+SO-102268,2026-05-16,User038@example.com ,West,1018.50,cancelled
+SO-100100,Dec 3 2026,user024@example.com,South,264.76,paid
+SO-101861,2026-03-20,user036@example.com,East,N/A,paid
+SO-101381,2026-01-22,user025@example.com,  WEST ,534.55,paid
+SO-100254,yesterday,User013@example.com ,East,2190.90,paid
+SO-101132,2026-02-26,user050@example.com,West,312.25, Paid 
+SO-101514,16/02/2026,user042@example.com,North,  44.51 ,refunded
+SO-102569,2026-12-18,  USER050@EXAMPLE.COM,North,N/A,paid
+SO-101731,27/04/2026,User016@example.com ,South,1788.47,paid
+SO-102362,2026-04-14,user026@example.com,South,1384.51,paid
+SO-102390,2025-12-31,user051@example.com,West,$183.99,CANCELLED
+SO-100737,2026-06-28,user051@example.com,East,1834.26, Paid 
+SO-102463,2026-11-07,user040@example.com, East,USD 843.07, Paid 
+SO-102534,2026-05-30,  USER001@EXAMPLE.COM,  EAST ,"$2,431.65",cancelled
+SO-100033,2026-08-29,user033@example.com,North,2401.63,paid
+SO-100479,2026-12-03,user018@example.com,  EAST ,"$1,685.32",refunded
+SO-101685,Apr 6 2026,user021@example.com,east,  1411.86 ,paid
+SO-102270,2026-12-05,  USER056@EXAMPLE.COM,South,  1579.86 ,PAID
+SO-101311,2026-06-22,  USER028@EXAMPLE.COM, East,  1315.01 ,cancelled
+SO-101717,Oct 26 2026,  USER033@EXAMPLE.COM,North,241.01,paid
+SO-102534,2026-05-30,  USER001@EXAMPLE.COM,East,2419.28,cancelled
+SO-101442,Jun 10 2026,user039@example.com,  SOUTH ,  812.36 ,paid
+SO-100058,2026-06-14,  USER058@EXAMPLE.COM,west,USD 208.68,PAID
+SO-101127,17/02/2026,user036@example.com,  EAST ,1625.18,PAID
+SO-101098,13/12/2026,  USER024@EXAMPLE.COM,south,1133.09,cancelled
+SO-102530,2026-09-17,user018@example.com,West,$914.15,PAID
+SO-101522,2026-10-03,user055@example.com,West,USD 1886.48,paid
+SO-100689,2025-12-18,user049@example.com, North,$467.69,paid
+SO-101287,2026-01-03,User046@example.com ,,1093.08,paid
+SO-100913,2026-03-22,User015@example.com ,north,USD 1016.38,PAID
+SO-102521,2026-10-01,user012@example.com,east,1437.19,PAID
+SO-101917,2026-09-28,user058@example.com,  WEST ,2081.73,refunded
+SO-100893,2026-09-13,user040@example.com,south,USD 489.82,cancelled
+SO-102376,2026-03-09,user041@example.com,West,USD 66.31,paid
+SO-100020,Aug 10 2026,user003@example.com,West,  1138.33 , Paid 
+SO-101366,2026-08-09,  USER021@EXAMPLE.COM,East,USD 16.00,PAID
+SO-101093,22/03/2026,user016@example.com,South,2442.44, Paid 
+SO-101995,2026-06-20,user024@example.com,  NORTH ,1595.49, Cancelled 
+SO-102032,Oct 13 2026,user027@example.com,North,"$1,646.47",cancelled
+SO-100503,05/06/2026,  USER022@EXAMPLE.COM,West,"$2,187.38",paid
+SO-100270,May 10 2026,  USER018@EXAMPLE.COM,North,61.57,paid
+SO-102100,Aug 25 2026,User051@example.com ,South,554.66,paid
+SO-101062,17/08/2026,  USER050@EXAMPLE.COM,  WEST ,  1934.80 ,refunded
+SO-100230,2026-08-25,user008@example.com,West,344.96,refunded
+SO-100175,2026-09-19,user047@example.com,south,443.14,PAID
+SO-101772,2026-08-13,user039@example.com,East,513.85,PAID
+SO-101104,2026-12-15,User039@example.com ,  WEST ,USD 1192.55, Paid 
+SO-102285,Mar 16 2026,user052@example.com,  WEST ,USD 867.25, Paid 
+SO-100840,2026-07-12,user034@example.com,,74.97, Paid 
+SO-100577,May 22 2026,  USER001@EXAMPLE.COM,  WEST ,2002.68, Paid 
+SO-101090,Jun 3 2026,User038@example.com ,North,USD 1105.35, Cancelled 
+SO-100774,10/12/2026,user004@example.com, West,1901.26,PAID
+SO-101640,2026-07-15,user043@example.com,east,386.51,paid
+SO-102468,2026-05-27,user037@example.com,South,  208.02 , Paid 
+SO-101090,2026-06-03,User038@example.com ,North,  1093.12 ,refunded
+SO-101890,15/08/2026,user048@example.com,North,  1988.93 , Paid 
+SO-101750,yesterday,user030@example.com,South,USD 354.91,paid
+SO-101364,Feb 28 2026,user028@example.com,South,  722.41 ,PAID
+SO-101917,2026-09-28,user058@example.com,  WEST ,2081.73,refunded
+SO-101460,18/07/2026,user005@example.com,  EAST ,"$2,200.80",REFUNDED
+SO-100342,2026-03-27,user024@example.com,South,1840.6, Refunded 
+SO-100482,26/10/2026,user036@example.com,North,2026.23,REFUNDED
+SO-100801,2026-04-25,  USER002@EXAMPLE.COM,west,  1305.09 ,paid
+SO-100556,Mar 18 2026,user054@example.com,South,"$2,017.49",paid
+SO-100274,2026-09-30,user000@example.com,East,USD 784.95,paid
+SO-100033,Aug 29 2026,user033@example.com,North,"$2,353.24",paid
+SO-101102,2026-07-05,user009@example.com,  NORTH ,70.79, Paid 
+SO-101837,2026-12-28,user009@example.com,South,abc,cancelled
+SO-101634,2026-04-23,user010@example.com,  SOUTH ,875.04,refunded
+SO-101897,Jul 14 2026,user025@example.com, East,  790.49 ,paid
+SO-101070,May 15 2026,user000@example.com,West,1735,paid
+SO-100819,Jun 1 2026,  USER044@EXAMPLE.COM,West,  2053.92 ,PAID
+SO-101070,May 15 2026,user000@example.com,West,N/A,paid
+SO-102336,2026-01-27,  USER022@EXAMPLE.COM,South,2266.00,refunded
+SO-100017,2026-10-02,  USER057@EXAMPLE.COM,  NORTH ,USD 199.08,PAID
+SO-102133,22/01/2026,user020@example.com,  NORTH ,1577.53,PAID
+SO-101601,Nov 30 2026,user040@example.com,  SOUTH ,  361.10 ,PAID
+SO-101104,15/12/2026,User039@example.com , West,USD 1178.75,refunded
+SO-100678,2026-03-01,user042@example.com,east,USD 2117.43,refunded
+SO-101495,19/08/2026,user025@example.com,east,584.74, Paid 
+SO-100513,28/04/2026,User028@example.com ,West,813.63, Refunded 
+SO-102521,2026-10-01,user012@example.com,east,N/A,PAID
+SO-101191,yesterday,user021@example.com,West,  1367.69 ,PAID
+SO-102034,2026-09-08,User009@example.com ,East,1920.58,paid
+SO-101465,2026-09-09,user049@example.com,west,$59.67, Paid 
+SO-100764,Jan 1 2026,user008@example.com, North,829.07,PAID
+SO-100595,24/09/2026,user018@example.com,South,1846.91,cancelled
+SO-101659,Nov 27 2026,user040@example.com,North,1286.44, Refunded 
+SO-101301,Nov 23 2026,User045@example.com ,South,2350.59,paid
+SO-100074,2026-05-01,  USER005@EXAMPLE.COM, North,2348.70, Refunded 
+SO-100827,2026-06-15,user004@example.com,North,, Cancelled 
+SO-101795,2026-03-03,  USER033@EXAMPLE.COM,North,USD 447.99,paid
+SO-101112,2026-01-11,user046@example.com,North,236.71,paid
+SO-102317,23/09/2026,user040@example.com,East,1995.58,paid
+SO-102033,2026-01-06,User003@example.com ,north,336.99,paid
+SO-101967,02/05/2026,User013@example.com ,North,1687.77,REFUNDED
+SO-101217,2026-11-05,user012@example.com,West,  2016.07 ,cancelled
+SO-101497,31/02/2026,user000@example.com,  NORTH ,666.21,PAID
+SO-100041,2026-09-12,user030@example.com,  NORTH ,1443.89,paid
+SO-102357,21/11/2026,user018@example.com,South,USD 1658.57,paid
+SO-100904,Jul 7 2026,User020@example.com ,north,246.04,paid
+SO-100819,2026-06-01,  USER044@EXAMPLE.COM,west,USD 2029.31,paid
+SO-101607,28/03/2026,  USER026@EXAMPLE.COM,West,1821.97,REFUNDED
+SO-100177,2026-08-26,User008@example.com , South,2254.21,paid
+SO-101194,2026-04-14,user041@example.com,west,USD 2485.08, Paid 
+SO-102107,31/02/2026,user007@example.com, East,$311.76,paid
+SO-100840,2026-07-12,user034@example.com,,USD 48.98,paid
+SO-101854,05/08/2026,user012@example.com,North,  325.95 ,cancelled
+SO-102467,Nov 2 2026,user012@example.com,South,"$2,059.43",PAID
+SO-102209,2026-09-22,User049@example.com ,West,917.69,paid
+SO-102221,2025-12-22,user045@example.com, East,1170.78,paid
+SO-101836,Oct 12 2026,user050@example.com,East,2365.07, Paid 
+SO-100239,Aug 11 2026,user040@example.com,West,  2471.73 ,PAID
+SO-102158,2026-11-18,user032@example.com,South,1120.15,refunded
+SO-101896,May 27 2026,user056@example.com,  WEST ,"$1,173.40",paid
+SO-101394,May 6 2026,user014@example.com,North,  624.10 ,paid
+SO-100772,17/02/2026,User002@example.com ,East,86.95,paid
+SO-101868,Apr 6 2026,user050@example.com,South,1117.38, Paid 
+SO-102187,13/03/2026,User029@example.com ,West,USD 1592.27,cancelled
+SO-101312,2026-02-18,user050@example.com,west,786.73,paid
+SO-101729,11/03/2026,  USER010@EXAMPLE.COM,,312.78,refunded
+SO-102219,2026-04-05,User034@example.com ,  NORTH ,1079.97,paid
+SO-102209,2026-09-22,User049@example.com ,West,917.69,paid
+SO-100088,2026-03-18,user025@example.com,South,42.92,paid
+SO-101428,2026-05-14,user014@example.com,west,2066.96,PAID
+SO-100499,2026-04-15,user014@example.com,  EAST ,  915.19 ,refunded
+SO-102477,2026-02-01,  USER051@EXAMPLE.COM,West,USD 1794.61,CANCELLED
+SO-102178,2026-11-28,user042@example.com,west,1774.95, Paid 
+SO-101184,Jan 28 2026,user057@example.com,South,USD 1438.02,PAID
+SO-100512,Sep 1 2026,user042@example.com,East,867.3,cancelled
+SO-102243,2026-07-02,user054@example.com,south,618.36,PAID
+SO-102485,Jan 12 2026,user001@example.com,west,$791.18,paid
+SO-101415,2026-07-13,User018@example.com ,West,1044.51,paid
+SO-100144,2026-12-20,  USER048@EXAMPLE.COM,north,$103.81, Paid 
+SO-100029,2026-02-23,user050@example.com,west,1494.15,refunded
+SO-100509,2026-09-11,user029@example.com,east,1327.53,refunded
+SO-101052,24/04/2026,User052@example.com ,East,865.11,cancelled
+SO-100910,Dec 30 2026,user040@example.com,East,$357.16,paid
+SO-100881,18/03/2026,user045@example.com,East,USD 490.90,PAID
+SO-101551,2026-08-30,user049@example.com,  SOUTH ,USD 93.04,cancelled
+SO-100044,28/12/2025,User015@example.com ,North,  2446.03 ,paid
+SO-101574,2026-01-29,user050@example.com,south,  209.48 ,PAID
+SO-101778,2026-05-20,user000@example.com,,2492.28,CANCELLED
+SO-102202,2026-11-21,  USER020@EXAMPLE.COM,South,"$1,956.92", Paid 
+SO-101670,Aug 23 2026,user002@example.com, North,679.77,paid
+SO-100219,Apr 29 2026,User032@example.com ,south,1527.67,refunded
+SO-100484,2026-09-20,user058@example.com,  SOUTH ,2092.39,paid
+SO-100407,08/11/2026,User052@example.com ,west,  121.68 ,PAID
+SO-100076,2026-06-04,user003@example.com,South,  1690.87 ,refunded
+SO-100962,23/09/2026,User027@example.com ,east,637.74,paid
+SO-100455,2026-06-06,user046@example.com,North,462.48,paid
+SO-100423,2026-04-22,  USER040@EXAMPLE.COM, South,  1974.06 ,paid
+SO-100478,2026-11-16,user016@example.com,East,$623.40,PAID
+SO-101050,2026-09-18,user030@example.com,north,1547.43,cancelled
+SO-100544,26/07/2026,User057@example.com ,West,255.13,refunded
+SO-102486,04/03/2026,user009@example.com, South,"$1,119.33",PAID
+SO-101732,18/02/2026,User018@example.com ,North,2279.19, Cancelled 
+SO-101927,2026-05-25,user018@example.com,west,1090.85, Paid 
+SO-100005,Dec 2 2025,User059@example.com ,  NORTH ,205.35, Paid 
+SO-102522,2026-11-23,user009@example.com,East,$160.68,paid
+SO-101396,2026-06-17,User052@example.com , North,2173.43,PAID
+SO-101050,2026-09-18,user030@example.com,north,"$1,524.20",paid
+SO-100955,Apr 20 2026,  USER000@EXAMPLE.COM,west,2271.13,paid
+SO-100433,Dec 4 2026,  USER009@EXAMPLE.COM,  NORTH ,978.52,paid
+SO-101960,2026-07-16,user001@example.com,East,N/A, Paid 
+SO-101397,2026-11-20,user000@example.com,south,1167.74,paid
+SO-102488,Oct 28 2026,user013@example.com,East,344.03,paid
+SO-100923,28/07/2026,user044@example.com,  WEST ,$876.67,refunded
+SO-100452,Jan 27 2026,user022@example.com,West,USD 833.74,refunded
+SO-101398,Dec 25 2026,  USER048@EXAMPLE.COM,south,207.16,PAID
+SO-102406,2026-09-11,user005@example.com,East,1916.80,CANCELLED
+SO-102006,Aug 7 2026,user021@example.com,  EAST ,509.75,PAID
+SO-100678,2026-03-01,user042@example.com,east,N/A,refunded
+SO-101041,2026-04-06,user025@example.com,west,70.62,PAID
+SO-102555,31/08/2026,  USER030@EXAMPLE.COM,north,1890.26,refunded
+SO-100158,2026-11-24,User027@example.com , East,USD 1607.33,PAID
+SO-101002,2026-04-28,user007@example.com, North,1258.18, Refunded 
+SO-101613,2026-09-04,user017@example.com,  NORTH ,749.95, Paid 
+SO-100202,Sep 9 2026,User040@example.com ,South,$699.43,paid
+SO-102566,May 18 2026,user038@example.com,north,1849.88,paid
+SO-100606,06/08/2026,user057@example.com,South,  2463.83 , Paid 
+SO-101652,Oct 13 2026,user024@example.com,North,$177.34,paid
+SO-100331,Jan 14 2026,user048@example.com,East,907.53,paid
+SO-100699,01/12/2026,user032@example.com,,74.20,PAID
+SO-100952,2026-06-11,user000@example.com,South,658.07, Cancelled 
+SO-100368,2026-05-16,  USER032@EXAMPLE.COM, West,USD 1339.66,PAID
+SO-100547,Jun 28 2026,user017@example.com,north,865.06,cancelled
+SO-100003,2026-10-30,user046@example.com,west,194.92, Refunded 
+SO-101183,2026-07-13,  USER001@EXAMPLE.COM,West,1676.51,PAID
+SO-101513,2026-08-13,user018@example.com,North,1994.22,PAID
+SO-101726,2026-09-05,  USER003@EXAMPLE.COM,North,"$2,133.77",PAID
+SO-102554,2026-06-01,user029@example.com,  WEST ,1608.10, Paid 
+SO-100795,Jul 11 2026,user050@example.com,East,545.65,refunded
+SO-100329,25/08/2026,user034@example.com,north,1003.85,PAID
+SO-101437,2026-03-31,  USER045@EXAMPLE.COM,east,"$1,381.32",CANCELLED
+SO-100331,2026-01-14,user048@example.com,east,$891.48,paid
+SO-101869,Aug 25 2026,  USER003@EXAMPLE.COM,,  2435.84 ,paid
+SO-100487,2026-03-08,  USER058@EXAMPLE.COM,south,USD 1943.60,paid
+SO-102147,2026-10-17,user013@example.com,West,"$1,381.14",paid
+SO-100110,19/02/2026,user047@example.com,  WEST ,USD 1267.95,paid
+SO-101561,2026-01-28,user056@example.com,West,USD 1610.32, Paid 
+SO-100422,Jun 20 2026,user058@example.com,East,1009.38,paid
+SO-102440,2026-09-21,user012@example.com,  SOUTH ,  1578.47 ,paid
+SO-100012,16/03/2026,User051@example.com ,north,1527.37,paid
+SO-100049,2026-10-16,user048@example.com,  WEST ,232.97,PAID
+SO-101437,2026-03-31,  USER045@EXAMPLE.COM,East,"$1,332.38",paid
+SO-100672,04/12/2026,user053@example.com,West,"$1,335.88",paid
+SO-100041,12/09/2026,user030@example.com,north,"$1,406.80",PAID
+SO-102096,2026-04-23,user002@example.com,  EAST ,794.10,paid
+SO-101050,2026-09-18,user030@example.com,north,"$1,524.20",paid
+SO-100757,2026-06-25,  USER058@EXAMPLE.COM,East,1897.87,refunded
+SO-101911,Aug 14 2026,  USER055@EXAMPLE.COM,East,"$1,180.50", Paid 
+SO-102147,2026-10-17,user013@example.com,West,  1378.07 ,refunded
+SO-101746,2026-03-28,User048@example.com ,north,  1406.09 ,CANCELLED
+SO-102248,2026-03-24,user059@example.com, East,USD 202.57, Paid 
+SO-102083,2026-05-04,user008@example.com,south,561.74, Cancelled 
+SO-102450,2026/03/05,User055@example.com ,west,USD 398.95, Cancelled 
+SO-101699,2026-09-12,user044@example.com,East,"$2,361.87", Paid 
+SO-100605,18/01/2026,user020@example.com,West,"$2,409.86",cancelled
+SO-101969,Oct 2 2026,user011@example.com,East,  1739.34 , Paid 
+SO-100909,Aug 16 2026,user011@example.com, North,66.65,PAID
+SO-102395,2026/03/05,user048@example.com,south,USD 606.60,CANCELLED
+SO-101367,Apr 9 2026,  USER001@EXAMPLE.COM,South,USD 119.56,refunded
+SO-102175,2026-08-26,user016@example.com,  EAST ,596.90,paid
+SO-101957,Nov 16 2026,user042@example.com,East,559.41,paid
+SO-100939,2025-12-06,user050@example.com,,  307.49 , Paid 
+SO-101914,2026-08-23,user048@example.com,South,USD 1798.07,paid
+SO-101957,Nov 16 2026,user042@example.com,East,559.41,paid
+SO-100616,15/04/2026,user012@example.com,,2186.78,paid
+SO-100224,2026-02-04,User013@example.com ,North,N/A,paid
+SO-101935,2026-06-21,  USER001@EXAMPLE.COM,west,1750.38,paid
+SO-101720,2026-06-20,user013@example.com, North,"$1,523.26",paid
+SO-101275,2026-03-12,  USER001@EXAMPLE.COM,East,130.47,PAID
+SO-102099,2026-05-09,user005@example.com, North,$984.11,PAID
+SO-101800,Jan 11 2026,user058@example.com,East,  1243.64 ,PAID
+SO-101632,19/07/2026,user036@example.com, North,USD 632.68,refunded
+SO-100150,2026-06-22,user028@example.com,  SOUTH ,475.73,REFUNDED
+SO-100985,2026-04-03,user014@example.com,South,"$2,289.22", Paid 
+SO-101383,2026-07-04,user017@example.com,South,2499.4,refunded
+SO-100367,2026-10-09,user033@example.com,  EAST ,12.3.4,paid
+SO-101796,16/03/2026,user029@example.com, North,507.47,paid
+SO-100015,2026-07-19,user045@example.com, South,"$1,139.42",paid
+SO-101279,2026-01-11,user005@example.com,South,  432.45 ,paid
+SO-100237,29/04/2026,  USER013@EXAMPLE.COM, North,  405.34 ,paid
+SO-102392,26/12/2025,user005@example.com,South,"$2,030.51",paid
+SO-102030,2026-03-27,User024@example.com ,North,1284.22,paid
+SO-101109,27/12/2025,User055@example.com ,West,2338.53,paid
+SO-100999,2026-12-18,user038@example.com,  WEST ,USD 321.49,paid
+SO-101989,18/05/2026,user011@example.com,South,  1716.16 ,refunded
+SO-100367,2026-10-09,user033@example.com,  EAST ,12.3.4,paid
+SO-102029,Nov 20 2026,user013@example.com,North,2403.95,refunded
+SO-100247,28/03/2026,user038@example.com,South,2386.81,paid
+SO-100519,Nov 16 2026,user052@example.com, East,USD 404.72,paid
+SO-102303,Oct 17 2026,user043@example.com,West,65.07, Paid 
+SO-100519,Nov 16 2026,user052@example.com, East,USD 404.72,paid
+SO-102355,2026-04-02,user016@example.com, South,USD 2367.11,refunded
+SO-100085,09/03/2026,user005@example.com,,"$1,914.12",paid
+SO-100121,2026-05-28,user009@example.com,South,1455.01,paid
+SO-102424,2026-01-08,user012@example.com,South,$731.07,paid
+SO-101407,Mar 21 2026,User038@example.com , East,1533.14,paid
+SO-100103,2026-05-26,user048@example.com,East,  1330.68 , Cancelled 
+SO-100526,2026-04-18,user009@example.com,West,1964.57, Paid 
+SO-101520,14/12/2026,user042@example.com,East,2148.11, Paid 
+SO-100871,2026-02-10,  USER003@EXAMPLE.COM,North,USD 374.40,paid
+SO-100320,30/07/2026,user029@example.com,East,1534.32,pending
+SO-100784,31/05/2026,user022@example.com, North,"$1,538.12",paid
+SO-102312,20/02/2026,User033@example.com ,  NORTH ,2154.20,refunded
+SO-100097,2026-05-27,user029@example.com,north,1857.22,paid
+SO-101730,03/12/2026,user028@example.com,South,1907.86,paid
+SO-101432,2026-05-16,user049@example.com,East,  1788.04 , Paid 
+SO-100668,Apr 27 2026,user047@example.com,East,822.96,REFUNDED
+SO-101981,2026-07-20,User007@example.com ,  SOUTH ,1527.84,paid
+SO-101418,21/01/2026,user005@example.com, West,1684.10,paid
+SO-102364,2026-08-08,User032@example.com ,South,2228.39, Paid 
+SO-100786,2026-01-11,user050@example.com,north,"$2,466.27",paid
+SO-100158,Nov 24 2026,User027@example.com ,  EAST ,"$1,591.32",paid
+SO-101524,24/12/2025,user046@example.com,West,USD 48.38,refunded
+SO-101067,11/01/2026,  USER017@EXAMPLE.COM,south,"$1,329.23",paid
+SO-100075,03/05/2026,  USER001@EXAMPLE.COM,north,1185.19,paid
+SO-102590,2026-05-31,user026@example.com,South,  2006.18 ,PAID
+SO-102508,2026-08-18,user028@example.com,South,"$1,084.28",paid
+SO-101688,2026-06-14,  USER003@EXAMPLE.COM,North,1648.14,refunded
+SO-101034,2026-02-09,user052@example.com,South,$671.29,PAID
+SO-101956,25/01/2026,user036@example.com,South,"$2,014.61",refunded
+SO-102361,2026-11-20,User006@example.com ,South,  1269.91 , Paid 
+SO-101199,Sep 7 2026,user042@example.com,  EAST ,2179.39,PAID
+SO-102063,2026-04-22,User002@example.com ,West,2379.92,paid
+SO-102169,2026-10-19,user022@example.com,West,1038.53,refunded
+SO-100600,2025-12-27,user050@example.com,  SOUTH ,USD 1711.93,paid
+SO-101201,Feb 23 2026,user052@example.com,East,1914.13,cancelled
+SO-101429,2026-12-24,user047@example.com,South,USD 1747.17,PAID
+SO-101256,2026-11-29,user028@example.com,  WEST ,"$2,235.48", Refunded 
+SO-100450,2026-01-01,user000@example.com,  EAST ,USD 2020.99,cancelled
+SO-101047,25/05/2026,user034@example.com,  SOUTH ,"$1,942.50",cancelled
+SO-102401,13/10/2026,user043@example.com, South,  2159.67 ,paid
+SO-102543,2026-02-14,user043@example.com,  WEST ,127.29,cancelled
+SO-102230,12/03/2026,user015@example.com,  SOUTH ,  413.39 ,refunded
+SO-100517,2026/03/05,  USER008@EXAMPLE.COM,west,$554.47,paid
+SO-101819,2026-12-30,user002@example.com, South,1058.21, Refunded 
+SO-100119,2026-02-16,user013@example.com,West,  800.43 , Paid 
+SO-101440,2026-11-28,user022@example.com,West,2459.32, Paid 
+SO-101222,11/05/2026,user009@example.com,  SOUTH ,2324.92, Paid 
+SO-100588,26/01/2026,user023@example.com,South,1934.09,refunded
+SO-101146,18/03/2026,  USER011@EXAMPLE.COM,East,  1587.72 ,PAID
+SO-100131,Oct 7 2026,User056@example.com ,  EAST ,2460.69,paid
+SO-100111,Feb 26 2026,user054@example.com,East,"$1,060.03",paid
+SO-102126,20/01/2026,User022@example.com ,East,"$1,770.09",paid
+SO-100816,14/12/2026,user033@example.com,East,$634.07,cancelled
+SO-102347,2025-12-11,user010@example.com,south,731.61,paid
+SO-101810,25/04/2026,user013@example.com,  WEST ,  1690.88 ,paid
+SO-101810,25/04/2026,user013@example.com,  WEST ,  1690.88 ,paid
+SO-102300,May 21 2026,user039@example.com, South,166.22,paid
+SO-100817,Aug 24 2026,user042@example.com,North,1399.96,paid
+SO-100590,2026-02-04,user027@example.com,South,  2204.62 ,pending
+SO-101549,Dec 28 2026,  USER052@EXAMPLE.COM, West,USD 2083.92,cancelled
+SO-100984,Jun 20 2026,  USER028@EXAMPLE.COM,East,  230.35 ,REFUNDED
+SO-101549,28/12/2026,  USER052@EXAMPLE.COM,west,2037.48, Paid 
+SO-101539,2026-04-25,user025@example.com, North,  2103.23 ,paid
+SO-101101,29/08/2026,user002@example.com,  EAST ,  1082.14 , Paid 
+SO-101575,07/09/2026,user039@example.com,south,USD 2404.40,refunded
+SO-101440,2026-11-28,user022@example.com,West,N/A, Paid 
+SO-101356,Dec 25 2026,user052@example.com,South,2379.77,paid
+SO-101314,2026-10-18,user019@example.com,South,  2259.40 ,PAID
+SO-100663,Aug 28 2026,User029@example.com ,,USD 2402.92, Paid 
+SO-101101,29/08/2026,user002@example.com,  EAST ,  1082.14 , Paid 
+SO-100315,24/06/2026,user021@example.com,,2407.7, Paid 
+SO-100980,2026-03-10,user047@example.com,east,2134.91,PAID
+SO-101516,02/02/2026,user047@example.com,north,875.28,paid
+SO-102188,2026-08-12,user003@example.com, North,$63.71,refunded
+SO-100861,2026-04-01,user035@example.com,  NORTH ,USD 845.04,refunded
+SO-102211,2026-11-16,user047@example.com,East,USD 155.85,paid
+SO-102466,2026-06-14,user053@example.com,South,$511.71, Paid 
+SO-100935,29/09/2026,  USER041@EXAMPLE.COM,  SOUTH ,  899.64 ,PAID
+SO-101204,15/07/2026,User009@example.com ,  EAST ,N/A,PAID
+SO-100186,Jul 3 2026,user006@example.com,North,$127.57, Cancelled 
+SO-101835,08/09/2026,  USER032@EXAMPLE.COM,East,921.72, Refunded 
+SO-101856,09/08/2026,user052@example.com,West,1027.18,PAID
+SO-101047,2026-05-25,user034@example.com, South,  1940.49 ,paid
+SO-101141,Mar 29 2026,user059@example.com, West,267.57,paid
+SO-100692,Mar 6 2026,user031@example.com,  NORTH ,"$1,016.13",CANCELLED
+SO-101595,11/02/2026,user052@example.com, West,USD 2244.28,PAID
+SO-101501,22/09/2026,user037@example.com,East,  973.12 , Paid 
+SO-100783,2026-05-31,user045@example.com,west,857.55,paid
+SO-100071,2026-02-15,User036@example.com ,North,  694.77 ,paid
+SO-102340,2026-08-03,user018@example.com,north,236.16,paid
+SO-100641,2026-04-10,user020@example.com,North,576.63,paid
+SO-102109,2026-03-07,user004@example.com,East,291.81,PAID
+SO-102399,2026-12-04,user014@example.com, East,"$2,277.54",paid
+SO-102051,13/04/2026,user042@example.com,South,1000.74,paid
+SO-101264,2026-09-06,user017@example.com,South,USD 306.86,paid
+SO-100072,Feb 5 2026,user030@example.com,  NORTH ,"$1,389.93", Refunded 
+SO-101271,23/09/2026,User005@example.com ,  WEST ,"$2,413.46",paid
+SO-100995,2026-12-25,user026@example.com,East,$689.08, Paid 
+SO-102514,2026-10-12,user025@example.com,west,829.49,paid
+SO-100164,Jan 30 2026,  USER028@EXAMPLE.COM,,2140.73,PAID
+SO-100951,2026-03-06,user046@example.com,West,1137.89,paid
+SO-100331,2026-01-14,user048@example.com,east,$891.48,paid
+SO-101481,2026-04-16,user016@example.com,East,  1200.70 ,paid
+SO-100649,Mar 2 2026,user025@example.com,  SOUTH ,"$2,183.18",cancelled
+SO-101705,2026-02-02,  USER042@EXAMPLE.COM,,  117.71 , Paid 
+SO-101029,2026-10-16,user055@example.com,,USD 833.20,paid
+SO-101138,2026-11-22,user023@example.com, East,USD 2437.83, Paid 
+SO-100858,May 17 2026,  USER024@EXAMPLE.COM,South,$659.84,paid
+SO-102021,2025-12-25,user038@example.com,East,1356.28,refunded
+SO-102127,Oct 1 2026,user051@example.com,South,1676.28, Refunded 
+SO-102195,2026-04-18,user055@example.com,west,1606.28,PAID
+SO-102447,18/08/2026,User016@example.com ,South,  1095.85 ,PAID
+SO-102482,29/12/2026,user042@example.com,east,"$2,444.27", Paid 
+SO-102041,2026-03-04,user045@example.com,  SOUTH ,956.07,paid
+SO-102504,2026-03-29,User053@example.com ,South,1253.60,paid
+SO-102210,2026-01-19,  USER026@EXAMPLE.COM,west,USD 201.87,refunded
+SO-102210,2026-01-19,  USER026@EXAMPLE.COM,west,N/A,refunded
+SO-102349,2026-07-14,user015@example.com,East,2328.28,paid
+SO-101877,2026-12-16,User042@example.com ,  WEST ,USD 669.80,paid
+SO-102129,01/01/2026,User038@example.com ,East,1985.05,cancelled
+SO-102538,Jun 27 2026,user034@example.com,East,517.69,paid
+SO-100661,2026-03-19,  USER045@EXAMPLE.COM,East,$402.09,PAID
+SO-101766,Mar 25 2026,  USER044@EXAMPLE.COM,  EAST ,1455.6,PAID
+SO-102482,Dec 29 2026,user042@example.com,east,USD 2408.79,CANCELLED
+SO-102052,16/01/2026,User021@example.com ,north,"$2,466.03",PAID
+SO-102447,2026-08-18,User016@example.com , South,1088.76,paid
+SO-101705,2026-02-02,  USER042@EXAMPLE.COM,,N/A, Paid 
+SO-102389,2026-01-23,user006@example.com,,796.82,CANCELLED
+SO-100481,2025-12-28,  USER037@EXAMPLE.COM,north,983.43,PAID
+SO-101469,27/09/2026,  USER035@EXAMPLE.COM,West,458.23,PAID
+SO-100168,2026-04-30,user032@example.com,West,USD 800.69,paid
+SO-102330,2026-10-01,user027@example.com,west,497.49,refunded
+SO-102129,2026-01-01,User038@example.com ,  EAST ,1983.62,paid
+SO-101481,2026-04-16,user016@example.com,  EAST ,1168.88,paid
+SO-101704,2026-06-04,user046@example.com,east,1246.42,paid
+SO-101955,22/03/2026,user050@example.com,,  1021.10 ,refunded
+SO-102417,Oct 13 2026,  USER055@EXAMPLE.COM,South,USD 1883.15,cancelled
+SO-100713,05/11/2026,user033@example.com,west,  1882.16 ,paid
+SO-102207,Nov 8 2026,user006@example.com,west,USD 2208.60,paid
+SO-101091,2026-02-04,user043@example.com,south,$661.96,paid
+SO-102240,2026-11-27,user048@example.com,east,2287.38,CANCELLED
+SO-100612,23/08/2026,  USER000@EXAMPLE.COM,East,1473.85,paid
+SO-101353,25/05/2026,user028@example.com,West,1394,PAID
+SO-100885,Mar 6 2026,user047@example.com,,  875.52 ,paid
+SO-101816,2026-04-09,user059@example.com,South,284.42,PAID
+SO-100389,2026-01-30,user046@example.com,South,279.58, Refunded 
+SO-101919,06/01/2026,  USER000@EXAMPLE.COM,East,887.97,paid
+SO-100719,2026-05-24,User045@example.com , North,$280.34,paid
+SO-101167,2026-01-03,user013@example.com,  SOUTH ,"$2,133.11",paid
+SO-100885,Mar 6 2026,user047@example.com,,N/A,paid
+SO-102002,2026-04-20,user029@example.com,  WEST ,2418.86,paid
+SO-102453,2026-09-05,User037@example.com ,South,2189.06,cancelled
+SO-100812,22/07/2026,  USER022@EXAMPLE.COM,north,  2192.13 ,paid
+SO-100257,Dec 26 2026,user035@example.com,east,USD 1068.51,paid
+SO-101974,2026-12-25,user030@example.com,North,$240.71,refunded
+SO-100641,2026-04-10,user020@example.com,North,576.63,paid
+SO-100159,Oct 29 2026,user056@example.com, South,USD 2079.35,paid
+SO-101353,2026-05-25,user028@example.com,  WEST ,1369.52,refunded
+SO-101856,09/08/2026,user052@example.com,west,1001.41, Paid 
+SO-101045,2026-07-03,user051@example.com,South,"$2,281.68",PAID
+SO-102422,03/04/2026,User012@example.com ,west,1017.91,paid
+SO-100424,2026-11-14,user036@example.com, West,1216.20,paid
+SO-102193,31/12/2026,user000@example.com,East,676.98,paid
+SO-100011,Dec 16 2025,user021@example.com,West,  457.08 ,PAID
+SO-100554,Dec 2 2025,user023@example.com,  WEST ,  407.75 ,paid
+SO-101511,12/12/2025,User032@example.com ,West,USD 639.63,REFUNDED
+SO-100468,2026-11-07,user054@example.com,East,USD 1452.94,paid
+SO-101504,28/05/2026,user051@example.com,East,72.22,paid
+SO-101244,18/03/2026,  USER030@EXAMPLE.COM,East,2190.85, Paid 
+SO-100820,05/07/2026,user008@example.com,East,USD 2327.47,unknown
+SO-100781,2026-01-25,  USER024@EXAMPLE.COM,  SOUTH ,USD 1744.89,paid
+SO-102088,yesterday,  USER037@EXAMPLE.COM, West,760.33,paid
+SO-100296,2026-02-15,User025@example.com ,  EAST ,USD 1388.75, Paid 
+SO-100812,22/07/2026,  USER022@EXAMPLE.COM,north,  2192.13 ,paid
+SO-100369,22/12/2026,user012@example.com,South,130.07,paid
+SO-100720,2026-05-18,user005@example.com,south,2188.85, Paid 
+SO-101386,2026-05-11,  USER058@EXAMPLE.COM,east,1072.38,paid
+SO-102308,Mar 15 2026,user048@example.com,West,$898.66,cancelled
+SO-101769,2026-11-23,user001@example.com, East,"$2,164.47",paid
+SO-102218,Jun 20 2026,User036@example.com ,  NORTH ,1369.74,PAID
+SO-102405,2026-09-17,user018@example.com,West,USD 2342.84,PAID
+SO-101121,2026-01-03,user052@example.com,North,382.59, Paid 
+SO-102056,Jan 19 2026,user016@example.com,East,2061.77,paid
+SO-100011,Dec 16 2025,user021@example.com,West,  457.08 ,PAID
+SO-101559,Aug 17 2026,User035@example.com ,  WEST ,USD 2020.18,paid
+SO-101378,2026-09-09,  USER010@EXAMPLE.COM,east,714.96,CANCELLED
+SO-102354,2026-07-09,user017@example.com,North,USD 1786.76,paid
+SO-100057,20/06/2026,user059@example.com,south,USD 53.93,PAID
+SO-101753,2026-05-12,  USER024@EXAMPLE.COM,east,"$2,309.96", Paid 
+SO-100567,Jan 16 2026,User001@example.com ,north,  1878.26 ,PAID
+SO-102478,2026-07-27,user001@example.com, South,1527.20,paid
+SO-100691,2025-12-26,user024@example.com,East,1987.54,paid
+SO-100434,2026-09-02,  USER005@EXAMPLE.COM,South,"$1,184.02", Cancelled 
+SO-100245,07/09/2026,user009@example.com,East,2429.48,paid
+SO-102438,May 14 2026,User045@example.com ,South,$50.71, Paid 
+SO-102417,13/10/2026,  USER055@EXAMPLE.COM,South,1837.12,paid
+SO-101821,Aug 15 2026,User040@example.com ,,"$1,302.58",cancelled
+SO-101131,Sep 25 2026,user039@example.com,East,1153.39, Paid 
+SO-101530,13/11/2026,User032@example.com , North,994.14,PAID
+SO-102417,13/10/2026,  USER055@EXAMPLE.COM,South,N/A,paid
+SO-100583,2026-03-28,user030@example.com,East,401.28,REFUNDED
+SO-100221,2025-12-12,  USER030@EXAMPLE.COM,south,USD 740.91, Paid 
+SO-100123,Sep 13 2026,user002@example.com,North,USD 1917.79,paid
+SO-101834,2026-04-15,user038@example.com, West,920.12,paid
+SO-102117,2026-04-05,User045@example.com , East,2043.01,paid
+SO-101761,28/04/2026,  USER047@EXAMPLE.COM,East,1689.81, Refunded 
+SO-101546,2026-10-24,User051@example.com ,,1420.28,paid
+SO-101700,2026-04-29,user044@example.com,west,1882.97, Paid 
+SO-101013,2026-07-29,user027@example.com,  NORTH ,"$1,629.47",refunded
+SO-100104,2026-09-23,user021@example.com,North,  1172.40 , Paid 
+SO-101223,2026-11-19,user027@example.com,North,  775.00 ,REFUNDED
+SO-102428,2026-10-20,user036@example.com, South,2040.60, Paid 
+SO-101994,22/09/2026,user035@example.com,West,$384.52,PAID
+SO-101998,May 7 2026,  USER039@EXAMPLE.COM,South,  315.63 ,paid
+SO-100305,2026-04-11,  USER005@EXAMPLE.COM,north,  1206.00 ,paid
+SO-101388,2026-06-21,user016@example.com,East,USD 2356.40, Refunded 
+SO-101011,Jun 4 2026,user050@example.com,South,"$1,270.77",PAID
+SO-100434,2026-09-02,  USER005@EXAMPLE.COM,South,"$1,160.97",paid
+SO-101934,2026-03-22,user057@example.com,south,167.17,cancelled
+SO-100850,2026-05-22,  USER042@EXAMPLE.COM,West,1213.08,paid
+SO-100153,30/09/2026,  USER004@EXAMPLE.COM,  SOUTH ,USD 1076.08,paid
+SO-100035,30/09/2026,User032@example.com ,East,381.98, Paid 
+SO-100644,06/08/2026,user023@example.com,West,  316.57 ,PAID
+SO-100832,28/03/2026,user011@example.com,east,$382.70, Paid 
+SO-102119,2026-07-21,  USER058@EXAMPLE.COM,West,USD 579.17,cancelled
+SO-101385,Aug 10 2026,  USER015@EXAMPLE.COM,West,$68.94,paid
+SO-101114,2026-02-03,user008@example.com,East,  162.82 ,paid
+SO-100325,Feb 11 2026,user000@example.com,  WEST ,$529.29,paid
+SO-101671,26/06/2026,user044@example.com,  EAST ,USD 1022.36,
+SO-101737,11/06/2026,user025@example.com, South,1125.62,paid
+SO-102111,Nov 10 2026,user028@example.com,North,1569.7,PAID
+SO-101517,Jul 5 2026,  USER024@EXAMPLE.COM,West,USD 1413.14, Paid 
+SO-100022,2026-04-05,user001@example.com,  SOUTH ,USD 1580.19,refunded
+SO-102213,2026-05-22,user018@example.com,  NORTH ,1878.79,PAID
+SO-100387,2026-02-04,user033@example.com, North,513.62,paid
+SO-100118,2026-07-23,user057@example.com,,  1177.01 ,refunded
+SO-100280,2026-05-04,user021@example.com,East,32.29,paid
+SO-101656,2026-09-22,user009@example.com, East,  1162.12 ,PAID
+SO-101636,Jun 1 2026,user027@example.com,  NORTH ,225.09,cancelled
+SO-102471,2026-03-28,User041@example.com ,,"$2,227.39",paid
+SO-100793,2026-08-28,user052@example.com,East,969.17,CANCELLED
+SO-102599,2026-01-02,user004@example.com, West,  291.80 , Paid 
+SO-102184,2026-02-06,user023@example.com,South,1452.27, Paid 
+SO-101936,Dec 6 2026,user047@example.com,West,572.02,PAID
+SO-100440,2026-04-09,User049@example.com ,south,1109.84,paid
+SO-100330,Oct 15 2026,user052@example.com,North,$572.49,paid
+SO-102313,17/08/2026,user031@example.com, South,987.52,refunded
+SO-100485,25/12/2025,user047@example.com,North,"$1,859.46",refunded
+SO-101880,2026-08-20,user024@example.com,West,USD 1194.73, Paid 
+SO-102462,Aug 8 2026,  USER014@EXAMPLE.COM,East,"$1,419.34", Paid 
+SO-102537,2026-01-14,User043@example.com ,South,  255.42 ,CANCELLED
+SO-102495,2025-12-26,user027@example.com,east,  1048.25 ,paid
+SO-100761,Apr 13 2026,user045@example.com, East,2468.46,paid
+SO-100917,06/10/2026,user054@example.com,South,$835.94, Cancelled 
+SO-102307,2026-07-31,user010@example.com,North,USD 1236.60,refunded
+SO-102273,2026-06-08,user048@example.com,West,  2372.00 , Paid 
+SO-101871,2026-03-06,user019@example.com,West,  1159.91 ,paid
+SO-101300,Feb 19 2026,  USER036@EXAMPLE.COM,west,205.81,cancelled
+SO-101901,2026-08-07,  USER026@EXAMPLE.COM,North,  938.96 ,PAID
+SO-102044,02/05/2026,User037@example.com ,  EAST ,666.57,paid
+SO-101820,2026-08-28,user008@example.com,East,1015.34,paid
+SO-102294,2026-05-04,user035@example.com,  SOUTH ,237.76, Paid 
+SO-100839,2026-08-04,User032@example.com , West,1135.65,paid
+SO-102595,23/07/2026,user005@example.com,South,USD 2063.74,PAID
+SO-100337,18/07/2026,user006@example.com,north,"$1,140.99",PAID
+SO-100945,Oct 25 2026,user025@example.com,West,111.34,PAID
+SO-102216,Jan 4 2026,  USER048@EXAMPLE.COM,West,"$1,677.69", Paid 
+SO-101306,2026-11-29,user049@example.com,  SOUTH ,  2331.27 ,REFUNDED
+SO-100809,2026-05-19,user040@example.com,south,2412.70, Paid 
+SO-100793,,user052@example.com,East,  923.95 ,refunded
+SO-101527,2026-03-20,user000@example.com,north,1070.38, Refunded 
+SO-101586,Apr 24 2026,user013@example.com,south,  1509.09 ,paid
+SO-101263,Jun 2 2026,user029@example.com,south,$874.32,paid
+SO-101991,2026-04-13,user039@example.com,South,"$2,278.93",paid
+SO-100724,2026-08-28,User059@example.com ,West,  2406.15 ,paid
+SO-100451,2026-09-30,user010@example.com,East,1017.28,paid
+SO-102093,2026-08-23,user035@example.com,  NORTH ,"$2,467.78",unknown
+SO-101126,2026-07-27,user025@example.com,,  2265.86 ,PAID
+SO-102415,2026-06-13,user053@example.com,,18.2,paid
+SO-100337,18/07/2026,user006@example.com,north,"$1,140.99",PAID
+SO-101931,Dec 23 2025,user028@example.com,west,1257.45, Cancelled 
+SO-101008,2026-11-07,  USER048@EXAMPLE.COM,South,USD 2416.00,paid
+SO-102119,2026-07-21,  USER058@EXAMPLE.COM,west,566.89,paid
+SO-100843,10/11/2026,user027@example.com,East,1904.65, Refunded 
+SO-100176,Mar 12 2026,user059@example.com,South,"$1,592.01",paid
+SO-100947,07/09/2026,  USER055@EXAMPLE.COM,South,1159.37,PAID
+SO-101297,2026-08-20,  USER034@EXAMPLE.COM,East,USD 1536.17,paid
+SO-101469,27/09/2026,  USER035@EXAMPLE.COM,West,458.23,PAID
+SO-102592,2026-06-10,user005@example.com,South,2151.54,PAID
+SO-101342,2026-01-25,User005@example.com ,  SOUTH ,"$2,177.75", Refunded 
+SO-102159,2026-04-21,user044@example.com,North,"$1,674.28",paid
+SO-102536,02/06/2026,user029@example.com,West,399.88,paid
+SO-101261,Nov 4 2026,user020@example.com, North,2372.75,paid
+SO-101872,11/07/2026,user009@example.com,south,  267.71 ,refunded
+SO-102216,2026-01-04,  USER048@EXAMPLE.COM, West,1661.30,paid
+SO-101477,2026-06-07,user048@example.com,  NORTH ,747.58,PAID
+SO-100086,2026-04-21,User023@example.com , North,$862.50,paid
+SO-101475,Nov 8 2026,user036@example.com,North,USD 1941.42,
+SO-101565,Jan 4 2026,user000@example.com,south,1303.58,paid
+SO-102432,29/06/2026,  USER033@EXAMPLE.COM,  SOUTH ,301.02,paid
+SO-101944,2026-08-09,  USER028@EXAMPLE.COM,South,  1766.12 ,PAID
+SO-102044,02/05/2026,User037@example.com ,  EAST ,666.57,paid
+SO-100640,2026-10-11,user017@example.com,  EAST ,1431.25, Cancelled 
+SO-101586,2026-04-24,user013@example.com,South,1501.33, Paid 
+SO-101300,19/02/2026,  USER036@EXAMPLE.COM, West,USD 160.00, Paid 
+SO-101219,2026-02-12,user006@example.com,East,2216.40,cancelled
+SO-101413,May 20 2026,  USER003@EXAMPLE.COM,West,1664.09,paid
+SO-101931,23/12/2025,user028@example.com,West,1240.79, Refunded 
+SO-101872,11/07/2026,user009@example.com,south,  267.71 ,refunded
+SO-102119,2026-07-21,  USER058@EXAMPLE.COM,west,566.89,paid
+SO-101413,May 20 2026,  USER003@EXAMPLE.COM,West,1664.09,paid

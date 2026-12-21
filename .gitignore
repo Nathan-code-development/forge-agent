@@ -1,0 +1,12 @@
+.env
+.forge/
+__pycache__/
+*.egg-info/
+eval-*.json
+forge.toml
+sessions/
+*.log.jsonl
+.venv/
+venv/
+node_modules/
+dist/

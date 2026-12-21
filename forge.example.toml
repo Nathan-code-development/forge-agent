@@ -1,0 +1,107 @@
+# Forge 配置示例。复制为 ~/.forge/forge.toml（全局）或项目目录下的 forge.toml（只对该项目生效）。
+# 密钥不要写在这里，写进 ~/.forge/.env（见 .env.example），这里只写环境变量名。
+
+default_model = "mimo"
+
+# ---------- 行为（顶层设置，必须写在所有 [表] 之前）----------
+permission_mode = "edit"   # ask=写文件和执行命令都问；edit=改文件自动、非只读命令要问；auto=全自动（危险操作仍会问）
+max_steps = 250              # 单个任务最多走多少步（大型工程任务常要 100~200 步）；到了会暂停，输入「继续」接着做
+verify_max_steps = 60        # 独立复核最多走几步；快用完时会先收口给结论
+task_token_budget = 15000000  # 单个任务最多读入多少 token（每步都重读全部上下文，累计很快）；用到 60% 提醒，超过就暂停，输入「继续」再给一份（0 = 不限）
+keep_recent_outputs = 8      # 只保留最近 8 次工具输出的全文，更早的折叠成头尾（省 token 的大头）
+read_default_lines = 400     # read_file 不指定 limit 时最多读多少行
+delegate_max_steps = 25       # 子 Agent 最多走多少步
+delegate_token_budget = 1200000  # 子 Agent 最多读入多少 token
+keep_awake = true             # 任务运行期间阻止电脑自动睡眠（合盖是否睡眠由系统电源设置决定）
+verify = true              # 改过东西时，结束前用独立上下文复核（纯查看不复核）；"always" = 每次都复核
+verify_rounds = 2
+compact_at = 0.7           # 上下文用到 70% 时自动压缩
+tool_output_limit = 12000
+
+# ---------- 模型 ----------
+# type = "openai" 适用于所有 OpenAI 兼容接口；"anthropic" 是 Claude 原生接口；"ollama" 是本地 Ollama。
+# tool_mode = "auto"（默认：先用原生函数调用，模型不支持时自动降级）| "native" | "text"（强制文本协议）
+
+# MiMo 有两种计费，地址和 key 不能混用：
+#   Token Plan（订阅套餐，key 以 tp- 开头）：https://token-plan-cn.xiaomimimo.com/v1
+#   按量付费（key 以 sk- 开头）：          https://api.xiaomimimo.com/v1
+[models.mimo]
+type = "openai"
+base_url = "https://token-plan-cn.xiaomimimo.com/v1"
+model = "mimo-v2.6-pro"
+api_key_env = "MIMO_API_KEY"
+context_window = 128000
+max_tokens = 16000
+
+[models.deepseek]
+type = "openai"
+base_url = "https://api.deepseek.com/v1"
+model = "deepseek-chat"
+api_key_env = "DEEPSEEK_API_KEY"
+context_window = 64000
+
+[models.qwen]
+type = "openai"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+model = "qwen-max"
+api_key_env = "DASHSCOPE_API_KEY"
+
+[models.claude]
+type = "anthropic"
+model = "claude-opus-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+context_window = 200000
+max_tokens = 32000
+
+[models.local]
+type = "ollama"
+base_url = "http://localhost:11434/v1"
+model = "qwen3:14b"
+context_window = 32000
+tool_mode = "text"        # 小模型的原生工具调用常不稳定，文本协议更可靠
+
+# 上面没列到的服务（Kimi、智谱、OpenRouter、vLLM、LM Studio……）照抄 openai 那段改 base_url / model 即可。
+
+# ---------- 分工（可选）----------
+# 复核员用一个"不同家"的模型，能抓到主模型自己看不出的错；摘要用便宜的模型省钱。
+# vision：看截图用的模型（主模型不支持图片时才需要；主模型支持就在它的配置里写 vision = true）
+[roles]
+# critic = "deepseek"      # 复核员用另一家（或更便宜）的模型：既省钱，又能抓到主模型自己看不出的错
+# summarizer = "local"
+# vision = "qwen_vl"
+
+# [models.qwen_vl]
+# type = "openai"
+# base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+# model = "qwen-vl-max"
+# api_key_env = "DASHSCOPE_API_KEY"
+
+# ---------- 工具组 ----------
+# 专用工具默认不加载（省 token），Agent 需要时自己 enable_tools。想让某些组常驻就写在这里。
+[toolsets]
+always = []                # 可选：testing、remote、docs、devops、vision
+
+# ---------- 网站测试（压测、越权检查）----------
+# 只能对你有权测试的站点做。不在名单里的站点，交互模式下会先问你，无人值守时直接拒绝。
+[testing]
+allowed_hosts = []         # 例如 ["ai-study-companion.duckdns.org", "localhost", "127.0.0.1"]
+max_concurrency = 50
+
+# ---------- 服务器 ----------
+# 需要先配好 SSH 密钥登录（Forge 不会替你输入密码）。别名可以在任务里直接用，比如"去 azure 上看日志"。
+[ssh.hosts]
+# azure = { target = "perf-tester@ai-study-companion.duckdns.org" }
+# ecs = { target = "root@你的服务器IP", port = 22 }
+
+[memory]
+enabled = true
+auto_recall = 8            # 每次会话自动带入几条相关记忆
+
+[search]
+backend = "duckduckgo"     # duckduckgo（免 key）| tavily | searxng | bing
+# api_key_env = "TAVILY_API_KEY"
+# base_url = "http://localhost:8888"   # searxng 用
+
+[browser]
+enabled = false            # 需要 pip install playwright && python -m playwright install chromium
+headless = false

@@ -1,0 +1,7 @@
+[
+  {"abbr": "ISSRE", "name": "IEEE International Symposium on Software Reliability Engineering", "type": "conference"},
+  {"abbr": "ICSE", "name": "International Conference on Software Engineering", "type": "conference"},
+  {"abbr": "FSE", "name": "ACM International Conference on the Foundations of Software Engineering", "type": "conference"},
+  {"abbr": "TOSEM", "name": "ACM Transactions on Software Engineering and Methodology", "type": "journal"},
+  {"abbr": "TSE", "name": "IEEE Transactions on Software Engineering", "type": "journal"}
+]
