@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forge-agent"
-version = "0.3.12"
+version = "0.3.13"
 description = "一个可以接任何大模型的自主 Agent"
 requires-python = ">=3.10"
 dependencies = []          # 核心零依赖，只用 Python 标准库

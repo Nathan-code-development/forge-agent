@@ -24,6 +24,8 @@ class OpenAICompatProvider(Provider):
         default_auth = "both" if "xiaomimimo.com" in self.base_url else "bearer"
         self.auth_header = opts.get("auth_header", default_auth)
         self.extra_headers = opts.get("extra_headers") or {}
+        # MiMo 官方要求：带工具调用的历史 assistant 消息必须把 reasoning_content 原样传回，否则可能返回 400
+        self.send_reasoning = bool(opts.get("send_reasoning", "mimo" in model.lower()))
 
     def _headers(self) -> dict:
         h = dict(self.extra_headers)
@@ -49,6 +51,8 @@ class OpenAICompatProvider(Provider):
                         for tc in m["tool_calls"]
                     ],
                 })
+                if self.send_reasoning and m.get("reasoning"):
+                    out[-1]["reasoning_content"] = m["reasoning"]
             elif role == "tool":
                 out.append({"role": "tool", "tool_call_id": m["tool_call_id"],
                             "content": m["content"]})
@@ -93,7 +97,8 @@ class OpenAICompatProvider(Provider):
         return Reply(
             text=msg.get("content") or "",
             tool_calls=calls,
-            usage={"input": u.get("prompt_tokens", 0), "output": u.get("completion_tokens", 0)},
+            usage={"input": u.get("prompt_tokens", 0), "output": u.get("completion_tokens", 0),
+                   "cache_read": (u.get("prompt_tokens_details") or {}).get("cached_tokens") or 0},
             stop_reason=ch.get("finish_reason") or "",
-            reasoning=msg.get("reasoning_content") or "",
+            reasoning=msg.get("reasoning_content") or msg.get("reasoning") or "",
         )

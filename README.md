@@ -21,7 +21,7 @@ Forge was measured against hidden scorers rather than demos. Results are summari
 | 4 unseen generalisation tasks, automatic checks | **29 / 29** |
 | 4 unseen generalisation tasks, manual rubric | **19 / 20** |
 | Performance task (500k events, output must be byte-identical) | 230 s → **≈1.5 s** |
-| Forge's own unit tests | 92 |
+| Forge's own unit tests | 100 |
 
 **Known gap:** Forge occasionally invents small details in its final report. The critic and delivery checks
 catch most of these, but not all of them. A scaffold improves process; it does not make a weaker model as

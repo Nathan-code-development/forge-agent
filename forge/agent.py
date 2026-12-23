@@ -16,6 +16,7 @@ import uuid
 from pathlib import Path
 
 from .providers import Provider, ProviderError, Reply, TextToolProvider
+from .providers.base import FOLD_MARK
 from .prompts import COMPACT, CRITIC, build_system
 from .safety import redact
 from .tools import Registry, ToolContext
@@ -30,6 +31,7 @@ def est_tokens(messages: list[dict]) -> int:
         n += cjk + (len(c) - cjk) // 3 + 8
         for tc in m.get("tool_calls") or []:
             n += len(json.dumps(tc["args"], ensure_ascii=False)) // 3 + 8
+        n += m.get("think_tokens", 0)      # 思考内容会随历史一起发回去，也占上下文
     return n
 
 
@@ -52,7 +54,7 @@ class Agent:
         self.stopped_early = False
         self.summarizer = summarizer or provider
         self.messages: list[dict] = []
-        self.usage = {"input": 0, "output": 0, "steps": 0}
+        self.usage = {"input": 0, "output": 0, "steps": 0, "cache_read": 0, "cache_write": 0, "refusals": 0}
         self.session_id = time.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
         self.started = time.time()
         self.verified: dict = {}          # 做过的验证（构建/测试/基线对比），压缩上下文也保留
@@ -90,16 +92,19 @@ class Agent:
         except ProviderError as e:
             # 400 且提到 tools/function → 这个模型不支持原生工具调用，降级为文本协议
             body = (e.body or str(e)).lower()
-            if (e.status == 400 and tools and not isinstance(self.p, TextToolProvider)
+            if (e.status == 400 and tools and not isinstance(self.p, TextToolProvider) and self.p.name != "anthropic"
                     and any(w in body for w in ("tool", "function"))):
                 self.ui.info("该模型不支持原生工具调用，已自动切换为文本协议。")
                 self.p = TextToolProvider(self.p)
                 rep = self.p.chat(messages, tools)
             else:
                 raise
-        self.usage["input"] += rep.usage.get("input", 0)
-        self.usage["output"] += rep.usage.get("output", 0)
+        self._add_usage(rep.usage)
         return rep
+
+    def _add_usage(self, u: dict):
+        for k in ("input", "output", "cache_read", "cache_write", "refusals"):
+            self.usage[k] += u.get(k) or 0
 
     # ---------- 上下文压缩 ----------
     def _maybe_compact(self):
@@ -126,7 +131,9 @@ class Agent:
         req = [{"role": "system", "content": "你负责为长任务写交接摘要。"},
                {"role": "user", "content": "\n".join(transcript)[-200000:] + "\n\n" + COMPACT}]
         try:
-            summary = self.summarizer.chat(req).text
+            rep = self.summarizer.chat(req)
+            self._add_usage(rep.usage)
+            summary = rep.text.strip() or "（摘要生成失败，早期对话已被截断）"
         except ProviderError as e:
             self.ui.error(f"压缩失败：{e}；改为直接截断旧消息")
             summary = "（早期对话已被截断）"
@@ -203,18 +210,25 @@ class Agent:
                 missing.append(n)
         return missing[:8]
 
-    FOLD_MARK = "…（较早的工具输出已折叠以节省 token；需要细节请重新读取）"
+    FOLD_MARK = FOLD_MARK
 
     def _fold_old_outputs(self):
         """只保留最近几次工具输出的全文，更早的截成头尾。每步都要把整个上下文重新发给模型，
-        旧输出不折叠的话，token 会随步数平方级增长。"""
+        旧输出不折叠的话，token 会随步数平方级增长。
+        攒够一批再折叠：每次折叠都改动前文，会让后面的提示缓存和思考内容作废，不能每步都做。"""
         keep = int(self.cfg.get("keep_recent_outputs", 8))
         limit = int(self.cfg.get("fold_outputs_over", 2500))
         tool_idx = [i for i, m in enumerate(self.messages) if m.get("role") == "tool"]
-        for i in tool_idx[:-keep] if keep else tool_idx:
-            c = self.messages[i].get("content") or ""
-            if len(c) > limit and self.FOLD_MARK not in c:
-                self.messages[i]["content"] = c[:1200] + "\n" + self.FOLD_MARK + "\n" + c[-300:]
+        old = [i for i in (tool_idx[:-keep] if keep else tool_idx)
+               if len(self.messages[i].get("content") or "") > limit
+               and self.FOLD_MARK not in self.messages[i]["content"]]
+        batch = self.cfg.get("fold_batch_tokens")
+        batch = int(self.p.context_window * 0.25) if batch is None else int(batch)
+        if not old or est_tokens([self.messages[i] for i in old]) < batch:
+            return
+        for i in old:
+            c = self.messages[i]["content"]
+            self.messages[i]["content"] = c[:1200] + "\n" + self.FOLD_MARK + "\n" + c[-300:]
 
     def _delivery_checks(self, final: str) -> str:
         """交付前由外壳把关：文档里的名字是否真实存在、改过的代码是否做过对应验证。"""
@@ -326,7 +340,20 @@ class Agent:
             msg = {"role": "assistant", "content": rep.text}
             if rep.tool_calls:
                 msg["tool_calls"] = [{"id": c.id, "name": c.name, "args": c.args} for c in rep.tool_calls]
+            if rep.reasoning:
+                msg["reasoning"] = rep.reasoning
+            if rep.raw:
+                msg["raw"] = rep.raw
+            if rep.reasoning or rep.raw:
+                msg["think_tokens"] = max(0, (rep.usage.get("output") or 0) - est_tokens([msg]))
             self.messages.append(msg)
+
+            if rep.stop_reason == "refusal":
+                # 被安全分类器拦下：追问只会再被拦，直接停并计数（评测时要和"没做出来"分开统计）
+                self.usage["refusals"] += 1
+                self.stopped_early = True
+                self.ui.error("模型的安全分类器拒绝了这次请求，任务停止。")
+                return rep.text.strip() or "（模型的安全分类器拒绝了这次请求）"
 
             if not rep.tool_calls:
                 if not rep.text.strip():
@@ -404,11 +431,9 @@ class Agent:
                 f"## 原始任务\n{task}\n\n## 助手的最终答复\n{final}\n\n## 助手改动过的文件\n{changed}\n\n"
                 f"工作目录：{self.ctx.cwd}\n你最多有 {steps} 步。请开始核查。", max_steps=steps)
         except Exception as e:          # 复核途中网络彻底断了：不能连主任务的成果一起丢掉
-            self.usage["input"] += sub.usage["input"]
-            self.usage["output"] += sub.usage["output"]
+            self._add_usage(sub.usage)
             return None, f"复核中断（{type(e).__name__}: {e}），这一轮不下结论。"
-        self.usage["input"] += sub.usage["input"]
-        self.usage["output"] += sub.usage["output"]
+        self._add_usage(sub.usage)
         up = report.upper().replace("：", ":").replace(" ", "")
         if "VERDICT:FAIL" in up:
             return False, report         # 哪怕步数用完：实锤的问题也要交回去修
@@ -449,8 +474,7 @@ class Agent:
         child.cfg["task_token_budget"] = int(self.cfg.get("delegate_token_budget", 1_200_000))
         out = child.run(f"{task}\n\n背景：{context}" if context else task,
                         max_steps=int(self.cfg.get("delegate_max_steps", 25)))
-        self.usage["input"] += child.usage["input"]
-        self.usage["output"] += child.usage["output"]
+        self._add_usage(child.usage)
         self.ctx.read_files.update(child.ctx.read_files)
         return out
 
@@ -463,8 +487,17 @@ class Agent:
         self._append_transcript()
         data = {"id": self.session_id, "cwd": str(self.ctx.cwd), "model": self.p.model,
                 "usage": self.usage, "todos": self.ctx.todos, "verified": self.verified,
-                "messages": [dict(m, content=redact(m.get("content") or "")) for m in self.messages]}
+                "messages": [self._for_disk(m) for m in self.messages]}
         f.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    @staticmethod
+    def _for_disk(m: dict) -> dict:
+        """raw 是未脱敏的原始内容，不落盘：恢复会话时按普通消息重建，只是少了之前的思考内容。"""
+        d = {k: v for k, v in m.items() if k not in ("raw", "think_tokens")}
+        d["content"] = redact(m.get("content") or "")
+        if m.get("reasoning"):
+            d["reasoning"] = redact(m["reasoning"])
+        return d
 
     def _append_transcript(self):
         """完整工作日志（只追加、不压缩）：sessions/<id>.log.jsonl。会话文件在压缩上下文后只剩交接摘要，

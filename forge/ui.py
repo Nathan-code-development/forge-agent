@@ -87,7 +87,9 @@ class TerminalUI:
         return a
 
     def usage(self, u):
-        self.info(f"[tokens 输入 {u.get('input', 0):,} / 输出 {u.get('output', 0):,}  步数 {u.get('steps', 0)}]")
+        cached = f"（其中缓存命中 {u['cache_read']:,}）" if u.get("cache_read") else ""
+        refused = f"  被拒 {u['refusals']} 次" if u.get("refusals") else ""
+        self.info(f"[tokens 输入 {u.get('input', 0):,}{cached} / 输出 {u.get('output', 0):,}  步数 {u.get('steps', 0)}{refused}]")
 
 
 class QuietUI(TerminalUI):

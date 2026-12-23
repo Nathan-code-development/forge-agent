@@ -719,6 +719,9 @@ class DeliveryChecks(unittest.TestCase):
         a, _ = make([], Path(tempfile.mkdtemp()))
         a.messages = [{"role": "system", "content": "s"}] + [
             {"role": "tool", "tool_call_id": str(i), "content": "x" * 10000} for i in range(12)]
+        a._fold_old_outputs()                              # 只攒了 4 条，还不到一批：不动，保住缓存
+        self.assertTrue(all(len(m["content"]) == 10000 for m in a.messages[1:]))
+        a.cfg["fold_batch_tokens"] = 10000
         a._fold_old_outputs()
         lens = [len(m["content"]) for m in a.messages[1:]]
         self.assertTrue(all(n < 2000 for n in lens[:4]))

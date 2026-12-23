@@ -9,6 +9,7 @@ max_steps = 250              # 单个任务最多走多少步（大型工程任�
 verify_max_steps = 60        # 独立复核最多走几步；快用完时会先收口给结论
 task_token_budget = 15000000  # 单个任务最多读入多少 token（每步都重读全部上下文，累计很快）；用到 60% 提醒，超过就暂停，输入「继续」再给一份（0 = 不限）
 keep_recent_outputs = 8      # 只保留最近 8 次工具输出的全文，更早的折叠成头尾（省 token 的大头）
+# fold_batch_tokens = 20000  # 攒够这么多旧输出才折叠一次；默认是上下文窗口的 25%（折叠太勤会让缓存失效）
 read_default_lines = 400     # read_file 不指定 limit 时最多读多少行
 delegate_max_steps = 25       # 子 Agent 最多走多少步
 delegate_token_budget = 1200000  # 子 Agent 最多读入多少 token
@@ -48,10 +49,12 @@ api_key_env = "DASHSCOPE_API_KEY"
 
 [models.claude]
 type = "anthropic"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 api_key_env = "ANTHROPIC_API_KEY"
 context_window = 200000
-max_tokens = 32000
+max_tokens = 128000       # 思考也算在内，官方建议编程任务从 128000 起
+# effort = "medium"       # 推理强度 low|medium|high|xhigh|max；不写就用模型默认值
+# 不要写 temperature：Opus 5.6 会返回 400
 
 [models.local]
 type = "ollama"

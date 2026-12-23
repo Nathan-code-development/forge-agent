@@ -3,6 +3,7 @@
 内部消息格式沿用 OpenAI 风格：
   {"role": "system"|"user"|"assistant"|"tool", "content": str,
    "tool_calls": [{"id","name","args"}],   # 仅 assistant
+   "reasoning": str, "raw": dict,          # 仅 assistant：思考内容，部分模型要求传回
    "tool_call_id": str, "name": str}       # 仅 tool
 各适配器负责把它翻译成自家 API 的格式。
 """
@@ -15,6 +16,9 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
+
+
+FOLD_MARK = "…（较早的工具输出已折叠以节省 token；需要细节请重新读取）"
 
 
 @dataclass
@@ -31,6 +35,7 @@ class Reply:
     usage: dict = field(default_factory=dict)
     stop_reason: str = ""
     reasoning: str = ""
+    raw: dict = field(default_factory=dict)     # 原始内容块；下一步要原样传回（目前只有 Claude 用）
 
 
 class ProviderError(RuntimeError):
