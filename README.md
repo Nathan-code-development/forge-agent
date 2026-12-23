@@ -91,4 +91,4 @@ python evals/generalization/hidden/t1_invoicekit/score.py --workdir <folder-wher
 
 ## Licence
 
-MIT © 2026 Lisheng Ni
+MIT © 2026 声声
