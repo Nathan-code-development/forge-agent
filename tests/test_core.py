@@ -1,6 +1,7 @@
 """用脚本化的假模型跑通整个 Agent 循环（不联网）。运行：python -m unittest discover -s tests"""
 import json
 import os
+import shutil
 import sys
 import tempfile
 import unittest
@@ -293,6 +294,39 @@ class TestImporter(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+@unittest.skipUnless(shutil.which("pwsh") or shutil.which("powershell"), "没有装 PowerShell")
+class TestPowerShellOutput(unittest.TestCase):
+    """脚本末尾的 exit 会让表格类输出整个丢失（0.3.14 修复）。"""
+
+    def setUp(self):
+        self.w = Path(tempfile.mkdtemp(prefix="forge-ps-"))
+        (self.w / "sub").mkdir()
+        (self.w / "sub" / "marker-file.txt").write_text("x", encoding="utf-8")
+        a, _ = make([], self.w, cfg_extra={"shell": "powershell"})
+        self.ctx = a.ctx
+
+    def out(self, cmd):
+        from forge.tools.shell import run_command
+        return run_command(self.ctx, cmd)
+
+    def test_table_output_is_kept(self):
+        for cmd in ("cd sub && pwd", "Get-ChildItem sub | Select-Object Name,Length", "Get-Location; Write-Output tail"):
+            for _ in range(3):
+                o = self.out(cmd)
+                body = o.split("[exit")[0]
+                self.assertTrue("sub" in body or "marker-file" in body or self.w.name in body, (cmd, o))
+                self.assertIn("exit=0", o)
+                self.assertNotIn("__FORGE", o)
+
+    def test_exit_codes(self):
+        py = sys.executable
+        self.assertIn("exit=3", self.out(f'& "{py}" -c "import sys; sys.exit(3)"'))
+        self.assertIn("exit=4", self.out("exit 4"))                # 命令自己 exit：没有标记行
+        self.assertIn("exit=1", self.out("Get-Item no-such-file"))
+        self.assertNotIn("exit=0", self.out("if ("))               # 语法错误
+        self.assertIn("exit=0", self.out("Write-Output ok"))
 
 
 class TestShellMarker(unittest.TestCase):

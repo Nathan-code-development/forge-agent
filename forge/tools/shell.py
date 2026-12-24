@@ -15,6 +15,8 @@ from pathlib import Path
 from . import Tool, ToolContext, truncate
 
 MARK = "__FORGE_CWD__"
+EXIT_MARK = "__FORGE_EXIT__"
+EXIT_RE = re.compile(re.escape(EXIT_MARK) + r"(-?\d+)")
 
 
 def _shell_kind(ctx: ToolContext) -> str:
@@ -77,7 +79,10 @@ def adapt_powershell(cmd: str, legacy: bool) -> str:
     return "\n".join(out)
 
 
-def _build(cmd: str, kind: str) -> list[str]:
+def _build(cmd: str, kind: str, keep_exit: bool = False) -> list[str]:
+    """PowerShell 的脚本末尾不能写 exit：它会在表格类结果（pwd、Get-ChildItem | Select-Object 等）
+    排版完成前结束进程，输出整个丢失。所以让脚本自然结束，退出码用标记行传回，由 real_exit 读取。
+    keep_exit=True 只给不解析输出的场合（后台进程）用。"""
     if kind == "powershell":
         exe = shutil.which("pwsh") or shutil.which("powershell") or "powershell"
         legacy = "pwsh" not in Path(exe).name.lower()
@@ -85,15 +90,25 @@ def _build(cmd: str, kind: str) -> list[str]:
         script = (
             "$ErrorActionPreference='Continue'; "
             "[Console]::OutputEncoding=[System.Text.Encoding]::UTF8; "
+            "if ($PSStyle) { $PSStyle.OutputRendering='PlainText' }; "      # PowerShell 7：表头不要颜色控制符
             f"{cmd}\n"
             "$__ec = if ($LASTEXITCODE -ne $null) { $LASTEXITCODE } elseif ($?) { 0 } else { 1 }; "
-            f"Write-Output \"`n{MARK}$((Get-Location).Path)\"; exit $__ec"
+            + ("exit $__ec" if keep_exit else
+               f"Write-Output \"`n{MARK}$((Get-Location).Path)\"; Write-Output \"{EXIT_MARK}$__ec\"")
         )
         return [exe, "-NoProfile", "-NonInteractive", "-Command", script]
     if kind == "cmd":
         return ["cmd", "/d", "/s", "/c", f"{cmd} & echo. & echo {MARK}%CD%"]
     script = f"{cmd}\n__ec=$?; printf '\\n{MARK}%s\\n' \"$PWD\"; exit $__ec"
     return [shutil.which(kind) or "/bin/sh", "-c", script]
+
+
+def real_exit(out: str, returncode: int) -> tuple[str, int]:
+    """取出退出码标记，返回 (去掉标记行的输出, 退出码)。没有标记（命令自己 exit 了、语法错误、非 PowerShell）就用进程退出码。"""
+    m = EXIT_RE.findall(out)
+    if not m:
+        return out, returncode
+    return "\n".join(l for l in out.splitlines() if not EXIT_RE.search(l)), int(m[-1])
 
 
 def split_marker(out: str) -> tuple[str, str]:
@@ -119,6 +134,8 @@ def run_command(ctx: ToolContext, command: str, timeout: int = 120, background: 
     work = ctx.resolve(cwd) if cwd else ctx.cwd
     kind = _shell_kind(ctx)
     env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
+    if kind == "powershell" and platform.system() != "Windows":
+        env.setdefault("TERM", "xterm")       # 没有终端宽度时 PowerShell 画不出表格
     if background:
         log_dir = ctx.data_dir / "bg"
         log_dir.mkdir(parents=True, exist_ok=True)
@@ -129,7 +146,7 @@ def run_command(ctx: ToolContext, command: str, timeout: int = 120, background: 
             kw["creationflags"] = 0x00000200  # CREATE_NEW_PROCESS_GROUP
         else:
             kw["start_new_session"] = True
-        p = subprocess.Popen(_build(command, kind), cwd=work, stdout=fh, stderr=subprocess.STDOUT,
+        p = subprocess.Popen(_build(command, kind, keep_exit=True), cwd=work, stdout=fh, stderr=subprocess.STDOUT,
                              stdin=subprocess.DEVNULL, env=env, **kw)
         ctx.bg_procs[p.pid] = {"cmd": command, "log": str(log), "proc": p}
         time.sleep(2)
@@ -148,6 +165,7 @@ def run_command(ctx: ToolContext, command: str, timeout: int = 120, background: 
     out = r.stdout.decode("utf-8", "replace")
     err = r.stderr.decode("utf-8", "replace")
     # 每条命令都从任务目录开始；命令里的 cd 只在这一条命令里有效，不会改变后续命令和文件工具的相对路径基准
+    out, code = real_exit(out, r.returncode)
     out, newcwd = split_marker(out)
     cd_note = ""
     if newcwd and Path(newcwd).is_dir() and Path(newcwd).resolve() != Path(work).resolve():
@@ -161,7 +179,7 @@ def run_command(ctx: ToolContext, command: str, timeout: int = 120, background: 
     if re.search(r"Compress-Archive", command, re.I):
         note = ("\n⚠ Windows PowerShell 5.1 的 Compress-Archive 用反斜杠作 zip 内路径分隔符，"
                 "在 Linux/Mac 上解压目录会乱。交付用的 zip 请改用 package 工具重新打包。")
-    return truncate(f"{res}\n[exit={r.returncode}  用时 {time.time() - t0:.1f}s  cwd={work}]{note}{cd_note}", ctx)
+    return truncate(f"{res}\n[exit={code}  用时 {time.time() - t0:.1f}s  cwd={work}]{note}{cd_note}", ctx)
 
 
 def bg_status(ctx: ToolContext, pid: int = 0, tail: int = 60, stop: bool = False) -> str:
