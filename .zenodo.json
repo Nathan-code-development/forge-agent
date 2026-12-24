@@ -1,0 +1,10 @@
+{
+  "title": "Forge Agent: a model-agnostic autonomous coding agent with hidden-test evaluation",
+  "upload_type": "software",
+  "description": "Forge is a model-agnostic autonomous coding agent (any OpenAI-compatible or Anthropic model) with a plan-act loop, an independent critic sub-agent, automatic delivery checks and a regression test matrix. It is evaluated with hidden scorers: 8 replay rounds of a real integration sprint (6.5 to 9.5/10, Claude Opus reference 10) and 4 unseen generalisation tasks (29/29 automatic checks).",
+  "creators": [
+    { "name": "Ni, Lisheng", "affiliation": "The University of Newcastle" }
+  ],
+  "license": "MIT",
+  "keywords": ["autonomous agent", "LLM", "coding agent", "evaluation", "software engineering"]
+}
