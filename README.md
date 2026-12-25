@@ -91,6 +91,12 @@ python evals/generalization/hidden/t1_invoicekit/score.py --workdir <folder-wher
 - Dangerous operations (e.g. recursive deletes, force pushes) still ask for confirmation in auto mode.
 - Forge does not type passwords, solve CAPTCHAs or make payments.
 
+## Citation
+
+If you use Forge in your work, please cite:
+
+Ni, L. (2026). *Forge Agent: a model-agnostic autonomous coding agent with hidden-test evaluation*. Zenodo. https://doi.org/10.5281/zenodo.25623326
+
 ## Licence
 
 MIT © 2026 声声
