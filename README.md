@@ -2,8 +2,6 @@
 
 [![DOI](https://zenodo.org/badge/github/1505811536.svg)](https://doi.org/10.5281/zenodo.25623326)
 
---
-
 **English** · [中文说明](docs/GUIDE_zh.md) · [Evaluation results](docs/RESULTS.md) · [Project site](https://www.nathanwebsite.com:3005/)
 
 Forge is a terminal agent that does engineering work on your own machine. It runs commands, reads and
