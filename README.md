@@ -99,4 +99,4 @@ Ni, L. (2026). *Forge Agent: a model-agnostic autonomous coding agent with hidde
 
 ## Licence
 
-MIT © 2026 声声
+MIT © 2026 Lisheng Ni
